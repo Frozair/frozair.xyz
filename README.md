@@ -65,19 +65,20 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **November 29**, not an invented November
+remain distinct. Latest director audit is **November 30**, not an invented November
 2/3 audit. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
-with their dated outcomes appended. The complete November 9–15 beta plan is also archived with its unmet outcome. The complete November16–22 plan is now archived with partial gains and its unmet broader qualification outcome. The active November23–29 plan is replanned November24 after the explicit late-November23 January14 decision. Its exact previous version and six milestones are preserved in `releasePlanHistory`, alongside the four unchanged complete `weeklyHistory` entries. Current priority is the next compatible gift/ticket candidate and reconciled rollout receipt; delivered972 keeps its prior scope.
+with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan is now appended as the fifth weekly archive, with only its actual November30 outcome added to its original note; all daily/priorities/parking/checkpoint/dependency content is preserved. The first four archives remain exact. Its review-only checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open. The current verification plan is November30–December6. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority remains the next compatible gift/ticket candidate and reconciled rollout receipt; delivered972 keeps its prior scope.
 
-The November29 morning continuity review records routine9e469684 Book background resting-sheet
-loading and owner desktop chapter timing566→103ms. This is no post-fix Moto, matching signed,
-full Book/photo/variant or whole-device acceptance. Reviewed tuning/art/delivery receipts and
-pending gates retain their prior scopes; no repeated rollout alert is warranted. The current
-Nov23–29 week remains active through today; reconcile later receipts before closing or archiving it.
+The November30 morning review reconciles available late-November29 receipts before recording
+the actual closed-week outcome. Source/scoped gains remain real, but no newer candidate/apply,
+real-store gift, full-content/native/recovery or public-approval closure is established. Local
+four-Giant stride/facing and card-tuck/duplicate-hint work remains uncommitted; unchanged banks
+and dated reports do not qualify it. This is routine owner WIP, not a fresh device result or
+repeated rollout alert. Monday/new-week state is pending; no whole-day/week miss is declared.
 
 Frozair’s active November23 Pigeon#55 decision
 `f349fcac-3e9e-4b1b-b901-2f3b0b679b90` replaces **December1 with January14,2027**,
@@ -89,11 +90,12 @@ An alpha wipe still requires Frozair’s release go-ahead.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−21 as of Nov29
+**30 whole-source packages pending qualification**; `daysToFreeze` is−22 as of Nov30
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
-`releasePlanHistory`; all four earlier weekly-history records remain untouched.
+`releasePlanHistory`; the first four weekly-history records remain untouched and the complete
+November23–29 plan follows them with its actual outcome appended.
 
 Owner Nov24 receipts now record **pre-registration gift backend deployment**:
 migration20261124010000 applied and the claim function deployed. The unsigned401 probe
@@ -321,7 +323,7 @@ receipt below supersedes that policy; do not treat this history as current tunin
 The original Nov 9–15 qualified signed/public seven-day beta objective is UNMET
 at Nov 16 review. Its complete plan is archived with the actual outcome before the
 then-new Nov16–22 gate-recovery/fixes plan, now archived atNov23 with its actual outcome. The original Nov 16 PUBLIC submission checkpoint is now UNMET at Nov 17 review:
-no qualifying public submission receipt was found. Original dates and the fixes window remain. The complete Nov16–22 recovery plan is archived with actual gains and the unmet broader objective; the active plan is Nov23–29.
+no qualifying public submission receipt was found. Original dates and the fixes window remain. The complete Nov16–22 recovery plan retains its actual gains and unmet broader objective. Nov23–29 is now archived with its recorded review/partial progress and broader prerequisites open; the active verification plan is Nov30–Dec6.
 That dated plan used December1. Frozair’s active November23 decision now sets January14
 for the same forty/five islands; the old missed dates and outcomes remain historical.
 
@@ -390,11 +392,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the November29 owner snapshot records shared website main
+Publication coordination: the November30 owner snapshot records shared website main
 `850361a5f327bfa90fc3c04627a04d29b4d20c86`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified production`9a60f87192f08a06a064d17ba6201559095a6dd8` for this update.
+verified production`0097d66ef35be5271f10581472297b85bbe35fbd` for this update.
 That production base includes Wobblings privacy work. Preserve both unrelated owner
 files and reconcile ancestry/owner-before evidence before publication.
 
