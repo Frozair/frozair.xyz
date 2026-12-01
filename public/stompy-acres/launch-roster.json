@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "targetDate": "2027-01-14",
   "totalTarget": 40,
   "selectionVersion": "2026-10-18-r3-cold-roster",
@@ -423,7 +423,7 @@
           "role": "Low sweeping long-neck",
           "status": "Approved look · asset redo needed",
           "rationale": "Long horizontal neck and tail contrast with Dread’s height.",
-          "note": "Local owner ranch installation now includes dig/happy/nap, with Nov26 install and Nov27 desktop acceptance beside Rex. This source is uncommitted; sizing and recorded findings remain scoped. Dedicated reveal, whole-source and phone qualification stay open. Selected public still/home and the committed baseline remain unchanged.",
+          "note": "29784d9d commits the selected ranch actions, recipe/shop/assets and facing data after the Nov26 install request and Nov27 desktop approval. Provisional sizing and recorded findings retain their scope; complete dedicated-reveal/current-consumer/whole-source and phone qualification remain open. The approved public still and home remain unchanged.",
           "habitat": {
             "rating": "strong",
             "confidence": "high",
@@ -1453,5 +1453,5 @@
   "rosterStatus": "locked",
   "lockedAt": "2026-10-18",
   "lockNote": "Species and homes locked October 18; selected still references approved October 19. Motion, runtime and native acceptance remain separate.",
-  "nextReview": "2026-12-01"
+  "nextReview": "2026-12-02"
 }

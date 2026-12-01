@@ -3,8 +3,8 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-11-30",
-  "nextReview": "2026-12-01",
+  "asOf": "2026-12-01",
+  "nextReview": "2026-12-02",
   "timezone": "America/Chicago",
   "health": "Critical risk",
   "healthNote": "Ticket/nest/UI source is committed, including selected×3 item finds and coin nest purchases. Scoped alpha/phone observations exist, but exact rollout/candidate alignment remains unreconciled. Gift/store grants, thirty source contracts and broad native/recovery/legal/store gates remain open. Jan14 and all forty/five islands stay.",
@@ -357,7 +357,7 @@
         29
       ],
       "status": "Scope fixed · capacity unproven",
-      "why": "Inventory40/40 and complete-source cohorts10/11/19 remain. Local Diplodocus actions have install/desktop approval but no commit or whole-contract gain; Brachio’s latest front-view attempt stopped without filming or installation. Scoped source/desktop progress establishes no accepted output rate.",
+      "why": "Inventory40/40 and complete-source cohorts10/11/19 remain. Diplodocus actions, variant integration and Giant movement/card source are now committed, retaining their earlier scoped approvals and remaining qualification. Brachio’s latest front attempt stays stopped. Source preparation is not a new complete contract or accepted output rate.",
       "doneWhen": "Record accepted first packages, redos and rework after the unmet Nov8 freeze. Thirty source contracts remain under the Jan14 target. Assign credible capacity from accepted output; no replacement freeze, staff, budget or production rate is inferred."
     },
     {
@@ -403,7 +403,7 @@
         69
       ],
       "status": "Parked by Frozair",
-      "why": "Optional Forest polish stays parked except approved owner workflows. Frozair records scoped Moto approval for selected RainbowB/MeteorB looks on Rex/Nigersaurus/Stegosaurus. Shader/Look integration remains owner WIP; remaining species/forms and current-release qualification stay open. The bounded review scene is not972 or full performance acceptance.",
+      "why": "Optional Forest polish stays parked except approved owner workflows.16b15286 commits selected Shader/Look integration;894be9b9 only commits verdict history, not another shader change or broad approval; this RainbowB/MeteorB phone judgment remains Rex/Nigersaurus/Stegosaurus only, including Shiny Meteor. Owner charging follow-up reports30fps and34.2/34.0ms new/old looks; the prior14.5fps review was at5% battery unplugged. This was a separate review app, not the current candidate, all40 or endurance acceptance.",
       "doneWhen": "Resume optional polish only when Frozair reprioritizes it. Final launch-blocking combined native regressions still belong to #57."
     },
     {
@@ -796,6 +796,10 @@
   ],
   "changes": [
     {
+      "date": "2026-12-01",
+      "text": "Variant integration/verdict history, Diplodocus actions and Giant movement/card source are committed, followed by v0.3.0-beta source cut8443c6a5. Matching signed/uploaded/distributed delivery and full-bundle rollout remain unverified. The owner clarifies the earlier low-battery Moto review with a charging follow-up; no all40/current-candidate/endurance or source-cohort gate is closed."
+    },
+    {
       "date": "2026-11-30",
       "text": "After available late-receipt review, the complete Nov23–29 plan is archived with PARTIAL source/scoped gains and the review-only checkpoint RECORDED; broader qualification remains unproved/open. The new Nov30–Dec6 verification plan preserves January14 and all conditional phases. Local stride/facing/card WIP adds no acceptance, rollout resolution or production rate."
     },
@@ -1005,6 +1009,14 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Committed integration and beta source cut · reviewedDec1",
+      "detail": "e79d9110 commits Giant movement/card work;16b15286 commits Shader/Look integration;894be9b9 only commits previously unstaged verdict history, not another shader change or broad acceptance;29784d9d commits Diplodocus actions. Existing scoped judgments/report inputs retain their limits.8443c6a5/v0.3.0-beta updates source version strings; the release lane creates its tag before delivery. No newer matching signed/package/upload/store-track, backend apply, actual gift or broad native/recovery/public receipt was located. This is source preparation, not a failed or accepted delivery."
+    },
+    {
+      "label": "Scoped Moto charging clarification · owner receiptDec1",
+      "detail": "#75 comment2e52d8b9 records that the earlier14.5fps review app ran at5% battery unplugged; charging ran about30fps with34.2/34.0ms new/old looks. The review app/APK was removed. Look judgment remains only Rex/Nigersaurus/Stegosaurus in plain/Rainbow/Meteor/Shiny Meteor. This is a bounded owner follow-up, not all40, physicaliOS, current0.3.0 candidate, general floor or endurance acceptance. Its05:52UTC no-push/build statement predates the06:04 source tag and is not a blanket later-state claim."
+    },
     {
       "label": "Closed-week review and local WIP scope · Nov30",
       "detail": "Available core docs/model/owner ledgers add no late compatible candidate, apply/build manifest, real-store gift, broad native/recovery or public approval receipt. Prior source and scoped gains are preserved in the complete Nov23–29 archive; its review checkpoint is recorded rather than falsely failed as an all-gates test. New local four-Giant stride estimates, side-reversal/card-tuck/duplicate-hint work are uncommitted; unchanged banks/dated reports do not qualify them or establish a device result."
@@ -1506,7 +1518,7 @@
           57,
           58
         ],
-        "outcome": "Pin the compatible gift/ticket/nest candidate and reconciled backend inputs. New source is committed, but scoped alpha/phone observations identify no complete matching signed build or real-store gift grant. Gift/plugin/iOS15 and valid972 smoke keep their existing limits.",
+        "outcome": "The v0.3.0-beta tag at8443c6a5 is a source cut; matching signed/uploaded/distributed delivery is unverified in reviewed receipts. Pin the compatible gift/ticket/nest binary and reconciled backend inputs. Gift/plugin/iOS15 and valid972 smoke retain their scopes; no new real-store gift grant is established.",
         "species": [
           "Gift backend: deployed",
           "Next client: unqualified",
@@ -1526,7 +1538,7 @@
           23,
           75
         ],
-        "outcome": "Inventory40/40 and cohorts10/11/19 stay. Local Diplodocus dig/happy/nap has install/desktop approval, not a commit or whole-source/phone gain. Brachio’s new front-view attempt stopped with no filming/install; selected R8 and legacy bank stay. Earlier scoped approvals and public stills remain exact.",
+        "outcome": "Inventory40/40 and cohorts10/11/19 stay. Diplodocus actions, variant and movement/card integration are committed, with earlier desktop/three-species Moto judgments still scoped. No new whole-source, reveal, all40 or phone-candidate gain follows. Brachio remains stopped; R8/legacy bank and approved public stills stay exact.",
         "species": [
           "40 committed / 40 working",
           "30 packages pending",
@@ -1557,13 +1569,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays40/40. Local Diplodocus actions add scoped desktop/install approval, while Brachio’s new front attempt stopped. Neither creates a whole-contract gain or phone/reveal acceptance. OriginalNov8 freeze remains unmet, days−22 with null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays40/40. Diplodocus actions and variant/movement/card integration are now committed, without a new whole-contract, reveal or native acceptance. Earlier scoped approvals remain; Brachio stays stopped. OriginalNov8 freeze remains unmet, days−23 with null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -22,
+    "daysToFreeze": -23,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -1687,7 +1699,7 @@
             "name": "Diplodocus",
             "image": "/stompy-acres/roster/diplodocus.webp",
             "bank": "available",
-            "detail": "The owner locally installed new dig/happy/nap actions after Nov26 install approval and Nov27 desktop acceptance beside Rex. Working recipe/report now cover12 takes; source remains uncommitted with provisional sizing and recorded findings. Dedicated reveal, whole-source and phone qualification stay open; retain the redo cohort.",
+            "detail": "29784d9d commits the selected dig/happy/nap ranch package, recipe/shop/assets and facing data after the Nov26 install request and Nov27 desktop approval. Existing12-take report/sizing findings retain their scope; complete dedicated-reveal/current-consumer/whole-source and phone qualification remain open. Retain the redo cohort and approved public still.",
             "productionStatus": "redo"
           },
           {
@@ -1948,7 +1960,7 @@
         "id": "content-current",
         "title": "Qualify content against current consumers",
         "owner": "Art/integration owners · Frozair look judgment",
-        "doneWhen": "Record whole-source/current-consumer outcomes and accepted output for the unchanged forty, retaining scoped approvals and remaining phone/reveal/size/stride cases. Local Giants movement and card changes are owner WIP, not new accepted packages or a measured production rate. Preserve public stills, homes and closed named findings.",
+        "doneWhen": "Record whole-source/current-consumer outcomes and accepted output for the unchanged forty, retaining scoped approvals and remaining phone/reveal/size/stride cases. Diplodocus, variant and Giant movement/card source is now committed; dated reports and earlier judgments do not establish new accepted packages or output rates. Preserve public stills, homes and closed named findings.",
         "refs": [
           42,
           29,
@@ -1982,8 +1994,8 @@
         "date": "2026-12-01",
         "label": "TUE 01",
         "title": "Reconcile coordinated-opening prerequisites",
-        "focus": "Review actual Apple/Google approvals, accepted candidate inputs and pre-registration/pre-order readiness with the responsible owners. EarlyDecember remains a conditional target after both approvals, not a fixed opening date.",
-        "proof": "Real approval/configuration/candidate receipts or explicit pending state. December1 is the superseded old target, not a current launch deadline or an automatic missed launch; January14 remains."
+        "focus": "This morning review records committed variant/Diplodocus/movement/card source and the v0.3.0-beta source cut, with no matching signed/store delivery receipt located. The intended owner action remains to reconcile Apple/Google approvals, candidate/backend inputs and pre-registration/pre-order readiness; earlyDecember opening stays conditional on both approvals.",
+        "proof": "The new tag precedes delivery in the release lane and is not an upload/distribution result. The separate three-species Moto charging follow-up keeps its limited scope. Gift/current rollout, broad native/recovery and public prerequisites remain open; December1 is superseded history, not a missed launch, and January14 remains."
       },
       {
         "id": "wed-02",

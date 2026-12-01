@@ -65,7 +65,7 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **November 30**, not an invented November
+remain distinct. Latest director audit is **December 1**, not an invented November
 2/3 audit. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
@@ -73,12 +73,12 @@ actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
 with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan is now appended as the fifth weekly archive, with only its actual November30 outcome added to its original note; all daily/priorities/parking/checkpoint/dependency content is preserved. The first four archives remain exact. Its review-only checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open. The current verification plan is November30–December6. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority remains the next compatible gift/ticket candidate and reconciled rollout receipt; delivered972 keeps its prior scope.
 
-The November30 morning review reconciles available late-November29 receipts before recording
-the actual closed-week outcome. Source/scoped gains remain real, but no newer candidate/apply,
-real-store gift, full-content/native/recovery or public-approval closure is established. Local
-four-Giant stride/facing and card-tuck/duplicate-hint work remains uncommitted; unchanged banks
-and dated reports do not qualify it. This is routine owner WIP, not a fresh device result or
-repeated rollout alert. Monday/new-week state is pending; no whole-day/week miss is declared.
+The December1 morning review records committed variant, Diplodocus and Giant movement/card
+integration, followed by source cut`v0.3.0-beta` at8443c6a5. The release lane creates its tag
+before delivery; version strings/tag establish neither a signed package nor an upload/track
+result. No newer matching delivery/apply, actual gift or broad native/recovery/public receipt
+was located. Valid972 evidence remains scoped, and December1 is superseded launch history.
+Tuesday retains the planned store-prerequisite review; January14 and conditional phases stay.
 
 Frozair’s active November23 Pigeon#55 decision
 `f349fcac-3e9e-4b1b-b901-2f3b0b679b90` replaces **December1 with January14,2027**,
@@ -90,7 +90,7 @@ An alpha wipe still requires Frozair’s release go-ahead.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−22 as of Nov30
+**30 whole-source packages pending qualification**; `daysToFreeze` is−23 as of Dec1
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -175,8 +175,11 @@ File presence, matching content, task completion and local previews do not close
 whole-source contract or final voice/UI/native acceptance. Selected stills stay exact.
 The Nov25 review records scoped three-species Moto approval for selected RainbowB/
 MeteorB looks on Rex/Nigersaurus/Stegosaurus. Remaining species/forms/current-release
-qualification stay open; the bounded review scene’s no-added-look-cost observation does
-not establish release smoothness. Shader/Look integration remains owner WIP.3488a384
+qualification stay open.16b15286 commits selected Shader/Look integration;894be9b9 only commits
+previously unstaged verdict history, not another shader change or new broad approval. The new #75 follow-up clarifies the earlier14.5fps app was at5% battery
+unplugged; charging ran30fps, with34.2/34.0ms new/old look cost. This separate review app was
+uninstalled and its APK removed. It is not the0.3.0 candidate, other37 species, physicaliOS or
+endurance acceptance; the same three-species/form look scope remains.3488a384
 commits installed Microraptor retakes with motion approval; size stays provisional.
 9e455a7f/f1e0f361 commit Suchomimus/Dilophosaurus replacement sets, motion/install and size
 approved beside the Swamp eight, explicitly not phone-checked. Report findings and whole
@@ -184,12 +187,13 @@ source/native qualification remain; these are no longer merely uninstalled candi
 untouched old sets. Six other Swamp sets’ compression-import corrections change no PNG
 footage and add no phone acceptance. Cohorts remain10/11/19; Shunosaurus’s named acceptance
 and the immutable October19 public still pack stay unchanged.
-New owner-local Diplodocus dig/happy/nap has Nov26 install and Nov27 desktop approval beside
-Rex. The12-take working recipe/report is uncommitted; sizing/findings, dedicated reveal,
-whole-source and phone scope remain open. Brachio’s new video-r2 front attempt stopped after
-rejected alternatives, with nothing filmed/installed/committed; R8/legacy banks/public still
-remain. Local heading-entry work is cosmetic, not a gameplay-odds change. These scopes add
-no complete-package count or measured accepted-output rate.
+29784d9d now commits the Diplodocus dig/happy/nap package, recipe/shop/assets and facing data,
+retaining the Nov26 install request/Nov27 desktop approval beside Rex. Existing12-take report,
+provisional sizing/findings, dedicated-reveal/current-consumer and phone limits remain; source
+commit is no complete contract. e79d9110 also commits the four-Giant stride/facing and card work;
+old reports do not qualify the changed settings or prove native results. Brachio video-r2
+remains stopped with no new filmed/installed package; R8/legacy bank and public still stay.
+These commits add no accepted-package count, all40 native approval or measured output rate.
 
 All five now have runtime scenery: Forest c99a15bcfb; Giants 1ee79f5bbd; Swamp/Fernlands
 5787cfb9f5; Snow 2f5aea6e76 through 25c020d06e. Retire old concept-only/absent-runtime,
@@ -392,11 +396,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the November30 owner snapshot records shared website main
+Publication coordination: the December1 owner snapshot records shared website main
 `850361a5f327bfa90fc3c04627a04d29b4d20c86`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified production`0097d66ef35be5271f10581472297b85bbe35fbd` for this update.
+verified production`d53104d70362d7a1b712fe5de2d149bad6b9fb41` for this update.
 That production base includes Wobblings privacy work. Preserve both unrelated owner
 files and reconcile ancestry/owner-before evidence before publication.
 
