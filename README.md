@@ -65,7 +65,7 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 1**, not an invented November
+remain distinct. Latest director audit is **December 2**, not an invented November
 2/3 audit. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
@@ -73,12 +73,14 @@ actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
 with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan is now appended as the fifth weekly archive, with only its actual November30 outcome added to its original note; all daily/priorities/parking/checkpoint/dependency content is preserved. The first four archives remain exact. Its review-only checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open. The current verification plan is November30–December6. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority remains the next compatible gift/ticket candidate and reconciled rollout receipt; delivered972 keeps its prior scope.
 
-The December1 morning review records committed variant, Diplodocus and Giant movement/card
-integration, followed by source cut`v0.3.0-beta` at8443c6a5. The release lane creates its tag
-before delivery; version strings/tag establish neither a signed package nor an upload/track
-result. No newer matching delivery/apply, actual gift or broad native/recovery/public receipt
-was located. Valid972 evidence remains scoped, and December1 is superseded launch history.
-Tuesday retains the planned store-prerequisite review; January14 and conditional phases stay.
+The December2 morning review records18abb477's approved Mystery Egg Bag catalog extension
+across all five existing islands and the owner's specific hosted-alpha apply receipt for
+migration20261201010000. One bag contains25 eggs, with one purchase per owned/opened island
+per New York date; built-capacity gates6/12 and the25×cheapest-core-egg price rule stay.
+This post-tag change touches no client files: neither particular signed-client consumption
+nor a new-client requirement is inferred. Three-island beta access, the independent ticket
+rollout conflict and gift/native/recovery/public gates stay open. Wednesday retains the
+planned candidate qualification; valid972, January14 and conditional phases keep their scopes.
 
 Frozair’s active November23 Pigeon#55 decision
 `f349fcac-3e9e-4b1b-b901-2f3b0b679b90` replaces **December1 with January14,2027**,
@@ -90,7 +92,7 @@ An alpha wipe still requires Frozair’s release go-ahead.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−23 as of Dec1
+**30 whole-source packages pending qualification**; `daysToFreeze` is−24 as of Dec2
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -289,10 +291,15 @@ Model scopes differ: the default sanctuary mode covers Forest/Giants; opt-in all
 and recorded-visit modes cover later progression. The ticket model committed in9352ddaa now
 accumulates expected fractional finds, spends them into crafts/events and feeds variant output
 back into later finds. It omits sampled drop/collection outcomes, ticket recipe coin bills, craft slots
-and island-bound ticket identity; Egg Bag/dino-level scope also remains incomplete. The recorded
-60-day/16-seed trial used Meteor×25 rather than selected×50 and differs in hatch-turn handling,
-so it is not verification of the final combined rules. Reward totals and weekly projections
-are diagnostics, not player forecasts. The retained five-island persona model and older 32-seed/ten-day
+and island-bound ticket identity; dino-level/founder and Egg Finder scope remain omitted. The recorded
+60-day/16-seed ticket trial used Meteor×25 rather than selected×50 and differs in hatch-turn handling,
+so it is not verification of the final combined rules. The newer18abb477 optional
+`--egg-bag --all-islands` diagnostic models the approved Bag catalog, purchases and paid-share
+releases, with nest coin behavior when configured. Its recorded comparison did not enable
+ticket-item/craft options; propagation into those optional code paths is not combined proof.
+The owner accepted this bounded model direction for player testing, not player pacing/native
+acceptance. Reward totals and weekly projections are diagnostics, not player forecasts.
+The retained five-island persona model and older 32-seed/ten-day
 capsule are historical; the latter's Snowy result was coin/space affordability
 without its full gate/gameplay. Do not apply those times to the new ladder.
 Historical source108 cannot accept the current combined game. Sim-only egg-luck
@@ -396,11 +403,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December1 owner snapshot records shared website main
+Publication coordination: the December2 owner snapshot records shared website main
 `850361a5f327bfa90fc3c04627a04d29b4d20c86`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified production`d53104d70362d7a1b712fe5de2d149bad6b9fb41` for this update.
+verified production`edd4a63fd230be8f2a364fab69b3de5f888a62a7` for this update.
 That production base includes Wobblings privacy work. Preserve both unrelated owner
 files and reconcile ancestry/owner-before evidence before publication.
 

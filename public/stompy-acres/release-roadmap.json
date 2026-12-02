@@ -3,8 +3,8 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-01",
-  "nextReview": "2026-12-02",
+  "asOf": "2026-12-02",
+  "nextReview": "2026-12-03",
   "timezone": "America/Chicago",
   "health": "Critical risk",
   "healthNote": "Ticket/nest/UI source is committed, including selected×3 item finds and coin nest purchases. Scoped alpha/phone observations exist, but exact rollout/candidate alignment remains unreconciled. Gift/store grants, thirty source contracts and broad native/recovery/legal/store gates remain open. Jan14 and all forty/five islands stay.",
@@ -433,7 +433,7 @@
         47
       ],
       "status": "Finds/nests committed · rollout unresolved",
-      "why": "9352ddaa commits15% Gold/10% Rainbow/10% Meteor ticket odds and the newer selected×3 ticket-item finds;3abdf826 commits coin nest buying. Five-item recipes, matching variant boosts and coin bills/craft times stay. Committed Numbers labels24020000 on alpha while committed MVP retains the last explicit compatible-client hold. Scoped alpha/phone observations exist, but a reconciled apply receipt and compatible build manifest were not located; exact current rollout remains unresolved.",
+      "why": "9352ddaa commits15% Gold/10% Rainbow/10% Meteor ticket odds and the newer selected×3 ticket-item finds;3abdf826 commits coin nest buying. Five-item recipes, matching variant boosts and coin bills/craft times stay. Committed Numbers labels24020000 on alpha while committed MVP retains the last explicit compatible-client hold. Scoped alpha/phone observations exist, but a reconciled apply receipt and compatible build manifest were not located; exact current rollout remains unresolved. Separately,18abb477 commits the approved Mystery Egg Bag catalog across all five existing islands; the owner records migration20261201010000 applied to hosted alpha. One bag contains25 eggs, with one purchase per owned/opened island per New York date; built-capacity gates6/12 and the25×cheapest-core-egg price rule stay. This specific apply does not settle the ticket rollout conflict or expand beta access.",
       "doneWhen": "Reconcile the current migration/build inputs and qualify the selected stronger tickets,×3 item finds and coin nest rules together. Ticket recipe coin bills/slots/island-bound identity remain omitted from the partial crafting model; the separate nest-price branch includes nest costs but is not combined ticket+nest acceptance. Preserve intro/scheduled skies/cap scopes and paid legal/prices/checkout gates; no model outputs become player forecasts."
     },
     {
@@ -796,6 +796,10 @@
   ],
   "changes": [
     {
+      "date": "2026-12-02",
+      "text": "Mystery Egg Bags now cover all five existing islands in committed source, with the owner recording migration20261201010000 applied to hosted alpha. The new optional all-island model remains diagnostic; this specific catalog receipt changes neither beta access nor the unresolved ticket rollout, matching-client, gift, native/recovery or public gates."
+    },
+    {
       "date": "2026-12-01",
       "text": "Variant integration/verdict history, Diplodocus actions and Giant movement/card source are committed, followed by v0.3.0-beta source cut8443c6a5. Matching signed/uploaded/distributed delivery and full-bundle rollout remain unverified. The owner clarifies the earlier low-battery Moto review with a charging follow-up; no all40/current-candidate/endurance or source-cohort gate is closed."
     },
@@ -1009,6 +1013,10 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Five-island Mystery Egg Bag catalog and scoped alpha receipt · reviewedDec2",
+      "detail": "18abb477 commits the owner-selected every-island Bag extension; its commit and Numbers record migration20261201010000 applied to hosted alpha. One bag contains25 eggs, with one purchase per owned/opened island per New York date, built-capacity gates6/12 and unchanged25×cheapest-core-egg pricing. The owner accepted the bounded optional --egg-bag --all-islands diagnostic; that recorded branch omits ticket-item/craft options, though nest coin costs are represented when configured. Composable model options do not establish a combined-rule or player-pacing pass. No client files changed: this post-tag server/catalog apply proves neither a particular signed client’s consumption nor a new-client requirement. Three-island beta access, the separate ticket rollout conflict and all broader gates retain their prior scopes; maintenance made no hosted query."
+    },
     {
       "label": "Committed integration and beta source cut · reviewedDec1",
       "detail": "e79d9110 commits Giant movement/card work;16b15286 commits Shader/Look integration;894be9b9 only commits previously unstaged verdict history, not another shader change or broad acceptance;29784d9d commits Diplodocus actions. Existing scoped judgments/report inputs retain their limits.8443c6a5/v0.3.0-beta updates source version strings; the release lane creates its tag before delivery. No newer matching signed/package/upload/store-track, backend apply, actual gift or broad native/recovery/public receipt was located. This is source preparation, not a failed or accepted delivery."
@@ -1518,7 +1526,7 @@
           57,
           58
         ],
-        "outcome": "The v0.3.0-beta tag at8443c6a5 is a source cut; matching signed/uploaded/distributed delivery is unverified in reviewed receipts. Pin the compatible gift/ticket/nest binary and reconciled backend inputs. Gift/plugin/iOS15 and valid972 smoke retain their scopes; no new real-store gift grant is established.",
+        "outcome": "The v0.3.0-beta tag at8443c6a5 is a source cut; matching signed/uploaded/distributed delivery is unverified in reviewed receipts. Pin the compatible gift/ticket/nest binary and reconciled backend inputs. Gift/plugin/iOS15 and valid972 smoke retain their scopes; no new real-store gift grant is established. The separate post-tag Mystery Bag catalog apply establishes neither a particular signed client’s consumption nor a new-client requirement.",
         "species": [
           "Gift backend: deployed",
           "Next client: unqualified",
@@ -1558,7 +1566,7 @@
           57,
           58
         ],
-        "outcome": "Stronger tickets,×3 item finds and coin nest purchases are source-committed. Committed rollout documents still conflict; reconcile apply/build receipts without treating bounded alpha/phone observations as full alignment. Legal/prices/checkout and recovery remain open; model diagnostics are not player forecasts.",
+        "outcome": "Stronger tickets,×3 item finds and coin nest purchases are source-committed. Committed rollout documents still conflict; reconcile apply/build receipts without treating bounded alpha/phone observations as full alignment. Legal/prices/checkout and recovery remain open; model diagnostics are not player forecasts. The owner records the five-island Mystery Bag catalog applied to alpha; that specific receipt leaves the ticket conflict and candidate gates open.",
         "species": [
           "Finds/nests: committed",
           "Rollout: unresolved",
@@ -1569,13 +1577,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays40/40. Diplodocus actions and variant/movement/card integration are now committed, without a new whole-contract, reveal or native acceptance. Earlier scoped approvals remain; Brachio stays stopped. OriginalNov8 freeze remains unmet, days−23 with null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays40/40. Diplodocus actions and variant/movement/card integration are now committed, without a new whole-contract, reveal or native acceptance. Earlier scoped approvals remain; Brachio stays stopped. OriginalNov8 freeze remains unmet, days−24 with null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -23,
+    "daysToFreeze": -24,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2002,8 +2010,8 @@
         "date": "2026-12-02",
         "label": "WED 02",
         "title": "Qualify gift, tickets and nest cases",
-        "focus": "With separately authorized native/store owners, qualify the matching gift eligibility, selected ticket/find rules, running-window odds display and coin-nest buying/persistence. Reuse completed cases only where the inputs still match.",
-        "proof": "Exact-candidate/backend case receipts, clear omissions and owner decisions for real-store/iOS15 coverage. This plan grants no build, install, hosted apply, store purchase or account operation."
+        "focus": "December2 morning review records the approved five-island Mystery Egg Bag catalog and owner-recorded alpha apply, with beta access unchanged. With separately authorized native/store owners, continue qualifying matching gift eligibility, selected ticket/find rules, running-window odds display and coin-nest buying/persistence; reuse cases only where inputs match.",
+        "proof": "Scoped Bag migration/source and optional-model receipts are recorded; no particular signed-client consumption or new-client requirement follows. Exact-candidate/backend gift/ticket/nest cases and real-store/iOS15 decisions remain pending. This plan grants no build, install, hosted apply, store purchase or account operation."
       },
       {
         "id": "thu-03",
