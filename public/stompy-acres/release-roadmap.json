@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-02",
-  "nextReview": "2026-12-03",
+  "asOf": "2026-12-03",
+  "nextReview": "2026-12-04",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Ticket/nest/UI source is committed, including selected×3 item finds and coin nest purchases. Scoped alpha/phone observations exist, but exact rollout/candidate alignment remains unreconciled. Gift/store grants, thirty source contracts and broad native/recovery/legal/store gates remain open. Jan14 and all forty/five islands stay.",
+  "healthNote": "Committed Ranch source cannot load; a correction is local and must be retained in the next candidate. Rex’s approved loop, selected Shiny/Glow and local play previews add scoped progress. Current combined native/store, package, rollout and recovery gates stay open; Jan14 and forty/five remain.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -317,17 +317,18 @@
     {
       "id": "beta-reward",
       "lane": "now",
-      "title": "Prove the next gift + ticket build",
+      "title": "Land the corrected candidate",
       "owner": "Native/store owners · Frozair opening decision",
       "due": "Before coordinated store opening",
       "refs": [
         55,
         57,
-        58
+        58,
+        86
       ],
-      "status": "Backend deployed · phone/store proof open",
-      "why": "Gift backend/plugin scopes remain recorded, with no accepted compatible signed candidate or phone/real-store gift grant located.9352ddaa/3abdf826 commit ticket/finds/nest/UI source, separate from972. Committed Numbers labels24020000 on alpha while committed MVP retains the last explicit compatible-client hold. Scoped alpha/phone observations exist, but a reconciled apply receipt and compatible build manifest were not located; exact current rollout remains unresolved.",
-      "doneWhen": "Pin the matching binary/backend inputs and reconcile rollout receipts, then qualify gift eligibility, ticket/active-window odds, item finds and coin nest buying/persistence on authorized phone/store paths. Google setup and the iOS15 gift gap remain open. Reuse valid972 smoke without treating source integration or scoped observations as whole-candidate acceptance."
+      "status": "HEAD cannot load · correction local",
+      "why": "Frozair approved #86’s “B, guided loop” design Dec2 and held the v0.3 beta push to finish onboarding. Committed 3eebe197 Ranch cannot load because two misplaced _initial_spawns lines interrupt indented scopes; the correction is local. Separately, a then-current fresh-account Moto debug loop covered the corrected guide behavior without script errors. Final words/look/lock treatment, dig duration and Rex tier remain owner choices. No price/timer/roll/reward/starting-coin or server-rule change follows. Gift/ticket rollout and exact combined candidate alignment remain open.",
+      "doneWhen": "Retain the repaired Ranch scopes in a loadable next committed candidate, then qualify that exact combined source/assets when authorized. Obtain Frozair’s final guide words/look/lock/duration judgment. Pin matching binary/backend inputs and reconcile ticket rollout before gift eligibility, active-window odds, item finds, coin-nest persistence and phone/store acceptance. Google setup/iOS15 gift coverage and broader recovery/load/endurance stay open; valid 972 smoke keeps its scope."
     },
     {
       "id": "fern-slice",
@@ -357,7 +358,7 @@
         29
       ],
       "status": "Scope fixed · capacity unproven",
-      "why": "Inventory40/40 and complete-source cohorts10/11/19 remain. Diplodocus actions, variant integration and Giant movement/card source are now committed, retaining their earlier scoped approvals and remaining qualification. Brachio’s latest front attempt stays stopped. Source preparation is not a new complete contract or accepted output rate.",
+      "why": "Inventory 40/40 and complete-source cohorts 10/11/19 remain. d3e6b4cb commits Frozair’s Shiny A/rose/Glow C selection. #87’s approved bounded pilot→batch produced 35 local/uncommitted side-play additions and a Pixel debug preview, not 35 complete accepted packages. Five preview texture-cap overages plus remaining eye/teeth/gait choices need owner disposition. Brachio stays stopped. Source, critic and preview progress establish no accepted-output rate.",
       "doneWhen": "Record accepted first packages, redos and rework after the unmet Nov8 freeze. Thirty source contracts remain under the Jan14 target. Assign credible capacity from accepted output; no replacement freeze, staff, budget or production rate is inferred."
     },
     {
@@ -403,7 +404,7 @@
         69
       ],
       "status": "Parked by Frozair",
-      "why": "Optional Forest polish stays parked except approved owner workflows.16b15286 commits selected Shader/Look integration;894be9b9 only commits verdict history, not another shader change or broad approval; this RainbowB/MeteorB phone judgment remains Rex/Nigersaurus/Stegosaurus only, including Shiny Meteor. Owner charging follow-up reports30fps and34.2/34.0ms new/old looks; the prior14.5fps review was at5% battery unplugged. This was a separate review app, not the current candidate, all40 or endurance acceptance.",
+      "why": "Optional Forest polish stays parked except approved owner workflows. d3e6b4cb commits Frozair’s Dec2 Shiny A/rose/Glow C selection; Suchomimus’s former iris concern is closed. Reveal/Book-photo/current-candidate phone qualification remains open. The older RainbowB/MeteorB Moto judgment stays Rex/Nigersaurus/Stegosaurus only, including Shiny Meteor; the charging follow-up’s 30fps and 34.2/34.0ms new/old looks retain their separate review-app scope. New look choices and #87’s local play preview establish neither all-40 nor endurance acceptance.",
       "doneWhen": "Resume optional polish only when Frozair reprioritizes it. Final launch-blocking combined native regressions still belong to #57."
     },
     {
@@ -530,6 +531,18 @@
   ],
   "decisions": [
     {
+      "title": "Rex guided opening",
+      "due": "2026-12-02",
+      "state": "Design approved · scoped debug loop reviewed · final owner judgment open",
+      "recommendation": "Frozair chose #86 “B, guided loop” and approved the written design, holding the v0.3 beta push for onboarding. The brand-new-island hatch→dig→collect→sell→buy→Back loop is built in working source; a then-current corrected Moto debug run covered it without script errors. Retain the separate local Ranch scope correction in the next source cut and qualify the exact combined candidate. Final words/look/lock presentation, dig duration and Rex’s Fernlands tier remain open. A second Workshop/upgrades/nests/boat/Nursery tour is not approved; no economy/server-rule or roster change follows."
+    },
+    {
+      "title": "Shiny A, rose and Glow C",
+      "due": "2026-12-02",
+      "state": "Owner selection committed · current-device qualification open",
+      "recommendation": "d3e6b4cb records #75’s selected body-wide Shiny stars, rose choice and near-white look-tinted Glow C. Suchomimus’s old iris concern is closed. Scoped render/source comparisons are owner receipts; the new choices have no new phone verdict and do not accept every form/species, actual reveal/Book-photo or current native candidate."
+    },
+    {
       "title": "The 40 and their homes are locked",
       "due": "2026-10-18",
       "recommendation": "Frozair approved the complete five-island roster. Iguanodon and Brachio are in Fernlands; the revised Snow eight are fixed. Casting is complete; final art and native acceptance remain.",
@@ -627,6 +640,20 @@
     }
   ],
   "risks": [
+    {
+      "title": "Retain Ranch load correction in the next source cut",
+      "level": "High",
+      "action": "Owner #86 review records committed 3eebe197 Ranch unable to load after partial staging misplaced two _initial_spawns lines. Text review confirms the scopes; the active working file has a local correction. Preserve it when assembling the next loadable committed candidate, then qualify the exact combined source/assets when authorized. The earlier Moto guide run is a separate snapshot receipt. This is a source-assembly risk, not an installed 972/997 failure diagnosis; maintenance ran no parser or game.",
+      "owner": "Release/source owner",
+      "due": "2026-12-03"
+    },
+    {
+      "title": "Local play preview exceeds five texture caps",
+      "level": "High",
+      "action": "#87’s 35 local/uncommitted play additions retain estimated preview overages: Pachyrhinosaurus +2.63MiB, Stegosaurus +2.21, Carbonemys +0.66, Suchomimus +0.34 and Therizinosaurus +0.34 (Theri 48MiB cap). No override or full-set owner acceptance is recorded. Resolve caps and remaining eye/teeth/gait judgments before whole-source/current-device acceptance; selected stills and cohorts stay.",
+      "owner": "Frozair + art/integration owners",
+      "due": "2026-12-03"
+    },
     {
       "title": "Original content freeze was unmet",
       "level": "Critical",
@@ -795,6 +822,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-03",
+      "text": "Frozair’s approved Rex loop is built in working source and has a scoped corrected Moto debug receipt. Committed Ranch source has a load failure with a local correction to retain in the next candidate; final guide words/look/duration and current combined qualification remain open. Shiny A/rose/Glow C is committed and 35 bounded play additions are a local/Pixel debug preview with cap/art/gait choices open. The owner’s scoped v0.3 shipping report coexists with the 997 onboarding hold and older track-specific 972 proof. Jan14, forty/five, cohorts and historical plans stay."
+    },
     {
       "date": "2026-12-02",
       "text": "Mystery Egg Bags now cover all five existing islands in committed source, with the owner recording migration20261201010000 applied to hosted alpha. The new optional all-island model remains diagnostic; this specific catalog receipt changes neither beta access nor the unresolved ticket rollout, matching-client, gift, native/recovery or public gates."
@@ -1013,6 +1044,26 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Approved Rex loop and scoped corrected Moto run · reviewedDec3",
+      "detail": "#86’s Dec2 approval selects “B, guided loop” and the written design; the owner held the v0.3 beta push to finish onboarding. The newer Dec3 03:15Z receipt covers two fresh-account Moto debug runs from then-current working source. Run1’s 26.3s find exceeded the old 15s hold; guide source now uses a 40s safety cap that ends at find landing. Corrected run2 held through 19.7s, kept the guide in Egg Shop through 100s/new Treasure and reached Buy in 0.6s, with no script errors. Final words/look/lock treatment, dig duration and Rex tier remain owner choices. No economic price/timer/roll/reward/starting-coin or server rule changed. Later WIP means this receipt does not qualify the current combined candidate."
+    },
+    {
+      "label": "Committed Ranch load defect and local correction · reviewedDec3",
+      "detail": "Owner #86 ledger says committed 3eebe197 Ranch cannot load. Read-only text inspection confirms two unindented _initial_spawns lines interrupt the depth-renderer branch and resident loop; active working source places them at class/completion scope. Retain those local corrections when assembling the next loadable source cut; staging guide hunks alone onto broken HEAD would preserve the defect. No exact manifest ties the current correction/current banks to the earlier Moto guide app. Maintenance ran no parser/game and changed no source. This does not diagnose installed 972/997 or withdraw older scoped art/native choices."
+    },
+    {
+      "label": "Committed Shiny A/rose/Glow C selection · reviewedDec3",
+      "detail": "d3e6b4cb and #75’s Dec2 owner choice commit Shiny’s painted shading/cream areas/body-wide twinkling stars, rose choice and Glow C’s near-white look-tinted 1.35× light with separate halo colour. Owner records 43 reveal sheets and six-species/24-frame source comparisons; these are scoped render receipts, not newly run checks. Suchomimus’s old iris concern is closed. No new phone judgment, actual reveal/Book-photo or every-form/every-species/current-candidate acceptance follows."
+    },
+    {
+      "label": "Bounded 35-play working preview and pending choices · reviewedDec3",
+      "detail": "#87’s later owner receipts supersede its old no-generation/no-spend description: fal pilot→batch was approved within $45; 35 side-play additions/retakes are installed locally/uncommitted and on Pixel as a debug preview. An earlier 8 fal/27 Flow mix was recorded before later retakes. Latest five Flow retakes leave Amargasaurus/Diplocaulus critic passes; Iguanodon eye flickers, Suchomimus teeth and weak Sarcosuchus remain owner choices. Five estimated texture-cap overages and front/back gait remain open; no override or full-set acceptance is recorded. 3eebe197 commits arrival/meeting source with offline fixture rates, not a phone measurement. Plays add no separate jump clips, new bank inventory, accepted-package count or output rate."
+    },
+    {
+      "label": "Owner v0.3 shipping report and exact delivery limits · reviewedDec3",
+      "detail": "#75’s Dec2 17:08Z comment separately owner-reports earlier Rainbow/Meteor 16b15286 pushed/shipped in v0.3.0-beta, superseding its earlier no-build/no-push status. It names no platform, track, build997, binary hash or acceptance identity; #86 separately says the owner is not pushing the 997 beta while finishing onboarding. Neither report carries later Shiny/Glow, meetings or guide WIP into an exact delivered candidate. Nov22 internal TestFlight/Play 0.2.0-beta972 remains the last track-specific receipt with signed smoke. A Dec3 local 0.3.0 APK is debuggable/version-code1, not proof of997 or an exact source/preview link. No public-beta start/span or current combined-candidate acceptance is established."
+    },
     {
       "label": "Five-island Mystery Egg Bag catalog and scoped alpha receipt · reviewedDec2",
       "detail": "18abb477 commits the owner-selected every-island Bag extension; its commit and Numbers record migration20261201010000 applied to hosted alpha. One bag contains25 eggs, with one purchase per owned/opened island per New York date, built-capacity gates6/12 and unchanged25×cheapest-core-egg pricing. The owner accepted the bounded optional --egg-bag --all-islands diagnostic; that recorded branch omits ticket-item/craft options, though nest coin costs are represented when configured. Composable model options do not establish a combined-rule or player-pacing pass. No client files changed: this post-tag server/catalog apply proves neither a particular signed client’s consumption nor a new-client requirement. Three-island beta access, the separate ticket rollout conflict and all broader gates retain their prior scopes; maintenance made no hosted query."
@@ -1511,46 +1562,48 @@
     }
   ],
   "firstWork": {
-    "title": "Prove the next gift + ticket build.",
+    "title": "Restore the candidate. Review Rex’s opening.",
     "note": "Jan14 replaces Dec1 by Frozair’s late-Nov23 date-only decision; forty/five homes stay. The complete Nov23–29 week is archived with its actual outcome; Nov30–Dec6 is current. The exact prior milestone/week version is retained in release-plan history; original missed checkpoints remain visible.",
     "items": [
       {
         "id": "native-first",
         "step": 1,
         "kind": "engine",
-        "title": "Prove the next build on phones",
+        "title": "Land the corrected candidate",
         "when": "Before coordinated store opening",
         "owner": "Native/store owners · Frozair opening decision",
         "refs": [
           55,
           57,
-          58
+          58,
+          86
         ],
-        "outcome": "The v0.3.0-beta tag at8443c6a5 is a source cut; matching signed/uploaded/distributed delivery is unverified in reviewed receipts. Pin the compatible gift/ticket/nest binary and reconciled backend inputs. Gift/plugin/iOS15 and valid972 smoke retain their scopes; no new real-store gift grant is established. The separate post-tag Mystery Bag catalog apply establishes neither a particular signed client’s consumption nor a new-client requirement.",
+        "outcome": "Committed 3eebe197 Ranch cannot load after partial staging misplaced two source lines; a correction is local. Retain the repaired scopes in the next source cut, then qualify that exact combined candidate. Separately, #86’s approved guided loop has a then-current Moto debug receipt without script errors; final words/look/lock treatment, dig duration and Rex tier remain Frozair’s review. The owner reports earlier v0.3 shipping and also holds the 997 push for onboarding; exact track/hash/current inputs remain unpinned. Gift/ticket, wider native/store and recovery gates stay open.",
         "species": [
-          "Gift backend: deployed",
-          "Next client: unqualified",
-          "Phone/store grant: open"
+          "HEAD: load failure",
+          "Correction: local",
+          "Rex loop: owner review"
         ]
       },
       {
         "id": "fern-art-first",
         "step": 2,
         "kind": "art",
-        "title": "Qualify the art already built",
+        "title": "Qualify play + selected looks",
         "when": "30 complete source contracts pending",
         "owner": "Frozair review · art owner production",
         "refs": [
           29,
           42,
           23,
-          75
+          75,
+          87
         ],
-        "outcome": "Inventory40/40 and cohorts10/11/19 stay. Diplodocus actions, variant and movement/card integration are committed, with earlier desktop/three-species Moto judgments still scoped. No new whole-source, reveal, all40 or phone-candidate gain follows. Brachio remains stopped; R8/legacy bank and approved public stills stay exact.",
+        "outcome": "Inventory 40/40 and cohorts 10/11/19 stay. d3e6b4cb commits the selected Shiny A/rose/Glow C look without a new phone/all-40 verdict. #87’s bounded pilot→batch authority produced 35 local/uncommitted play additions and a Pixel debug preview; five texture-cap overages and remaining eye/teeth/gait judgments need owner disposition. No whole-source or current native-candidate gain follows. Brachio stays stopped; R8/legacy bank, public stills and homes remain exact.",
         "species": [
-          "40 committed / 40 working",
-          "30 packages pending",
-          "Full launch: 40"
+          "35 local plays",
+          "5 cap estimates open",
+          "30 contracts pending"
         ]
       },
       {
@@ -1577,13 +1630,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays40/40. Diplodocus actions and variant/movement/card integration are now committed, without a new whole-contract, reveal or native acceptance. Earlier scoped approvals remain; Brachio stays stopped. OriginalNov8 freeze remains unmet, days−24 with null rates.",
+    "note": "Cohorts stay 10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays 40/40. Selected Shiny A/rose/Glow C is committed; 35 side-play additions are local/uncommitted with a Pixel debug preview, five cap overages and owner art/gait choices open. This adds no whole-contract, all-40 or current native acceptance. Brachio stays stopped; public stills/homes remain exact. Original Nov8 freeze remains unmet, days−25 with null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -24,
+    "daysToFreeze": -25,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2018,8 +2071,8 @@
         "date": "2026-12-03",
         "label": "THU 03",
         "title": "Review complete content and consumer scope",
-        "focus": "Qualify current creature/Book/reveal/variant/world consumers with their owners. Keep new local Giant strides/facing distinct from unchanged bank/report inputs and scoped historical art approvals.",
-        "proof": "Actual complete-contract/current-consumer/native dispositions and accepted output, or named pending cases. Thirty source contracts remain until explicit evidence changes them; no automatic retakes, art spending or casting changes."
+        "focus": "Qualify current creature/Book/reveal/variant/world consumers with their owners. Keep new local Giant strides/facing distinct from unchanged bank/report inputs and scoped historical art approvals. December3 actual review: Shiny A/rose/Glow C is committed; 35 bounded play additions remain local/uncommitted with a Pixel debug preview. The approved Rex loop has a separate then-current corrected Moto receipt, while committed Ranch has a load failure and a local correction to retain in the next candidate.",
+        "proof": "Actual complete-contract/current-consumer/native dispositions and accepted output, or named pending cases. Thirty source contracts remain until explicit evidence changes them; no automatic retakes, art spending or casting changes. Reviewed owner receipts add no complete-package count, output rate or current combined native acceptance. Five preview cap estimates and remaining eye/teeth/gait choices need owner disposition. Preserve the local Ranch correction in a loadable next source cut, then qualify exact combined inputs; final Rex words/look/lock treatment, dig duration and tier remain owner review. Owner-reported v0.3 shipping has no exact track/hash identity; 972 retains the last track-specific proof."
       },
       {
         "id": "fri-04",

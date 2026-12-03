@@ -65,13 +65,15 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 2**, not an invented November
+remain distinct. Latest director audit is **December 3**, not an invented November
 2/3 audit. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
-with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan is now appended as the fifth weekly archive, with only its actual November30 outcome added to its original note; all daily/priorities/parking/checkpoint/dependency content is preserved. The first four archives remain exact. Its review-only checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open. The current verification plan is November30–December6. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority remains the next compatible gift/ticket candidate and reconciled rollout receipt; delivered972 keeps its prior scope.
+with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan is now appended as the fifth weekly archive, with only its actual November30 outcome added to its original note; all daily/priorities/parking/checkpoint/dependency content is preserved. The first four archives remain exact. Its review-only checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open. The current verification plan is November30–December6. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to retain the local Ranch load correction in the next committed candidate,
+then review the approved Rex opening and qualify exact combined inputs. Gift/ticket
+rollout and delivered972 keep their separate scopes.
 
 The December2 morning review records18abb477's approved Mystery Egg Bag catalog extension
 across all five existing islands and the owner's specific hosted-alpha apply receipt for
@@ -81,6 +83,25 @@ This post-tag change touches no client files: neither particular signed-client c
 nor a new-client requirement is inferred. Three-island beta access, the independent ticket
 rollout conflict and gift/native/recovery/public gates stay open. Wednesday retains the
 planned candidate qualification; valid972, January14 and conditional phases keep their scopes.
+
+The December3 review records #86’s owner-approved “B, guided loop” design and
+the separate then-current fresh-account Moto debug runs. The corrected second guide
+run held through a19.7s find and100s in the shop without script errors. Its40s hold
+is a presentation safety cap that ends at find landing, not an economy retune.
+Final words/look/lock treatment, dig duration and Rex tier remain Frozair’s review;
+a second tour is not approved. No price/timer/roll/reward/starting-coin/server rule
+changes. Committed3eebe197 Ranch has two misplaced source lines and cannot load; a
+correction is local. The release owner must retain those repaired scopes in the next
+source cut, then qualify that exact combined source/assets. The earlier Moto app
+has no exact manifest link to today’s correction/current WIP banks.
+
+#75 separately owner-reports earlier Rainbow/Meteor16b15286 shipped in v0.3.0-beta,
+without platform/track/build997/hash identity. #86 also records the997 onboarding
+push hold. Neither carries later Shiny/Glow, meetings or guide WIP into an exact
+delivered candidate. Nov22 internalTestFlight/Play972 remains the last track-specific
+receipt with signed smoke. The new local0.3.0 APK is debug/version-code1, not proof
+of997 or an exact guide/Pixel-preview link. Public-beta dates and current combined
+acceptance remain open.
 
 Frozair’s active November23 Pigeon#55 decision
 `f349fcac-3e9e-4b1b-b901-2f3b0b679b90` replaces **December1 with January14,2027**,
@@ -92,7 +113,7 @@ An alpha wipe still requires Frozair’s release go-ahead.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−24 as of Dec2
+**30 whole-source packages pending qualification**; `daysToFreeze` is−25 as of Dec3
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -196,6 +217,19 @@ commit is no complete contract. e79d9110 also commits the four-Giant stride/faci
 old reports do not qualify the changed settings or prove native results. Brachio video-r2
 remains stopped with no new filmed/installed package; R8/legacy bank and public still stay.
 These commits add no accepted-package count, all40 native approval or measured output rate.
+
+December3 adds d3e6b4cb’s committed Shiny A/rose/Glow C owner selection. Suchomimus’s
+old iris concern is closed. Render/source comparisons are scoped receipts; no new
+phone, actual reveal/Book-photo or all-form/all-species current-candidate acceptance
+follows. #87’s later receipts authorize a bounded fal pilot→batch capped at$45;
+35 side-play additions/retakes are local/uncommitted and installed on Pixel as a debug
+preview. An earlier mix was recorded as8 fal/27 Flow before later retakes. Those leave Amarga/Diplocaulus critic
+passes, while Iguanodon eye flickers, Suchomimus teeth and weak Sarcosuchus still need
+owner judgment. Estimated texture-cap overages remain Pachyrhino+2.63MiB, Stego+2.21,
+Carbonemys+0.66, Sucho+0.34 and Theri+0.34 (Theri48MiB cap), without override/full-set
+acceptance. Front/back gait stays a separate choice. Play is no separate jump clip
+or35 new complete packages; inventory/cohorts/stills/homes remain unchanged.
+3eebe197’s arrival/meeting rates are offline fixtures, not phone measurements.
 
 All five now have runtime scenery: Forest c99a15bcfb; Giants 1ee79f5bbd; Swamp/Fernlands
 5787cfb9f5; Snow 2f5aea6e76 through 25c020d06e. Retire old concept-only/absent-runtime,
@@ -403,11 +437,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December2 owner snapshot records shared website main
+Publication coordination: the December3 owner snapshot records shared website main
 `850361a5f327bfa90fc3c04627a04d29b4d20c86`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified production`edd4a63fd230be8f2a364fab69b3de5f888a62a7` for this update.
+verified production`047e0fc1059e16e9a3f865494d3c36d32d0b4a66` for this update.
 That production base includes Wobblings privacy work. Preserve both unrelated owner
 files and reconcile ancestry/owner-before evidence before publication.
 
