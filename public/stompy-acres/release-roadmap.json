@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-03",
-  "nextReview": "2026-12-04",
+  "asOf": "2026-12-04",
+  "nextReview": "2026-12-05",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Committed Ranch source cannot load; a correction is local and must be retained in the next candidate. Rex’s approved loop, selected Shiny/Glow and local play previews add scoped progress. Current combined native/store, package, rollout and recovery gates stay open; Jan14 and forty/five remain.",
+  "healthNote": "Ranch’s source repair, 35 plays and Forest/Giants building sets are committed. Frozair likes Rex’s opening and selected its teaching direction; later working/debug refinements still need judgment. Four ordinary-cap estimates and exact combined native/store, package, rollout and recovery gates remain open; Jan14 and forty/five stay.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -36,7 +36,7 @@
       "liveSpecies": 8,
       "targetLabel": "8 / 8 source homes verified · final acceptance open",
       "status": "Runtime woodland updated · checks open",
-      "summary": "All eight approved looks are integrated. New bank, motion and UI refinements have source evidence; final device acceptance remains.",
+      "summary": "All eight approved looks are integrated. f078b832 commits a player-facing storehouse/Egg Shop/hatchery building set with fitted ground contact, shadows and a joining footpath. Whole creature/world/current-device acceptance remains open.",
       "ref": 49,
       "gateDate": "2026-11-01",
       "checks": [
@@ -53,7 +53,7 @@
         {
           "label": "World",
           "state": "partial",
-          "detail": "f7509b0365 revises the pine canopy and adds stony stream banks. The 26.9 to 26.5 fps Moto comparison describes the earlier beach pass. Stage, clearance and current phone checks remain."
+          "detail": "f078b832 commits the player-facing building set, wall-side meadow dressing, fitted contact/cast shadows, bare-earth pads and joining footpath. Earlier f7509b0365 canopy/stream-bank scenery remains; the26.9→26.5fps Moto comparison predates these buildings. Current building/native, stage, clearance and service checks remain open."
         },
         {
           "label": "Phone",
@@ -72,7 +72,7 @@
       "liveSpecies": 8,
       "targetLabel": "8 / 8 source homes verified · final acceptance open",
       "status": "Valley in runtime · qualification open",
-      "summary": "Committed source adds front and back walks for Diplodocus, corrects left-facing stride shifts and preserves Therizinosaurus’s grey claws and beak. Whole creature, world and device qualification remain open.",
+      "summary": "Committed source now includes selected directional retakes,35-play integration and Giant512px run/rest/dig clips. f418f991 adds a coherent player-facing stone/turf building set. Whole creature/world/current-device qualification remains open.",
       "ref": 23,
       "gateDate": "2026-11-08",
       "checks": [
@@ -84,12 +84,12 @@
         {
           "label": "Roster",
           "state": "partial",
-          "detail": "Therizinosaurus’s side idle and walk pass the recorded colour check. Diplodocus has front and back walks and run aliases. 7c0fa012f7 commits the checker’s 48 MiB Giants gameplay cap. Whole-package and current device checks remain open."
+          "detail": "cddda900 commits Frozair’s Giants gameplay cap48→80MiB;01b3a2d7 includes512px run/front-back rest/dig rebuilds and selected directional retakes. Current eight owner-report compressed estimates44.19–77.72MiB fit80; reveal remains32. These are estimates/source receipts, not measured device allocation or whole-package/current-phone acceptance."
         },
         {
           "label": "World",
           "state": "partial",
-          "detail": "f7509b0365 adds low taupe shore boulders, a taller cliff ring and a brighter meadow. The recorded 25.2 fps Moto result covers the earlier cliff and wider falls, before these changes. Stage, clearance and current phone checks remain."
+          "detail": "f418f991 commits stone/turf storehouse, canvas egg stall, dedicated stone-footed hatchery and fitted shadows/dry-earth pads, retaining the existing yard/paths. Earlier25.2fps Moto proof covers the older cliff/falls before these buildings. Stage, clearance, service and current native checks remain open."
         },
         {
           "label": "Phone",
@@ -317,7 +317,7 @@
     {
       "id": "beta-reward",
       "lane": "now",
-      "title": "Land the corrected candidate",
+      "title": "Review Rex. Pin the candidate",
       "owner": "Native/store owners · Frozair opening decision",
       "due": "Before coordinated store opening",
       "refs": [
@@ -326,9 +326,9 @@
         58,
         86
       ],
-      "status": "HEAD cannot load · correction local",
-      "why": "Frozair approved #86’s “B, guided loop” design Dec2 and held the v0.3 beta push to finish onboarding. Committed 3eebe197 Ranch cannot load because two misplaced _initial_spawns lines interrupt indented scopes; the correction is local. Separately, a then-current fresh-account Moto debug loop covered the corrected guide behavior without script errors. Final words/look/lock treatment, dig duration and Rex tier remain owner choices. No price/timer/roll/reward/starting-coin or server-rule change follows. Gift/ticket rollout and exact combined candidate alignment remain open.",
-      "doneWhen": "Retain the repaired Ranch scopes in a loadable next committed candidate, then qualify that exact combined source/assets when authorized. Obtain Frozair’s final guide words/look/lock/duration judgment. Pin matching binary/backend inputs and reconcile ticket rollout before gift eligibility, active-window odds, item finds, coin-nest persistence and phone/store acceptance. Google setup/iOS15 gift coverage and broader recovery/load/endurance stay open; valid 972 smoke keeps its scope."
+      "status": "Ranch repaired · Rex review ongoing",
+      "why": "01b3a2d7 commits the Ranch scope repair and closes yesterday’s source defect/local-only correction task. Frozair liked the animated Rex opening on Moto and selected egg-crazy personality, Rex teaching notices and the gift promise after first land. Latest working-source refinements have a scoped Dec3 debug install, without a subsequent complete owner verdict or exact combined source/assets/backend manifest. Backdrop A–D, 21 repeating notices, duration/presentation and Rex tier remain owner choices. No second tour, economy/server-rule or home change follows; gift/ticket alignment and wider qualification stay open.",
+      "doneWhen": "Obtain the remaining latest guide presentation/duration choices, then qualify exact combined committed source, working guide, assets and backend inputs when separately authorized. Preserve the closed Ranch source repair and earlier scoped owner phone judgments. Pin matching binary/backend inputs and reconcile ticket rollout before gift eligibility, active-window odds, item finds, coin-nest persistence and phone/store acceptance. Google setup/iOS15 gift coverage and broader recovery/load/endurance remain open; valid972 smoke keeps its scope."
     },
     {
       "id": "fern-slice",
@@ -358,7 +358,7 @@
         29
       ],
       "status": "Scope fixed · capacity unproven",
-      "why": "Inventory 40/40 and complete-source cohorts 10/11/19 remain. d3e6b4cb commits Frozair’s Shiny A/rose/Glow C selection. #87’s approved bounded pilot→batch produced 35 local/uncommitted side-play additions and a Pixel debug preview, not 35 complete accepted packages. Five preview texture-cap overages plus remaining eye/teeth/gait choices need owner disposition. Brachio stays stopped. Source, critic and preview progress establish no accepted-output rate.",
+      "why": "Inventory40/40 and complete-source cohorts10/11/19 remain. 01b3a2d7 commits35 play additions, selected directional retakes and Giant512px clips; cddda900 raises only Giants gameplay to80MiB. The current eight Giant estimates fit80; four ordinary-bank estimates exceed32 without a waiver. Critic/source and scoped Pixel/Moto previews do not establish complete packages, all40 native acceptance or an accepted-output rate. Brachio’s front attempt remains stopped; selected stills/homes stay.",
       "doneWhen": "Record accepted first packages, redos and rework after the unmet Nov8 freeze. Thirty source contracts remain under the Jan14 target. Assign credible capacity from accepted output; no replacement freeze, staff, budget or production rate is inferred."
     },
     {
@@ -404,7 +404,7 @@
         69
       ],
       "status": "Parked by Frozair",
-      "why": "Optional Forest polish stays parked except approved owner workflows. d3e6b4cb commits Frozair’s Dec2 Shiny A/rose/Glow C selection; Suchomimus’s former iris concern is closed. Reveal/Book-photo/current-candidate phone qualification remains open. The older RainbowB/MeteorB Moto judgment stays Rex/Nigersaurus/Stegosaurus only, including Shiny Meteor; the charging follow-up’s 30fps and 34.2/34.0ms new/old looks retain their separate review-app scope. New look choices and #87’s local play preview establish neither all-40 nor endurance acceptance.",
+      "why": "Optional Forest polish stays parked except approved owner workflows. Shiny A/rose/Glow C and Suchomimus’s closed old iris concern remain settled; #75 has no newer complete phone/reveal/Book verdict. 01b3a2d7 now commits35 plays and selected directional retakes with their scoped install/critic receipts, not all40 or endurance acceptance. The earlier three-species RainbowB/MeteorB Moto/charging review remains limited to that separate review app.",
       "doneWhen": "Resume optional polish only when Frozair reprioritizes it. Final launch-blocking combined native regressions still belong to #57."
     },
     {
@@ -451,7 +451,7 @@
         29
       ],
       "status": "40 residents locked · production open",
-      "why": "All forty have named banks and cohorts10/11/19 remain. Current owner Diplodocus actions are locally installed and desktop-approved; Brachio’s latest front attempt stopped without a new bank. Earlier scoped Micro/Sucho/Dilo and three-species Moto variant approvals retain their limits. Whole-source/current-consumer/native qualification remains open; approved public stills remain unchanged.",
+      "why": "All forty have named banks and cohorts10/11/19 remain. Diplodocus actions and the35-play/directional/Giant512px source package are committed; Brachio’s latest front attempt remains stopped. f078b832/f418f991 commit Forest/Giants player-facing building sets. Snow building work remains local owner work. Whole-source/current-consumer, navigation/service/stage/variant and final native qualification remain open; exact public stills, homes and habitat research dates stay.",
       "doneWhen": "All40 pass required source actions/reveal, variants, Book, voice and world stages, followed by final native acceptance. Keep exact homes/stills and accepted look exceptions; measure complete output and rework. The Nov23 decision changes launch to Jan14 only, without a roster cut or implied production permission."
     },
     {
@@ -530,6 +530,18 @@
     }
   ],
   "decisions": [
+    {
+      "title": "Rex personality and teaching direction",
+      "due": "2026-12-03",
+      "state": "Owner-selected · latest presentation review open",
+      "recommendation": "After liking Rex on Moto, Frozair selected egg-crazy personality, teaching notices spoken by Rex and the gift promise after first land. Hatchery positioning is liked; do not re-ask these settled choices. Latest fixes/debug installation are scoped progress, not the complete final verdict. Backdrop A–D,21 repeating notices, duration/presentation and Rex tier remain owner choices, without a second tour, economy/server-rule or roster change."
+    },
+    {
+      "title": "Giants gameplay80MiB",
+      "due": "2026-12-03",
+      "state": "Owner decision committed · device qualification open",
+      "recommendation": "cddda900 selects80MiB gameplay for Giants only, superseding48;01b3a2d7 commits the512px run/rest/dig rebuilds. Current Giant report estimates fit80, including Theri71.70. Ordinary gameplay/reveal32MiB and Shiny extras4 stay; no measured allocation, thermal/full-load or whole-contract acceptance follows. Four ordinary-cap overages retain their own owner disposition."
+    },
     {
       "title": "Rex guided opening",
       "due": "2026-12-02",
@@ -640,6 +652,20 @@
     }
   ],
   "risks": [
+    {
+      "title": "Ranch repair committed; qualify the combined candidate",
+      "level": "High",
+      "action": "01b3a2d7 closes Dec3’s Ranch source-load defect/local-only repair task. Retain that closure; do not repeat it as an untouched current failure or diagnose installed972/997. Exact combined committed assets/source plus later working Rex fixes still lack a pinned qualifying candidate/verdict. Current phone/store/gift/ticket/backend/recovery gates remain separate; maintenance ran no game/parser.",
+      "owner": "Release/source/native owners",
+      "due": "2026-12-04"
+    },
+    {
+      "title": "Four ordinary-bank texture estimates remain over32MiB",
+      "level": "High",
+      "action": "Current report estimates exceed ordinary32MiB for Pachyrhino+2.6328,Stego+2.2109,Carbonemys+0.4219 and Suchomimus+0.5859. No waiver or full-set acceptance was found. This supersedes Dec3’s five-overage list: Giants now has an owner-approved80MiB cap, with Theri71.7031 fitting it. Resolve remaining ordinary caps and owner art/front-gait choices before current-device/whole-source acceptance; estimates are not measured device allocations.",
+      "owner": "Frozair + art/integration owners",
+      "due": "2026-12-04"
+    },
     {
       "title": "Retain Ranch load correction in the next source cut",
       "level": "High",
@@ -822,6 +848,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-04",
+      "text": "01b3a2d7 commits the Ranch scope repair,35 plays, selected directional retakes and Giant512px clips. Yesterday’s source-load/local-only blocker is closed. Frozair likes Rex’s opening and chose its personality/teaching/gift timing; latest working/debug refinements still need final judgment. Giants gameplay is80MiB by owner choice; four ordinary-cap estimates remain. Forest/Giants building sets are committed. No complete-package, exact combined native/store/public/recovery or economy-rollout gain follows; Jan14/forty/five and all histories stay."
+    },
     {
       "date": "2026-12-03",
       "text": "Frozair’s approved Rex loop is built in working source and has a scoped corrected Moto debug receipt. Committed Ranch source has a load failure with a local correction to retain in the next candidate; final guide words/look/duration and current combined qualification remain open. Shiny A/rose/Glow C is committed and 35 bounded play additions are a local/Pixel debug preview with cap/art/gait choices open. The owner’s scoped v0.3 shipping report coexists with the 997 onboarding hold and older track-specific 972 proof. Jan14, forty/five, cohorts and historical plans stay."
@@ -1044,6 +1074,22 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Committed Ranch repair and Rex owner direction · reviewedDec4",
+      "detail": "01b3a2d7 explicitly repairs the misplaced Ranch declaration/reset/clear scopes from3eebe197, closing the recorded source defect and local-only correction task. Maintenance inspected text only, not a parser/game pass. #86 Dec3 owner Moto verdict “This looks good”/“I like Rex” is scoped progress; egg-crazy personality, Rex teaching notices and gift promise after first land are selected. Later feedback fixes are working source with a Dec3 17:51CST debug install, not a subsequent complete owner verdict or exact combined manifest. Backdrop A–D,21 repeating notices, duration/presentation and Rex tier stay open. No second tour, economic/server-rule or home change follows; earlier guide apps and972/997 retain their separate identity limits."
+    },
+    {
+      "label": "Committed plays and selected directional retakes · reviewedDec4",
+      "detail": "01b3a2d7 commits35 previously missing one-shot side plays, recipes/runtime banks/pages, approach timing/play-through consumers and selected directional replacements; no reveal bank changed. #87’s Dec3 owner receipts approve Spinosaurus front/back and selected Pachy front/back, Carbonemys/Edmontosaurus/Rhino back replacements with scoped Pixel debug refreshes. The latter three unhelpful new fronts were restored to prior bytes; remaining front shares stay limitations, not a new retake mandate. Bow/hop plays add no separate jump or35 whole-species acceptances. Iguanodon eye flickers, Suchomimus teeth, weak Sarcosuchus and wider source/current-native judgments remain. Historical8fal/27Flow mix precedes later retakes; bounded$45 authority confers no maintenance production/spend."
+    },
+    {
+      "label": "Selected Giants80MiB cap and current estimates · reviewedDec4",
+      "detail": "cddda900 commits Frozair’s Dec3 Giants gameplay48→80MiB decision, with scoped Dreadnoughtus-on-Moto look rationale;01b3a2d7 includes512px run/front-back rest/dig rebuilds. Ordinary gameplay/reveal remain32MiB and Shiny extras4. Read-only arithmetic on current owner reports estimates all eight Giants44.19–77.72MiB, including Theri71.7031, under80; no device allocation/performance pass follows. This supersedes Dec3’s five-overage list: four ordinary estimates remain Pachyrhino34.6328(+2.6328),Stego34.2109(+2.2109),Carbonemys32.4219(+0.4219),Suchomimus32.5859(+0.5859) against32, without waiver/full-set acceptance. No production checker was run by maintenance."
+    },
+    {
+      "label": "Forest and Giants building sets committed · reviewedDec4",
+      "detail": "f078b832 commits Forest’s player-facing storehouse/Egg Shop/hatchery, meadow dressing, ground contact/shadows, bare-earth pads and joining footpath. f418f991 commits Giants’ stone/turf storehouse, canvas egg stall, dedicated stone-footed hatchery and fitted shadows/pads while preserving its yard/paths. These are source/runtime integration receipts; no later building-specific native/full-loop/endurance acceptance was located. Active Snow building work stays uncommitted owner scope. Habitat/cast/research dates and stage/navigation/service/duplicates/variants/zoom/device gates remain unchanged."
+    },
     {
       "label": "Approved Rex loop and scoped corrected Moto run · reviewedDec3",
       "detail": "#86’s Dec2 approval selects “B, guided loop” and the written design; the owner held the v0.3 beta push to finish onboarding. The newer Dec3 03:15Z receipt covers two fresh-account Moto debug runs from then-current working source. Run1’s 26.3s find exceeded the old 15s hold; guide source now uses a 40s safety cap that ends at find landing. Corrected run2 held through 19.7s, kept the guide in Egg Shop through 100s/new Treasure and reached Buy in 0.6s, with no script errors. Final words/look/lock treatment, dig duration and Rex tier remain owner choices. No economic price/timer/roll/reward/starting-coin or server rule changed. Later WIP means this receipt does not qualify the current combined candidate."
@@ -1562,14 +1608,14 @@
     }
   ],
   "firstWork": {
-    "title": "Restore the candidate. Review Rex’s opening.",
+    "title": "Review Rex. Prove the candidate.",
     "note": "Jan14 replaces Dec1 by Frozair’s late-Nov23 date-only decision; forty/five homes stay. The complete Nov23–29 week is archived with its actual outcome; Nov30–Dec6 is current. The exact prior milestone/week version is retained in release-plan history; original missed checkpoints remain visible.",
     "items": [
       {
         "id": "native-first",
         "step": 1,
         "kind": "engine",
-        "title": "Land the corrected candidate",
+        "title": "Review Rex. Pin the candidate",
         "when": "Before coordinated store opening",
         "owner": "Native/store owners · Frozair opening decision",
         "refs": [
@@ -1578,18 +1624,18 @@
           58,
           86
         ],
-        "outcome": "Committed 3eebe197 Ranch cannot load after partial staging misplaced two source lines; a correction is local. Retain the repaired scopes in the next source cut, then qualify that exact combined candidate. Separately, #86’s approved guided loop has a then-current Moto debug receipt without script errors; final words/look/lock treatment, dig duration and Rex tier remain Frozair’s review. The owner reports earlier v0.3 shipping and also holds the 997 push for onboarding; exact track/hash/current inputs remain unpinned. Gift/ticket, wider native/store and recovery gates stay open.",
+        "outcome": "01b3a2d7 commits the Ranch scope repair: yesterday’s source-load blocker is closed, without a fresh full-candidate pass. Frozair’s Moto play-through liked Rex; egg-crazy personality, teaching notices and the gift promise after first land are selected. Later fixes have a scoped debug install, not a complete final owner verdict or exact combined manifest. Backdrop A–D, repeating notices, duration/presentation and Rex tier remain owner choices. The v0.3 shipping report, 997 onboarding hold and track-specific 972 proof keep their separate scopes; gift/ticket, native/store and recovery gates stay open.",
         "species": [
-          "HEAD: load failure",
-          "Correction: local",
-          "Rex loop: owner review"
+          "Ranch repair: committed",
+          "Rex: latest review open",
+          "Exact candidate: unpinned"
         ]
       },
       {
         "id": "fern-art-first",
         "step": 2,
         "kind": "art",
-        "title": "Qualify play + selected looks",
+        "title": "Qualify committed art",
         "when": "30 complete source contracts pending",
         "owner": "Frozair review · art owner production",
         "refs": [
@@ -1599,10 +1645,10 @@
           75,
           87
         ],
-        "outcome": "Inventory 40/40 and cohorts 10/11/19 stay. d3e6b4cb commits the selected Shiny A/rose/Glow C look without a new phone/all-40 verdict. #87’s bounded pilot→batch authority produced 35 local/uncommitted play additions and a Pixel debug preview; five texture-cap overages and remaining eye/teeth/gait judgments need owner disposition. No whole-source or current native-candidate gain follows. Brachio stays stopped; R8/legacy bank, public stills and homes remain exact.",
+        "outcome": "Inventory40/40 and cohorts10/11/19 stay. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips; Forest/Giants buildings are committed too. Giants’ selected gameplay cap is80MiB, while reveal/ordinary caps stay32. Four ordinary-bank estimates exceed32 without a waiver; remaining eye/teeth/front-gait and current-device judgments stay open. Selected Shiny A/rose/Glow C, BrachioR8/public stills and homes remain exact. No whole-contract, all40 or output-rate gain follows.",
         "species": [
-          "35 local plays",
-          "5 cap estimates open",
+          "35 plays: committed",
+          "4 cap estimates open",
           "30 contracts pending"
         ]
       },
@@ -1630,13 +1676,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay 10 integrated/11 redos/19 first packages pending complete source qualification; named inventory stays 40/40. Selected Shiny A/rose/Glow C is committed; 35 side-play additions are local/uncommitted with a Pixel debug preview, five cap overages and owner art/gait choices open. This adds no whole-contract, all-40 or current native acceptance. Brachio stays stopped; public stills/homes remain exact. Original Nov8 freeze remains unmet, days−25 with null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−26/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -25,
+    "daysToFreeze": -26,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2079,8 +2125,8 @@
         "date": "2026-12-04",
         "label": "FRI 04",
         "title": "Review recovery and paid-launch gates",
-        "focus": "Reconcile isolated restore/load and broader current-candidate recovery with operations owners, and paid-ticket prices/legal/privacy/checkout review with accountable owners. Existing monitoring and private backup scopes remain recorded.",
-        "proof": "Authorized recovery/legal/store findings or explicit holds. No new staging spend, hosted reset, policy/form change, legal clearance or paid rollout is inferred from planning."
+        "focus": "Reconcile isolated restore/load and broader current-candidate recovery with operations owners, and paid-ticket prices/legal/privacy/checkout review with accountable owners. Existing monitoring and private backup scopes remain recorded. December4 actual review:01b3a2d7 closes the recorded Ranch source defect and commits35 plays/directional/Giant512px work; Forest/Giants buildings and the80MiB Giants cap are source progress. Frozair’s Rex play-through/selected teaching direction and later scoped debug install remain distinct from the exact current combined candidate.",
+        "proof": "Authorized recovery/legal/store findings or explicit holds. No new staging spend, hosted reset, policy/form change, legal clearance or paid rollout is inferred from planning. No new recovery/legal/store/hosted receipt or seven-day public span was found. Four ordinary-cap estimates and latest Rex/art presentation choices remain open; current source/phone snapshot progress adds no complete-package count or full native acceptance. January14, exact40/five, history and this complete week remain."
       },
       {
         "id": "sat-05",
