@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-04",
-  "nextReview": "2026-12-05",
+  "asOf": "2026-12-06",
+  "nextReview": "2026-12-07",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Ranch’s source repair, 35 plays and Forest/Giants building sets are committed. Frozair likes Rex’s opening and selected its teaching direction; later working/debug refinements still need judgment. Four ordinary-cap estimates and exact combined native/store, package, rollout and recovery gates remain open; Jan14 and forty/five stay.",
+  "healthNote": "All five launch islands now have committed player-facing shop/storehouse/hatchery sets, with Snow/Swamp/Fernlands joining Forest/Giants. This is source progress, not new native/world acceptance. Rex’s latest review, four ordinary-cap estimates and exact combined candidate/store/rollout/recovery gates remain open; Jan14 and forty/five stay.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -108,7 +108,7 @@
       "liveSpecies": 8,
       "targetLabel": "8 / 8 source homes verified · final acceptance open",
       "status": "Coming soon in beta · launch checks open",
-      "summary": "Eight source residents verified. Two older packages need approved-design redos, six first packages and a proven wet-bank presentation remain.",
+      "summary": "Eight source residents verified. Two older packages need approved-design redos, six first packages and a proven wet-bank presentation remain. 4811f2 commits a dedicated mossy player-facing building set; stage/service/current-native qualification remains open.",
       "ref": 24,
       "gateDate": "2026-11-08",
       "checks": [
@@ -120,12 +120,12 @@
         {
           "label": "Roster",
           "state": "partial",
-          "detail": "Carbonemys is committed; Edaphosaurus, Nigersaurus, Diplocaulus, Sarcosuchus and Titanoboa now have local ranch/reveal banks. New Sarco/Titan sets were built for later judgment, with finish/join and provisional stride findings open. Complete source counts remain two redos and six first packages pending qualification."
+          "detail": "All eight Swamp species have committed named ranch/reveal banks. Recorded finish/join and provisional-stride findings, current consumers and native qualification remain open. Complete source counts remain two redos and six first packages pending qualification."
         },
         {
           "label": "World",
           "state": "partial",
-          "detail": "5be0085a65, 6dc07b2b25 and ba8c44a27e add taller cypress, a winding jade stream, footbridges, a lily pool and cascade, cattails, logs and mangroves. A scoped Moto comparison covers the earlier stream-render order change. Current stage, clearance and water-entry qualification remains."
+          "detail": "4811f2 commits mossy stilted storehouse, reed-roofed Egg Shop and dedicated hut, bedded with moss/ferns/cattails; storehouse/hut draw at85% for the bridge and use no earth pad. Earlier cypress/jade-stream/bridge scenery remains. Prior scoped Moto scenery observations do not qualify this building set; stage, clearance, service and water-entry checks remain open."
         },
         {
           "label": "Phone",
@@ -144,7 +144,7 @@
       "liveSpecies": 8,
       "targetLabel": "8 / 8 source homes verified · final acceptance open",
       "status": "Glacier and eight cast sets in source",
-      "summary": "All eight Snow residents now have committed ranch banks, hatch reveals and shop art. Finish findings and complete qualification remain open. Snow still has one redo and seven first packages to qualify.",
+      "summary": "All eight Snow residents now have committed ranch banks, hatch reveals and shop art. Finish findings and complete qualification remain open. Snow still has one redo and seven first packages to qualify. 840d5f commits a dedicated player-facing log building set, without new world/device acceptance.",
       "ref": 25,
       "gateDate": "2026-11-08",
       "checks": [
@@ -161,7 +161,7 @@
         {
           "label": "World",
           "state": "partial",
-          "detail": "The glacier appears at land purchase 4 of 6. f7509b0365 changes the rim to flat-topped blocks with snow slabs and adds softer drifts. The 38.3 to 38.5 fps Moto comparison describes the earlier shore pass. Seasonal habitat, stage clearance and current phone checks remain."
+          "detail": "840d5f commits log storehouse/Egg Shop and dedicated snow-capped hatchery, snow/stone/cranberry wall dressing and lavender contact shadows, with no earth pad. The glacier still appears at land purchase4of6; earlier rim/drift scenery and seasonal habitat limits remain. The38.3→38.5fps shore comparison predates these buildings; stage, service clearance and current-native checks remain open."
         },
         {
           "label": "Phone",
@@ -180,7 +180,7 @@
       "liveSpecies": 8,
       "targetLabel": "8 / 8 source homes verified · final acceptance open",
       "status": "Coming soon in beta · launch checks open",
-      "summary": "Anky, Iguanodon, Stegosaurus, Microraptor and Anzu have committed creature sets. Brachio R8 has a three-take candidate while its legacy package remains installed. Complete qualification remains open, and Fernlands is coming soon in the beta.",
+      "summary": "Anky, Iguanodon, Stegosaurus, Microraptor and Anzu have committed creature sets. Brachio R8 has a three-take candidate while its legacy package remains installed. Complete qualification remains open, and Fernlands is coming soon in the beta. 4811f2 commits its own palm-frond/ochre-sandstone building set;644e4e corrects shop placement, without lifting native or coming-soon gates.",
       "ref": 29,
       "gateDate": "2026-10-25",
       "checks": [
@@ -197,7 +197,7 @@
         {
           "label": "World",
           "state": "partial",
-          "detail": "The fern valley now has an ochre sandstone cliff rim, golden-olive cap, dark-sand bay, dirt patches, fern clumps and a volcano behind the hot spring. 5be0085a65 and 6dc07b2b25 advance the locked scenery target. Final stages, clearance and device checks remain."
+          "detail": "4811f2 commits dedicated palm-frond/ochre-sandstone shop/storehouse/hatchery, curling ferns and sandy pads, replacing Forest building reuse. 644e4e moves the Egg Shop clear of the coastal rim to(19,12); the path now ends at each island’s actual shop. Earlier fern-valley/volcano/hot-spring scenery stays. Source placement is not proven navigation/service or stage/clearance/current-device acceptance."
         },
         {
           "label": "Phone",
@@ -327,7 +327,7 @@
         86
       ],
       "status": "Ranch repaired · Rex review ongoing",
-      "why": "01b3a2d7 commits the Ranch scope repair and closes yesterday’s source defect/local-only correction task. Frozair liked the animated Rex opening on Moto and selected egg-crazy personality, Rex teaching notices and the gift promise after first land. Latest working-source refinements have a scoped Dec3 debug install, without a subsequent complete owner verdict or exact combined source/assets/backend manifest. Backdrop A–D, 21 repeating notices, duration/presentation and Rex tier remain owner choices. No second tour, economy/server-rule or home change follows; gift/ticket alignment and wider qualification stay open.",
+      "why": "01b3a2d7 commits the Ranch scope repair and closes Dec3’s source defect/local-only correction task. Frozair liked the animated Rex opening on Moto and selected egg-crazy personality, Rex teaching notices and the gift promise after first land. Latest working-source refinements have a scoped Dec3 debug install, without a subsequent complete owner verdict or exact combined source/assets/backend manifest. Backdrop A–D, 21 repeating notices, duration/presentation and Rex tier remain owner choices. No second tour, economy/server-rule or home change follows; gift/ticket alignment and wider qualification stay open.",
       "doneWhen": "Obtain the remaining latest guide presentation/duration choices, then qualify exact combined committed source, working guide, assets and backend inputs when separately authorized. Preserve the closed Ranch source repair and earlier scoped owner phone judgments. Pin matching binary/backend inputs and reconcile ticket rollout before gift eligibility, active-window odds, item finds, coin-nest persistence and phone/store acceptance. Google setup/iOS15 gift coverage and broader recovery/load/endurance remain open; valid972 smoke keeps its scope."
     },
     {
@@ -451,7 +451,7 @@
         29
       ],
       "status": "40 residents locked · production open",
-      "why": "All forty have named banks and cohorts10/11/19 remain. Diplodocus actions and the35-play/directional/Giant512px source package are committed; Brachio’s latest front attempt remains stopped. f078b832/f418f991 commit Forest/Giants player-facing building sets. Snow building work remains local owner work. Whole-source/current-consumer, navigation/service/stage/variant and final native qualification remain open; exact public stills, homes and habitat research dates stay.",
+      "why": "All forty have named banks and cohorts10/11/19 remain. Diplodocus actions and the35-play/directional/Giant512px source package are committed; Brachio’s latest front attempt remains stopped. Forestf078b832/Giantsf418f991 are joined by committed Snow840d5f and Swamp/Fern4811f2 player-facing shop/storehouse/hatchery sets. Fern644e4e moves its shop clear of the rim and routes the path to the actual shop. Whole-source/current-consumer, navigation/service/stage/variant and final native qualification remain open; exact public stills, homes and habitat research dates stay.",
       "doneWhen": "All40 pass required source actions/reveal, variants, Book, voice and world stages, followed by final native acceptance. Keep exact homes/stills and accepted look exceptions; measure complete output and rework. The Nov23 decision changes launch to Jan14 only, without a roster cut or implied production permission."
     },
     {
@@ -849,6 +849,10 @@
   ],
   "changes": [
     {
+      "date": "2026-12-06",
+      "text": "Snow840d5f, Swamp/Fern4811f2 and Fern shop/path placement644e4e are committed after the prior review: all five launch islands now have dedicated player-facing shop/storehouse/hatchery sets in source. Building-specific native/stage/service/full-loop acceptance remains open. Creature cohorts, Rex/economy/store/recovery receipts and January14/forty/five remain unchanged. Keep the complete Nov30–Dec6 plan through today; no December5 audit or early week outcome is invented."
+    },
+    {
       "date": "2026-12-04",
       "text": "01b3a2d7 commits the Ranch scope repair,35 plays, selected directional retakes and Giant512px clips. Yesterday’s source-load/local-only blocker is closed. Frozair likes Rex’s opening and chose its personality/teaching/gift timing; latest working/debug refinements still need final judgment. Giants gameplay is80MiB by owner choice; four ordinary-cap estimates remain. Forest/Giants building sets are committed. No complete-package, exact combined native/store/public/recovery or economy-rollout gain follows; Jan14/forty/five and all histories stay."
     },
@@ -1074,6 +1078,10 @@
     }
   ],
   "evidence": [
+    {
+      "label": "All-five building source coverage and Fern placement · reviewedDec6",
+      "detail": "Later December4 commits add Snow840d5f’s log storehouse/Egg Shop/snow-capped hatchery with snow dressing/lavender shadows, and Swamp/Fern4811f2’s dedicated mossy stilt/reed and palm-frond/ochre-sandstone sets. They join the earlier Forest/Giants sets; Snow is no longer local-only building work and Fern no longer reuses Forest buildings. Fern644e4e moves its shop clear of the coastal rim to(19,12), and source path construction reads the actual island shop placement. These are committed source/runtime integration receipts, not new building-specific native, all-five loop,16-resident, stage/clearance/service/variant/zoom or endurance acceptance. No habitat/cast/research-date change or whole-package/rate gain follows; maintenance ran no game/render/device/checker."
+    },
     {
       "label": "Committed Ranch repair and Rex owner direction · reviewedDec4",
       "detail": "01b3a2d7 explicitly repairs the misplaced Ranch declaration/reset/clear scopes from3eebe197, closing the recorded source defect and local-only correction task. Maintenance inspected text only, not a parser/game pass. #86 Dec3 owner Moto verdict “This looks good”/“I like Rex” is scoped progress; egg-crazy personality, Rex teaching notices and gift promise after first land are selected. Later feedback fixes are working source with a Dec3 17:51CST debug install, not a subsequent complete owner verdict or exact combined manifest. Backdrop A–D,21 repeating notices, duration/presentation and Rex tier stay open. No second tour, economic/server-rule or home change follows; earlier guide apps and972/997 retain their separate identity limits."
@@ -1624,7 +1632,7 @@
           58,
           86
         ],
-        "outcome": "01b3a2d7 commits the Ranch scope repair: yesterday’s source-load blocker is closed, without a fresh full-candidate pass. Frozair’s Moto play-through liked Rex; egg-crazy personality, teaching notices and the gift promise after first land are selected. Later fixes have a scoped debug install, not a complete final owner verdict or exact combined manifest. Backdrop A–D, repeating notices, duration/presentation and Rex tier remain owner choices. The v0.3 shipping report, 997 onboarding hold and track-specific 972 proof keep their separate scopes; gift/ticket, native/store and recovery gates stay open.",
+        "outcome": "01b3a2d7 commits the Ranch scope repair: Dec3’s source-load blocker is closed, without a fresh full-candidate pass. Frozair’s Moto play-through liked Rex; egg-crazy personality, teaching notices and the gift promise after first land are selected. Later fixes have a scoped debug install, not a complete final owner verdict or exact combined manifest. Backdrop A–D, repeating notices, duration/presentation and Rex tier remain owner choices. The v0.3 shipping report, 997 onboarding hold and track-specific 972 proof keep their separate scopes; gift/ticket, native/store and recovery gates stay open.",
         "species": [
           "Ranch repair: committed",
           "Rex: latest review open",
@@ -1645,7 +1653,7 @@
           75,
           87
         ],
-        "outcome": "Inventory40/40 and cohorts10/11/19 stay. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips; Forest/Giants buildings are committed too. Giants’ selected gameplay cap is80MiB, while reveal/ordinary caps stay32. Four ordinary-bank estimates exceed32 without a waiver; remaining eye/teeth/front-gait and current-device judgments stay open. Selected Shiny A/rose/Glow C, BrachioR8/public stills and homes remain exact. No whole-contract, all40 or output-rate gain follows.",
+        "outcome": "Inventory40/40 and cohorts10/11/19 stay. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. All five launch building sets are committed: Snow840d5f, Swamp/Fern4811f2 and Fern shop/path placement644e4e join Forest/Giants. Their stage/service/current-native qualification remains open. Giants’ selected gameplay cap is80MiB, while reveal/ordinary caps stay32. Four ordinary-bank estimates exceed32 without a waiver; remaining eye/teeth/front-gait and current-device judgments stay open. Selected Shiny A/rose/Glow C, BrachioR8/public stills and homes remain exact. No whole-contract, all40 or output-rate gain follows.",
         "species": [
           "35 plays: committed",
           "4 cap estimates open",
@@ -1676,13 +1684,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−26/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−28/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -26,
+    "daysToFreeze": -28,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2141,8 +2149,8 @@
         "date": "2026-12-06",
         "label": "SUN 06",
         "title": "Review prerequisites and accountable next work",
-        "focus": "Review actual accepted content, compatible-candidate/gift/store, ticket/legal, recovery and public-beta states under January14 direction. Keep conditional opening,7+actual December days and aboutJan5 Apple final delivery scoped to their receipts.",
-        "proof": "A dated prerequisite review and actual remaining work. Keep this full week through the day; reconcile late receipts and record the actual outcome before archiving it or creating another dated plan."
+        "focus": "Review actual accepted content, compatible-candidate/gift/store, ticket/legal, recovery and public-beta states under January14 direction. Keep conditional opening,7+actual December days and aboutJan5 Apple final delivery scoped to their receipts. December6 actual review: Snow840d5f, Swamp/Fern4811f2 and Fern shop/path placement644e4e complete committed player-facing building source coverage for all five launch islands. This source progress leaves current native, stage/service and broader prerequisite acceptance separate.",
+        "proof": "A dated prerequisite review and actual remaining work. Keep this full week through the day; reconcile late receipts and record the actual outcome before archiving it or creating another dated plan. Reviewed native/Rex/economy/rollout receipts are unchanged from December4; no December5 audit is invented. Broader combined-candidate/public/recovery proof remains unpassed in reviewed evidence. Today is the final due day, not an early full-week outcome; retain the complete plan through the day and reconcile late receipts at/afterDecember7."
       }
     ],
     "parking": [

@@ -65,14 +65,14 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 4**, not an invented November
-2/3 audit. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 6**; no December5 director audit occurred, and no
+November2/3 audit is invented. Next review is December7. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
 with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan is now appended as the fifth weekly archive, with only its actual November30 outcome added to its original note; all daily/priorities/parking/checkpoint/dependency content is preserved. The first four archives remain exact. Its review-only checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open. The current verification plan is November30–December6. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to review the latest Rex opening and qualify exact combined candidate inputs.
-01b3a2d7 now commits the Ranch scope repair; yesterday’s source defect/local-only
+01b3a2d7 now commits the Ranch scope repair; Dec3’s source defect/local-only
 correction task is closed. Gift/ticket rollout and delivered972 keep their separate scopes.
 
 The December2 morning review records18abb477's approved Mystery Egg Bag catalog extension
@@ -97,7 +97,7 @@ landing as a presentation safety cap; no dig-duration retune is accepted.
 3eebe197. Read-only source/owner evidence closes the recorded source-load defect and
 local-only correction task; maintenance ran no parser/game or fresh combined pass.
 The earlier guide/Moto snapshots do not qualify this exact new source/assets or the
-later working guide. Do not diagnose installed972/997 from yesterday’s source defect.
+later working guide. Do not diagnose installed972/997 from Dec3’s source defect.
 
 #75 separately owner-reports earlier Rainbow/Meteor16b15286 shipped in v0.3.0-beta,
 without platform/track/build997/hash identity. #86’s997 onboarding push hold remains
@@ -116,7 +116,7 @@ An alpha wipe still requires Frozair’s release go-ahead.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−26 as of Dec4
+**30 whole-source packages pending qualification**; `daysToFreeze` is−28 as of Dec6
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -254,12 +254,19 @@ zoom and exact-candidate phone checks. Scoped Moto full-land/16-resident observa
 cover individual scenery changes. The Giants purchase-five cliff and wider falls
 held 25.2 fps with 16 residents on full land. Later colour changes fall outside that
 comparison. All-five native acceptance remains open.
-December3 building source now adds f078b832’s player-facing Forest storehouse/Egg Shop/
-hatchery, fitted ground contact/shadows, meadow dressing and joining footpath, plus
-f418f991’s Giants stone/turf storehouse, canvas egg stall, stone-footed hatchery and
-fitted shadows/pads retaining its yard/paths. No later building-specific native/full-loop/
-endurance receipt was located; older scenery measurements do not qualify these sets.
-Snow building work remains active/local owner scope, with no habitat/cast/date change.
+The December6 review records all five launch building sets in committed source.
+Forestf078b832/Giantsf418f991 retain their earlier player-facing sets; later December4
+commits add Snow840d5f’s log storehouse/Egg Shop/snow-capped hatchery with snow dressing
+and lavender shadows, and Swamp/Fern4811f2’s dedicated mossy stilt/reed and palm-frond/
+ochre-sandstone sets. Snow is no longer local-only building work; Fern no longer reuses
+Forest buildings. Fern644e4e moves the shop clear of the coastal rim to(19,12), and
+source paths now end at the actual island shop. These are source/runtime integration
+receipts, not new building-specific native/full-loop/stage/service/clearance/endurance
+acceptance. Earlier scenery measurements do not qualify the new sets; exact habitat,
+cast and research dates remain. Rex/economy/rollout/store/recovery receipts and creature
+cohorts are unchanged from December4. No December5 director audit is invented.
+The complete Nov30–Dec6 plan stays through today, its final due day; record the actual
+outcome only after reconciling late receipts at/afterDecember7, before archiving it.
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
 chain, Fernlands starter/shop/Iguanodon hatch/work and kill/relaunch. Sell/expansion/
@@ -457,13 +464,14 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December4 owner snapshot records shared website main
+Publication coordination: the December6 owner snapshot records shared website main
 `850361a5f327bfa90fc3c04627a04d29b4d20c86`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified production`076cf838514cbc6b7080832deebd9e92744c5642` for this update.
-That production base includes Wobblings privacy work. Preserve both unrelated owner
-files and reconcile ancestry/owner-before evidence before publication.
+verified production`77b33b3b0eeb31ea20b16ee98344fdb974a61094` for this update.
+That already-published base adds the BlockRush social-bio route after70ae8ed and retains
+Wobblings privacy work. Preserve app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and
+all unrelated owner files; reconcile ancestry/owner-before evidence before publication.
 
 Run `node scripts/check-stompy-roadmap.mjs`, `node scripts/check-stompy-roster.mjs`
 and `node scripts/check-stompy-art-review.mjs`, then `npm run build`. Inspect intended
