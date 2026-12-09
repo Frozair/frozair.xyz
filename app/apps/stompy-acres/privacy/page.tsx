@@ -18,7 +18,7 @@ export default function StompyAcresPrivacyPage() {
               <h1 className="text-4xl md:text-5xl font-bold mb-6 text-left">Privacy Policy</h1>
 
               <div className="prose">
-                <p>Last updated: November 6, 2026</p>
+                <p>Last updated: December 8, 2026</p>
 
                 <h2 className="text-2xl font-semibold mt-8 mb-4">1. Introduction</h2>
                 <p>
@@ -66,6 +66,16 @@ export default function StompyAcresPrivacyPage() {
                     The player ID can connect activity across sessions and to a saved account;
                     these records are pseudonymous, not fully anonymous.
                   </li>
+                  <li>
+                    <strong>Feedback you choose to send.</strong> Settings has a &quot;Send
+                    feedback&quot; card. It sends what you pick (love it, something&apos;s broken or an
+                    idea), an optional 1&ndash;5 heart rating, an optional short note of up to 200
+                    letters, the App version and platform, stored with your player ID. The card asks
+                    you not to write your name, email or where you live, and our server blanks email
+                    addresses, social media handles, web links and long numbers such as phone numbers
+                    from notes before storing them. Feedback stays in our own database and is not sent
+                    to any feedback or analytics service.
+                  </li>
                 </ul>
                 <p>We do not request contacts, photos, location or payment details. We receive an email address or provider profile name only if you choose to sign in.</p>
 
@@ -74,6 +84,7 @@ export default function StompyAcresPrivacyPage() {
                   <li>To save and restore your game and keep it running while the App is closed.</li>
                   <li>To find and fix crashes and errors.</li>
                   <li>If you enable metrics, to understand gameplay and improve progression and game balance.</li>
+                  <li>If you send feedback, to find bugs and decide what to improve.</li>
                 </ul>
 
                 <h2 className="text-2xl font-semibold mt-8 mb-4">4. Third-Party Services</h2>
@@ -103,7 +114,8 @@ export default function StompyAcresPrivacyPage() {
                 <h2 className="text-2xl font-semibold mt-8 mb-4">6. Data Retention</h2>
                 <p>
                   Game saves, and any sign-in details, are kept for as long as the account exists.
-                  Crash reports are kept for 90 days. Delivered analytics queue records on our
+                  Crash reports are kept for 90 days. Feedback notes are deleted after 180 days, or
+                  sooner when the account is deleted. Delivered analytics queue records on our
                   server are removed after seven days. PostHog&apos;s current free plan provides a
                   one-year event query window; this is not a promise that records are automatically
                   deleted after one year. Analytics records may remain stored until removed using
