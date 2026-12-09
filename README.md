@@ -65,13 +65,13 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 7**; no December5 director audit occurred, and no
-November2/3 audit is invented. Next review is December8. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 9**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December10. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
-with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. The current verification plan is December7–13. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to review the latest Rex opening and qualify exact combined candidate inputs.
+with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. The current verification plan is December7–13. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to qualify the committed Rex opening and exact combined candidate inputs.
 01b3a2d7 now commits the Ranch scope repair; Dec3’s source defect/local-only
 correction task is closed. Gift/ticket rollout and delivered972 keep their separate scopes.
 
@@ -84,24 +84,34 @@ nor a new-client requirement is inferred. Three-island beta access, the independ
 rollout conflict and gift/native/recovery/public gates stay open. Wednesday retains the
 planned candidate qualification; valid972, January14 and conditional phases keep their scopes.
 
-The December4 review records Frozair’s own Moto verdicts “This looks good” and
-“I like Rex.” Egg-crazy personality, teaching notices spoken by Rex and the gift
-promise after first land are selected; hatchery positioning is liked. Latest working
-fixes have a scoped Dec3 17:51CST debug install, without a subsequent complete final
-owner verdict or exact combined source/assets/backend manifest. Backdrop A–D,21 repeating
-notices, duration/presentation and Rex tier remain owner choices. No second tour,
-economy/server-rule or home change follows. The earlier40s guide hold ends at find
-landing as a presentation safety cap; no dig-duration retune is accepted.
+The December9 review records the Rex guided opening committed in a469c93e,
+followed by the owner-selected whole-body Rex on a soft shadow in13a5a057. This
+supersedes blanket guide-WIP and backdrop A–D-unpicked wording. Earlier “This looks
+good”/“I like Rex,” egg-crazy personality, Rex teaching notices, the gift promise after
+first land and liked hatchery framing keep their scopes. Frozair played December8
+word/placement changes on Pixel and reported next-step-card overlap;7752cc9c commits
+its correction,40px phrased lines and toast sequencing. The latest debug20261208d was
+installed on Pixel December8 23:16, explicitly not yet opened/played in that receipt.
+Final played words/shadow, remaining toast judgments and Rex tier stay open; no second
+tour, tier/home change or exact signed-candidate acceptance follows.
+
+7752cc9c also commits the selected shorter guided welcome find: one dig cycle and the
+first resident within its own five-second gallop of the storehouse. The owner records
+Leafy26.0→13.8s headlessly, without new phone timing. This supersedes the old unchanged-
+duration question for that welcome show only; ordinary economic timers, prices, rolls,
+rewards and server rules are unchanged. The40s guide hold remains a safety maximum
+ending at find landing. Owner game3204/0,flow741/0,placement713/0 and capture2505/0
+checks are dated snapshots, not maintenance runs or a complete current-native pass.
 
 01b3a2d7 explicitly commits the Ranch declaration/reset/clear scope repair from
 3eebe197. Read-only source/owner evidence closes the recorded source-load defect and
 local-only correction task; maintenance ran no parser/game or fresh combined pass.
-The earlier guide/Moto snapshots do not qualify this exact new source/assets or the
-later working guide. Do not diagnose installed972/997 from Dec3’s source defect.
+The earlier guide/Moto snapshots do not qualify the current combined source/assets
+and later committed guide fixes. Do not diagnose installed972/997 from Dec3’s source defect.
 
 #75 separately owner-reports earlier Rainbow/Meteor16b15286 shipped in v0.3.0-beta,
-without platform/track/build997/hash identity. #86’s997 onboarding push hold remains
-separate. Neither carries later Shiny/Glow, meetings/plays/buildings or guide WIP into
+without platform/track/build997/hash identity. #86’s historical997 onboarding push hold
+stays a separate dated report. Neither carries later Shiny/Glow, meetings/plays/buildings or committed guide fixes into
 an exact delivered candidate. Nov22 internalTestFlight/Play972 remains the last
 track-specific receipt with signed smoke. Later local/debug installs are real scoped
 receipts, not matching signed/public delivery or a qualified December testing span.
@@ -116,7 +126,7 @@ An alpha wipe still requires Frozair’s release go-ahead.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−29 as of Dec7
+**30 whole-source packages pending qualification**; `daysToFreeze` is−31 as of Dec9
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -269,6 +279,16 @@ The December7 review reconciles available late-Dec6 receipts before recording th
 Nov30–Dec6 PARTIAL source/scoped outcome and RECORDED review-only checkpoint. That complete
 plan is now archived intact with its outcome appended before the Dec7–13 verification plan.
 Unchanged pending prerequisites and routine archive work are not a new progress/failure alert.
+The December9 review adds actual source/alpha progress without creating a December8
+director audit.1b530543 records one beta player’s first Play early-access session and
+commits larger building tap boxes/reveal notes, a collection cue, smaller Small Sky
+bubbles and island-centred Titan shadows. No post-fix phone/full-loop/endurance receipt
+or exact track/build/public-opening/testing-span identity follows from that observation.
+2571aa46 commits consistent Tickets posters/copy/wallet/goal routing using existing
+server chance/now_chance/config values. Selected odds, bills, rates, timers and quotas
+stay. Creature banks/looks/budgets and model identities remain unchanged, with40/40
+inventory and10/11/19 cohorts; no new whole-contract acceptance or output rate follows.
+
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
 chain, Fernlands starter/shop/Iguanodon hatch/work and kill/relaunch. Sell/expansion/
@@ -311,8 +331,14 @@ to both stores. Approved six-tile Rex-narrated screenshots were uploaded Nov 9
 Frozair paused public beta for the event reward loop; no qualified signed/public
 Nov 9 start is established at the Nov 10 review. Preserve the original Nov 9–15
 window and actual test span rather than silently shifting dates. Store declaration
-readbacks and the eight-type iOS privacy preset are recorded in source.
-The website privacy text was updated separately. Public candidate distribution,
+readbacks retain their historical scopes. Owner December8 receipts now record the
+Customer Support App Privacy declaration published with nine data types and matching
+source presets. f4eb1f5d commits Settings feedback on the existing backend; owner docs
+record feedback and retention migrations20261208010000/20000 applied to alpha after
+scoped proofs. The separate published privacy commit e3947a0f records feedback and
+180-day retention; preserve it without roadmap-maintenance policy edits. Feedback
+remains explicitly deployed, not in a store build. No compatible signed-client send,
+live retention/deletion end-to-end or broad legal/kids approval is established. Public candidate distribution,
 remaining store review and full gameplay qualification remain open. Future Amber-ticket
 launch sales now have selected direction with legal/prices/checkout/rollout open;972 remains no-IAP.
 
@@ -466,14 +492,14 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December7 owner snapshot records shared website main
-`850361a5f327bfa90fc3c04627a04d29b4d20c86`, owner Beby privacy edits and untracked build info.
+Publication coordination: the December9 owner snapshot records shared website HEAD
+`3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified production`4d03d1f7f9f1b4b9380a9d55ab739a2c01cc0f53` for this update.
-That already-published base retains the BlockRush social-bio route, Wobblings privacy
-work and the December6 roadmap update. Preserve app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and
-all unrelated owner files; reconcile ancestry/owner-before evidence before publication.
+verified published owner privacy commit`e3947a0fba399d36f79d5a5190bd27753bae72ab`, a direct
+descendant of the December7 roadmap publication. Preserve that feedback/180-day policy,
+app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
+reconcile ancestry/owner-before evidence before publication.
 
 Run `node scripts/check-stompy-roadmap.mjs`, `node scripts/check-stompy-roster.mjs`
 and `node scripts/check-stompy-art-review.mjs`, then `npm run build`. Inspect intended

@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-07",
-  "nextReview": "2026-12-08",
+  "asOf": "2026-12-09",
+  "nextReview": "2026-12-10",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "All five launch islands now have committed player-facing shop/storehouse/hatchery sets, with Snow/Swamp/Fernlands joining Forest/Giants. This is source progress, not new native/world acceptance. Rex’s latest review, four ordinary-cap estimates and exact combined candidate/store/rollout/recovery gates remain open; Jan14 and forty/five stay.",
+  "healthNote": "Rex’s guided opening, shorter welcome find and phone-feedback layout fixes are committed. Settings feedback has owner-recorded alpha and privacy-disclosure receipts, separately from store-build delivery. Exact combined candidate, final played judgments, four ordinary-cap estimates and gift/ticket/store/recovery gates remain open; Jan14 and forty/five stay.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -317,7 +317,7 @@
     {
       "id": "beta-reward",
       "lane": "now",
-      "title": "Review Rex. Pin the candidate",
+      "title": "Qualify the committed Rex opening",
       "owner": "Native/store owners · Frozair opening decision",
       "due": "Before coordinated store opening",
       "refs": [
@@ -326,9 +326,9 @@
         58,
         86
       ],
-      "status": "Ranch repaired · Rex review ongoing",
-      "why": "01b3a2d7 commits the Ranch scope repair and closes Dec3’s source defect/local-only correction task. Frozair liked the animated Rex opening on Moto and selected egg-crazy personality, Rex teaching notices and the gift promise after first land. Latest working-source refinements have a scoped Dec3 debug install, without a subsequent complete owner verdict or exact combined source/assets/backend manifest. Backdrop A–D, 21 repeating notices, duration/presentation and Rex tier remain owner choices. No second tour, economy/server-rule or home change follows; gift/ticket alignment and wider qualification stay open.",
-      "doneWhen": "Obtain the remaining latest guide presentation/duration choices, then qualify exact combined committed source, working guide, assets and backend inputs when separately authorized. Preserve the closed Ranch source repair and earlier scoped owner phone judgments. Pin matching binary/backend inputs and reconcile ticket rollout before gift eligibility, active-window odds, item finds, coin-nest persistence and phone/store acceptance. Google setup/iOS15 gift coverage and broader recovery/load/endurance remain open; valid972 smoke keeps its scope."
+      "status": "Rex source committed · latest phone retest open",
+      "why": "a469c93e commits the guided opening and13a5a057 the owner-selected whole-body Rex on a soft shadow. Frozair played December8 wording/placement changes on Pixel and reported next-step-card overlap;7752cc9c commits its correction, toast sequencing and the selected shorter welcome find. Latest debug20261208d was installed on Pixel, explicitly not yet opened/played in that receipt. Shadow/words and remaining toast/tier judgments, exact source/assets/backend identity and full native acceptance remain separate. The40s guide hold stays a safety cap; ordinary economic rules and homes are unchanged.",
+      "doneWhen": "Record the latest played owner verdict and phone welcome-find timing on an accountable separately authorized candidate, then pin matching binary/source/assets/backend inputs. Preserve settled Rex personality/teaching/gift timing and the closed Ranch repair. Reconcile gift eligibility, ticket rollout and feedback-client delivery before phone/store acceptance; Google setup/iOS15 gift coverage and broader recovery/load/endurance remain open. Valid972 smoke, the genericv0.3 report and the historical997 hold retain their own scopes."
     },
     {
       "id": "fern-slice",
@@ -388,9 +388,9 @@
         53,
         54
       ],
-      "status": "Ingestion verified · coverage open",
-      "why": "Earlier Android ingestion and source telemetry checks are recorded. New SQL/TAP harness fixes and visit-card capture code are source/testing progress; they do not establish current delivery, real-player retention or a final-device pass.",
-      "doneWhen": "Review dated QA-excluded cohorts and actual ordinary/unlucky progression when available. Preserve consent and trace privacy; empty charts and model predictions are not player outcomes."
+      "status": "Player feedback recorded · exact delivery open",
+      "why": "1b530543 records one beta player’s first Play early-access session and commits collection cues,150px building tap targets,34px reveal notes, smaller Small Sky bubbles and island-centred Titan shadows. No track/build/hash or qualified testing span is identified. Settings feedback source is committed, with owner-recorded alpha apply and disclosure publication; it remains explicitly not in a store build. Earlier ingestion proof stays scoped, not population retention or final-device acceptance.",
+      "doneWhen": "Review actual owner/player observations and the post-fix current candidate with consent and trace privacy preserved. Record compatible signed feedback delivery and on-device send when established; one bounded early-access report, source changes and model predictions do not prove public access, population outcomes or seven testing days."
     },
     {
       "id": "polish",
@@ -481,7 +481,7 @@
         58
       ],
       "status": "Planned · both approvals required",
-      "why": "Frozair plans Google Play pre-registration and App Store pre-order to open together after both stores approve, targeting early December without an exact opening date. Existing972 internal delivery and completed forms are historical scoped receipts, not public approval or an opened campaign.",
+      "why": "Frozair plans Google Play pre-registration and App Store pre-order to open together after both stores approve, targeting early December without an exact opening date. Existing972 internal delivery and completed forms retain their scopes. Owner December8 receipts now record Customer Support App Privacy publication and a nine-type iOS preset; published feedback privacy copy is separate from game delivery, both public approvals and the coordinated campaign opening.",
       "doneWhen": "Record both actual public/pre-order approvals, exact candidates and the coordinated opening decision. Qualify phone/store gift grants on the deployed backend with a compatible Billing-enabled client and remaining configuration; legal/privacy gates stay separate. Keep originalNov16 history and do not report opening as delivered."
     },
     {
@@ -496,7 +496,7 @@
         58
       ],
       "status": "Planned · public start/span unrecorded",
-      "why": "The new plan calls for at least seven public-beta days in December, then fixes before1.0. Nov22 internal972 smoke and the original unmet Nov9–15 week do not create that public span. No exact December dates or completed days are established.",
+      "why": "The plan calls for at least seven public-beta days in December, then fixes before1.0. The new owner-attributed first Play early-access player observation identifies no track/build/public opening or testing span. Nov22 internal972 smoke and the original unmet Nov9–15 week do not create that public span. No exact December dates or completed days are established.",
       "doneWhen": "Record actual public access, exact candidate, seven or more dated testing days, observations and fixes. Preserve the no-IAP scope of delivered972; future paid-ticket direction does not retroactively change that build or prove legal/price/checkout readiness."
     },
     {
@@ -531,9 +531,21 @@
   ],
   "decisions": [
     {
+      "title": "Rex opening and shorter welcome find",
+      "due": "2026-12-08",
+      "state": "Owner-directed source committed · latest phone verdict open",
+      "recommendation": "a469c93e/13a5a057 commit the guided loop and whole-body soft-shadow Rex, superseding A–D unpicked and blanket working-source wording.7752cc9c commits the selected one-cycle welcome find within a five-second gallop, words/toast sequencing and Pixel-reported card-overlap correction. Owner headless Leafy26.0→13.8s is not current phone timing; latest Pixel debug20261208d was installed but not yet played at its receipt. The40s safety cap and ordinary economic/server rules stay. Final played words/shadow, remaining toast/tier judgments and exact signed candidate qualification stay open; earlier settled personality/teaching/after-land gift choices remain."
+    },
+    {
+      "title": "Own-backend feedback and disclosures",
+      "due": "2026-12-08",
+      "state": "Source committed · owner alpha/disclosure receipts · store client open",
+      "recommendation": "Frozair chose Settings feedback on the existing backend. Owner records feedback/retention migrations20261208010000/20000 alpha-applied December8 and Customer Support App Privacy published with nine data types. The separate owner-published privacy copy records180-day retention. Preserve that policy without maintenance edits. The feature is explicitly deployed, not in a store build; no matching signed-client send, live retention/deletion end-to-end or legal/kids/store approval follows."
+    },
+    {
       "title": "Rex personality and teaching direction",
       "due": "2026-12-03",
-      "state": "Owner-selected · latest presentation review open",
+      "state": "Historical Dec3 snapshot · superseded by Dec9 receipts",
       "recommendation": "After liking Rex on Moto, Frozair selected egg-crazy personality, teaching notices spoken by Rex and the gift promise after first land. Hatchery positioning is liked; do not re-ask these settled choices. Latest fixes/debug installation are scoped progress, not the complete final verdict. Backdrop A–D,21 repeating notices, duration/presentation and Rex tier remain owner choices, without a second tour, economy/server-rule or roster change."
     },
     {
@@ -545,7 +557,7 @@
     {
       "title": "Rex guided opening",
       "due": "2026-12-02",
-      "state": "Design approved · scoped debug loop reviewed · final owner judgment open",
+      "state": "Historical Dec2 snapshot · superseded by Dec9 receipts",
       "recommendation": "Frozair chose #86 “B, guided loop” and approved the written design, holding the v0.3 beta push for onboarding. The brand-new-island hatch→dig→collect→sell→buy→Back loop is built in working source; a then-current corrected Moto debug run covered it without script errors. Retain the separate local Ranch scope correction in the next source cut and qualify the exact combined candidate. Final words/look/lock presentation, dig duration and Rex’s Fernlands tier remain open. A second Workshop/upgrades/nests/boat/Nursery tour is not approved; no economy/server-rule or roster change follows."
     },
     {
@@ -655,7 +667,7 @@
     {
       "title": "Ranch repair committed; qualify the combined candidate",
       "level": "High",
-      "action": "01b3a2d7 closes Dec3’s Ranch source-load defect/local-only repair task. Retain that closure; do not repeat it as an untouched current failure or diagnose installed972/997. Exact combined committed assets/source plus later working Rex fixes still lack a pinned qualifying candidate/verdict. Current phone/store/gift/ticket/backend/recovery gates remain separate; maintenance ran no game/parser.",
+      "action": "01b3a2d7 closes Dec3’s Ranch source-load defect/local-only repair task. Rex’s loop and latest word/card/welcome-find fixes are now committed through7752cc9c; retain those source closures. The latest Pixel debug install has no subsequent played verdict or exact combined binary/source/assets/backend manifest. Current phone/store/gift/ticket/feedback-client and recovery gates remain separate; maintenance ran no game/parser.",
       "owner": "Release/source/native owners",
       "due": "2026-12-04"
     },
@@ -848,6 +860,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-09",
+      "text": "Six new source commits land Rex’s guided opening/whole-body figure, shorter welcome find and phone-feedback layout fixes, Settings feedback and Tickets presentation. Owner receipts record feedback migrations on alpha and updated App Privacy/privacy copy. One Play early-access player’s observation is scoped feedback, not exact delivery/public-start or seven-day proof. Creature contracts/caps/model/ticket-rollout/recovery acceptance remain unchanged; Jan14/forty/five and the complete Dec7–13 plan stay."
+    },
     {
       "date": "2026-12-07",
       "text": "After available late-Dec6 receipt reconciliation, the complete Nov30–Dec6 plan is archived with its Dec7 actual PARTIAL source/scoped outcome and RECORDED review-only checkpoint. The new Dec7–13 verification plan preserves January14/forty/five and conditional phases. Receipt identities and pending prerequisites are unchanged; no new package, acceptance, testing span, freeze, capacity or execution authority follows."
@@ -1082,6 +1098,18 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Committed Rex opening, Pixel feedback and welcome-find choice · reviewedDec9",
+      "detail": "a469c93e commits the guided new-player loop, reveal-only warmer and stray TapCue triangle fix;13a5a057 commits whole standing Rex on a soft shadow after Frozair rejected the cut-off peek on Moto.7752cc9c commits forty-pixel phrased words, hatchery placement, toast sequencing and next-step-card avoidance after Frozair played December8 changes on Pixel and reported overlap. Latest debug20261208d was installed December8 23:16 over progress, explicitly not yet opened/played in that receipt. The selected welcome find is one cycle with a five-second gallop reach; owner headless Leafy26.0→13.8s has no new phone timing.40s remains the guide safety maximum; no ordinary price/timer/roll/reward/server rule changed. Owner3204/0 game,741/0 flow,713/0 placement and2505/0 capture checks are dated snapshot receipts, not fresh maintenance or complete native acceptance. Final played wording/shadow, remaining toast/tier judgments and exact binary/source/assets/backend identity remain open. Old blanket WIP/A–D-unpicked/not-retuned current wording is superseded; historical receipts remain exact."
+    },
+    {
+      "label": "Settings feedback alpha and privacy receipts · reviewedDec9",
+      "detail": "f4eb1f5d commits Settings feedback, account-bound local retry outbox and authenticated database functions. Owner docs separately record December8 alpha apply of20261208010000_player_feedback and20261208020000_feedback_retention after scoped proofs, plus Customer Support App Privacy published with nine data types. Owner37 database/50 client checks were not rerun. The separate published website privacy commit e3947a0f records feedback and180-day retention and is preserved. Feedback remains explicitly deployed, not in a store build; no compatible signed client/on-device send, live retention/deletion end-to-end, broad legal/kids approval or public opening is inferred. No maintenance hosted query, deployment, device/store operation or policy edit occurred."
+    },
+    {
+      "label": "Scoped Play early-access feedback and Tickets UI · reviewedDec9",
+      "detail": "1b530543 attributes source improvements to one beta player’s first Play early-access session: Titan shadows now anchor to island centre/zoom, Small Sky radii multiply by0.7, storehouse Treasure gets a collection cue, building tap boxes grow to150px and reveal notes to34px.2571aa46 commits consistent Tickets posters/copy/wallet/goal routing using existing server chance/now_chance/config values; selected odds, find rates, bills, timers and quotas do not change. No post-fix phone/full-loop/endurance receipt or exact track/build/hash/public-opening/seven-day span is supplied. Latest explicit track-specific receipt remains Nov22 internalTestFlight/Play972; genericv0.3 shipping and historical997 hold remain separately scoped. Banks/Look/budget and model identities are unchanged; inventory40/40,10/11/19 cohorts and30 pending remain. Gift/Bag applies do not settle the unchanged ticket rollout conflict or recovery gates."
+    },
     {
       "label": "Nov30–Dec6 actual outcome and complete archive · reviewedDec7",
       "detail": "Actual outcome recorded Dec7 after available late-Dec6 receipt reconciliation: PARTIAL source/scoped progress. The review-only Dec6 checkpoint is RECORDED; it is not an all-prerequisites-green acceptance. Committed Ranch repair,35 plays/selected directional retakes, Giants80MiB and all-five building sets/Fern shop placement, selected variant looks, scoped Rex owner/debug progress and the specific Bag alpha apply retain their dated scopes. No new complete source contract or measured accepted-output rate is established: inventory40/40 and cohorts10integrated/11redos/19first pending=30remain. Exact combined candidate/backend and real-store gift/iOS15 proof, ticket-rollout reconciliation, broad content/native/world/endurance/recovery/load, paid legal/prices and public approvals/testing prerequisites remain unproved/open in reviewed receipts. No qualified seven-day December public-beta span is inferred. Jan14/forty/five and all conditional phases remain; the complete dated plan is preserved. The Dec7–13 plan is intended receipt verification with existing accountable owners; future daily cards are not completed outcomes. The six complete archives preserve every original day/priority/parking/checkpoint/dependency, with only the newest archive note receiving this actual outcome. No December5 audit, new product failure, accepted package, model forecast or release authority is invented."
@@ -1624,14 +1652,14 @@
     }
   ],
   "firstWork": {
-    "title": "Review Rex. Prove the candidate.",
+    "title": "Qualify the committed Rex opening.",
     "note": "Jan14 replaces Dec1 by Frozair’s late-Nov23 date-only decision; forty/five homes stay. Six complete prior weeks are archived, including Nov30–Dec6 with its actual partial outcome and recorded review-only checkpoint. Dec7–13 is current. The exact prior milestone/week version is retained in release-plan history; original missed checkpoints remain visible.",
     "items": [
       {
         "id": "native-first",
         "step": 1,
         "kind": "engine",
-        "title": "Review Rex. Pin the candidate",
+        "title": "Qualify the committed Rex opening",
         "when": "Before coordinated store opening",
         "owner": "Native/store owners · Frozair opening decision",
         "refs": [
@@ -1640,10 +1668,10 @@
           58,
           86
         ],
-        "outcome": "01b3a2d7 commits the Ranch scope repair: Dec3’s source-load blocker is closed, without a fresh full-candidate pass. Frozair’s Moto play-through liked Rex; egg-crazy personality, teaching notices and the gift promise after first land are selected. Later fixes have a scoped debug install, not a complete final owner verdict or exact combined manifest. Backdrop A–D, repeating notices, duration/presentation and Rex tier remain owner choices. The v0.3 shipping report, 997 onboarding hold and track-specific 972 proof keep their separate scopes; gift/ticket, native/store and recovery gates stay open.",
+        "outcome": "Rex’s guided loop and whole-body soft-shadow presentation are committed.7752cc9c adds the selected shorter welcome find and source-fixes Pixel-reported card overlap; the latest debug install has no subsequent played verdict. Owner headless welcome timing is26.0→13.8s, not phone timing. Exact candidate/backend identity, final wording/shadow/toast judgments and wider qualification remain open; valid972 and genericv0.3 receipts keep their scopes.",
         "species": [
-          "Ranch repair: committed",
-          "Rex: latest review open",
+          "Rex: committed",
+          "Latest phone retest: open",
           "Exact candidate: unpinned"
         ]
       },
@@ -1681,7 +1709,7 @@
           57,
           58
         ],
-        "outcome": "Stronger tickets,×3 item finds and coin nest purchases are source-committed. Committed rollout documents still conflict; reconcile apply/build receipts without treating bounded alpha/phone observations as full alignment. Legal/prices/checkout and recovery remain open; model diagnostics are not player forecasts. The owner records the five-island Mystery Bag catalog applied to alpha; that specific receipt leaves the ticket conflict and candidate gates open.",
+        "outcome": "Settings feedback has owner-recorded alpha apply and nine-type App Privacy publication, but remains explicitly outside a store build. Ticket UI/routing is committed without selected economic-rule changes; the older ticket apply/build conflict is unresolved. Gift real-store proof, legal/prices/checkout and isolated recovery remain open. The specific all-island Bag apply and unchanged model limits keep their scopes; no measured accepted-output capacity follows.",
         "species": [
           "Finds/nests: committed",
           "Rollout: unresolved",
@@ -1692,13 +1720,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−29/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−31/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -29,
+    "daysToFreeze": -31,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2127,8 +2155,8 @@
         "date": "2026-12-09",
         "label": "WED 09",
         "title": "Review complete content against current consumers",
-        "focus": "Review current creature/Book/reveal/variant/voice/world cases with their existing owners. Keep all-five committed building sets and selected plays/retakes distinct from whole-contract, stage/service/navigation/clearance and current-device acceptance.",
-        "proof": "Actual complete-contract/current-consumer dispositions and accepted output, or named pending cases. Thirty contracts and the four ordinary-cap estimates remain until scoped evidence changes them; no automatic retakes, cap waivers, art spending, casting changes or output rate."
+        "focus": "Review current creature/Book/reveal/variant/voice/world cases with their existing owners. Keep all-five committed building sets and selected plays/retakes distinct from whole-contract, stage/service/navigation/clearance and current-device acceptance. Actual December9 review: Rex/feedback/Tickets and beta-player-response source commits are reconciled, along with owner feedback-alpha/privacy receipts; creature/source-contract counts remain unchanged.",
+        "proof": "Actual complete-contract/current-consumer dispositions and accepted output, or named pending cases. Thirty contracts and the four ordinary-cap estimates remain until scoped evidence changes them; no automatic retakes, cap waivers, art spending, casting changes or output rate. Recorded December9: inventory40/40 and cohorts10/11/19=30 pending remain; latest exact candidate/phone retest, store-client feedback, gift/ticket alignment and broader native/recovery/public testing proof remain open. No December8 director audit or accepted output is inferred."
       },
       {
         "id": "thu-10",
