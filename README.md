@@ -65,13 +65,13 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 9**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December10. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 10**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December11. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
-with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. The current verification plan is December7–13. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to qualify the committed Rex opening and exact combined candidate inputs.
+with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. The current verification plan is December7–13. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to pin and qualify exact combined candidate inputs, preserving the accepted shown Rex opening.
 01b3a2d7 now commits the Ranch scope repair; Dec3’s source defect/local-only
 correction task is closed. Gift/ticket rollout and delivered972 keep their separate scopes.
 
@@ -84,24 +84,24 @@ nor a new-client requirement is inferred. Three-island beta access, the independ
 rollout conflict and gift/native/recovery/public gates stay open. Wednesday retains the
 planned candidate qualification; valid972, January14 and conditional phases keep their scopes.
 
-The December9 review records the Rex guided opening committed in a469c93e,
-followed by the owner-selected whole-body Rex on a soft shadow in13a5a057. This
-supersedes blanket guide-WIP and backdrop A–D-unpicked wording. Earlier “This looks
-good”/“I like Rex,” egg-crazy personality, Rex teaching notices, the gift promise after
-first land and liked hatchery framing keep their scopes. Frozair played December8
-word/placement changes on Pixel and reported next-step-card overlap;7752cc9c commits
-its correction,40px phrased lines and toast sequencing. The latest debug20261208d was
-installed on Pixel December8 23:16, explicitly not yet opened/played in that receipt.
-Final played words/shadow, remaining toast judgments and Rex tier stay open; no second
-tour, tier/home change or exact signed-candidate acceptance follows.
+The December10 review records59e5f33c’s owner December9 Pixel verdict “i like it”
+for the shown Rex opening: words, whole-body shadow,40px three-line bubble, hatchery
+corner, shorter first dig, message sequencing and next-step-card avoidance. This
+supersedes the prior installed-but-unplayed/final-shown-verdict gap. Do not reopen
+those accepted choices. The one-cycle/five-second-gallop welcome find stays; the
+26.0→13.8s number remains an earlier headless measurement, not a new phone stopwatch
+result or a reason to re-ask its duration.40s stays the guide safety maximum; ordinary
+economic timers/prices/rolls/rewards/server rules are unchanged. The guide remains
+built, not in a store build; exact combined signed source/assets/backend and broader
+native qualification remain open.
 
-7752cc9c also commits the selected shorter guided welcome find: one dig cycle and the
-first resident within its own five-second gallop of the storehouse. The owner records
-Leafy26.0→13.8s headlessly, without new phone timing. This supersedes the old unchanged-
-duration question for that welcome show only; ordinary economic timers, prices, rolls,
-rewards and server rules are unchanged. The40s guide hold remains a safety maximum
-ending at find landing. Owner game3204/0,flow741/0,placement713/0 and capture2505/0
-checks are dated snapshots, not maintenance runs or a complete current-native pass.
+59e5f33c also records alpha players to be wiped with the Rex tutorial release. Keep
+that release trigger: it is an owner plan, not an executed reset or maintenance reset
+authority. Current owner-held Islands discovery work adds a worded bottom-bar button
+after a second island is owned and a once/account return hint. It remains uncommitted,
+with its own phone-wording checkpoint, outside the accepted opening. Rex’s tier and
+known broader presentation/candidate limits remain separate; no second tour or home
+change follows. Earlier dated owner/game/flow/capture checks retain their input scope.
 
 01b3a2d7 explicitly commits the Ranch declaration/reset/clear scope repair from
 3eebe197. Read-only source/owner evidence closes the recorded source-load defect and
@@ -122,11 +122,11 @@ changing the date only. Forty species/five homes remain. Both stores’ pre-regi
 pre-order open together after both approvals, targeting earlyDecember without an exact
 opening date. December public beta requires at least seven actual days plus fixes;
 final1.0 goes to Apple aboutJanuary5. These are plans, not approvals, delivery or test days.
-An alpha wipe still requires Frozair’s release go-ahead.
+Frozair’s December9 direction places the alpha wipe with the Rex tutorial release; no execution receipt or maintenance reset authority follows.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−31 as of Dec9
+**30 whole-source packages pending qualification**; `daysToFreeze` is−32 as of Dec10
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -288,6 +288,28 @@ or exact track/build/public-opening/testing-span identity follows from that obse
 server chance/now_chance/config values. Selected odds, bills, rates, timers and quotas
 stay. Creature banks/looks/budgets and model identities remain unchanged, with40/40
 inventory and10/11/19 cohorts; no new whole-contract acceptance or output rate follows.
+
+
+The December10 review adds a7f8b9a4’s committed meetup fallback for islands with eight
+or fewer residents and Frozair’s scoped Pixel “It works great” verdict. A play roll can
+invite an eligible busy neighbor and wait up to20s, retaining the existing15s/1.5×
+route limits; fuller islands keep their previous path. Offline frequency probes are
+not phone rates, economic/player forecasts or full16/five-island/endurance acceptance.
+No ordinary price/production/reward/odds retune follows.
+
+6a0529b7 commits voice coverage for all40 locked launch species:20 new mappings,
+four shared families and12 shared-library calls with provenance. The43-ID manifest
+also retains three inactive Water species; launch remains40/five. Both owner audio
+suites passed, without newly pinned final counts; older970/168 totals precede the
+last Sarcosuchus addition. The owner agent reported desktop playback of three mammoth calls before focus loss;
+playback of
+nine other new calls was not confirmed, and phone-speaker/mix/full-island/hatch judgment
+remains unverified.
+The source/import design puts shared voices in the base app and art in island packs;
+no new signed package/store delivery is proved. Voice mappings are not complete species
+contracts: inventory40/40 and10/11/19 cohorts remain. Local Forest nap recipes and
+Rex/Brachio shop/cache changes stay owner-held; preserve them without promoting or
+repacking anything or resuming general Forest polish.
 
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
@@ -492,12 +514,12 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December9 owner snapshot records shared website HEAD
+Publication coordination: the December10 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified published owner privacy commit`e3947a0fba399d36f79d5a5190bd27753bae72ab`, a direct
-descendant of the December7 roadmap publication. Preserve that feedback/180-day policy,
+verified December9 roadmap commit`a12a86fe0cab95880e5fefeaab99fb567a85e773`, which retains
+owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
 

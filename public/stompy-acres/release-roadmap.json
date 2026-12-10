@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-09",
-  "nextReview": "2026-12-10",
+  "asOf": "2026-12-10",
+  "nextReview": "2026-12-11",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Rex’s guided opening, shorter welcome find and phone-feedback layout fixes are committed. Settings feedback has owner-recorded alpha and privacy-disclosure receipts, separately from store-build delivery. Exact combined candidate, final played judgments, four ordinary-cap estimates and gift/ticket/store/recovery gates remain open; Jan14 and forty/five stay.",
+  "healthNote": "Frozair accepted the shown Rex opening on Pixel. Small-island play dates also have a scoped Pixel verdict, and all40 launch voice mappings are committed. These gains leave exact combined candidate, phone audio/mix, four ordinary-cap estimates and gift/ticket/store/recovery qualification open; Jan14 and forty/five stay.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -317,7 +317,7 @@
     {
       "id": "beta-reward",
       "lane": "now",
-      "title": "Qualify the committed Rex opening",
+      "title": "Qualify the combined candidate",
       "owner": "Native/store owners · Frozair opening decision",
       "due": "Before coordinated store opening",
       "refs": [
@@ -326,9 +326,9 @@
         58,
         86
       ],
-      "status": "Rex source committed · latest phone retest open",
-      "why": "a469c93e commits the guided opening and13a5a057 the owner-selected whole-body Rex on a soft shadow. Frozair played December8 wording/placement changes on Pixel and reported next-step-card overlap;7752cc9c commits its correction, toast sequencing and the selected shorter welcome find. Latest debug20261208d was installed on Pixel, explicitly not yet opened/played in that receipt. Shadow/words and remaining toast/tier judgments, exact source/assets/backend identity and full native acceptance remain separate. The40s guide hold stays a safety cap; ordinary economic rules and homes are unchanged.",
-      "doneWhen": "Record the latest played owner verdict and phone welcome-find timing on an accountable separately authorized candidate, then pin matching binary/source/assets/backend inputs. Preserve settled Rex personality/teaching/gift timing and the closed Ranch repair. Reconcile gift eligibility, ticket rollout and feedback-client delivery before phone/store acceptance; Google setup/iOS15 gift coverage and broader recovery/load/endurance remain open. Valid972 smoke, the genericv0.3 report and the historical997 hold retain their own scopes."
+      "status": "Rex Pixel accepted · combined candidate open",
+      "why": "59e5f33c records Frozair’s December9 Pixel “i like it” for the shown Rex words, shadow,40px bubble, hatchery corner, shorter first dig, message sequencing and card avoidance. Do not reopen those accepted choices;13.8s remains the earlier headless measurement, not a new phone stopwatch result. The guide is still built, not in a store build. New Islands-button/return-hint work is uncommitted and has its own phone-wording checkpoint; it is outside that acceptance. Exact binary/source/assets/backend identity and broader native qualification remain open.",
+      "doneWhen": "Pin and qualify the exact combined candidate and backend with accountable separately authorized owners, preserving the accepted shown Rex opening. Review any later owner-held navigation changes separately after integration. The owner plans an alpha wipe with the Rex tutorial release; no executed reset or maintenance reset authority follows. Reconcile gift/ticket and feedback-client delivery, current audio/content, broader recovery/load/endurance and public approvals. Valid972 smoke, genericv0.3 shipping and the historical997 hold retain their own scopes."
     },
     {
       "id": "fern-slice",
@@ -404,7 +404,7 @@
         69
       ],
       "status": "Parked by Frozair",
-      "why": "Optional Forest polish stays parked except approved owner workflows. Shiny A/rose/Glow C and Suchomimus’s closed old iris concern remain settled; #75 has no newer complete phone/reveal/Book verdict. 01b3a2d7 now commits35 plays and selected directional retakes with their scoped install/critic receipts, not all40 or endurance acceptance. The earlier three-species RainbowB/MeteorB Moto/charging review remains limited to that separate review app.",
+      "why": "Optional Forest polish stays parked except separately approved owner workflows.6a0529b7 now commits voice mappings for all40 launch species, including20 new mappings and four new shared families/twelve library calls. Owner audio suites passed; the owner agent reported desktop playback of three mammoth calls; playback of nine other new clips was not confirmed after focus loss, and phone-speaker/mix judgment remains unverified. This approved source pass does not resume general Forest polish or accept every voice in-game. Shiny A/rose/Glow C and the bounded prior variant/35-play judgments remain separate.",
       "doneWhen": "Resume optional polish only when Frozair reprioritizes it. Final launch-blocking combined native regressions still belong to #57."
     },
     {
@@ -451,7 +451,7 @@
         29
       ],
       "status": "40 residents locked · production open",
-      "why": "All forty have named banks and cohorts10/11/19 remain. Diplodocus actions and the35-play/directional/Giant512px source package are committed; Brachio’s latest front attempt remains stopped. Forestf078b832/Giantsf418f991 are joined by committed Snow840d5f and Swamp/Fern4811f2 player-facing shop/storehouse/hatchery sets. Fern644e4e moves its shop clear of the rim and routes the path to the actual shop. Whole-source/current-consumer, navigation/service/stage/variant and final native qualification remain open; exact public stills, homes and habitat research dates stay.",
+      "why": "All forty retain named banks and cohorts10/11/19. All40 launch species now have committed play/happy/excited voice mappings; three inactive Water entries in the43-ID config do not expand the cast. a7f8b9a4 commits the new meetup fallback for islands with eight or fewer residents and records a scoped Pixel verdict; fuller islands retain their existing path and16-resident capacity stays. Existing35-play/directional/Giant512px and all-five building sets remain source-integrated, not complete species/world/native acceptance. Brachio’s stopped front attempt, exact public stills/homes/habitat dates, four ordinary-cap estimates and current consumer/reveal/Book/audio/stage/service qualification stay.",
       "doneWhen": "All40 pass required source actions/reveal, variants, Book, voice and world stages, followed by final native acceptance. Keep exact homes/stills and accepted look exceptions; measure complete output and rework. The Nov23 decision changes launch to Jan14 only, without a roster cut or implied production permission."
     },
     {
@@ -531,9 +531,15 @@
   ],
   "decisions": [
     {
+      "title": "Shown Rex opening accepted on Pixel",
+      "due": "2026-12-09",
+      "state": "Shown opening accepted · wipe planned with tutorial release",
+      "recommendation": "59e5f33c records Frozair’s Pixel “i like it” for the shown words/shadow,40px bubble, hatchery corner, shorter first dig, sequencing and card avoidance. Do not re-ask those choices or treat the earlier unplayed-install receipt as current.13.8s remains the old headless timing, not a new phone measurement. Alpha players are to be wiped with the Rex tutorial release; this is owner release direction, not an executed reset or maintenance permission. The guide remains outside a store build. New uncommitted Islands guidance and Rex tier retain their separate checkpoints; exact combined candidate/native/operations/public acceptance remains open."
+    },
+    {
       "title": "Rex opening and shorter welcome find",
       "due": "2026-12-08",
-      "state": "Owner-directed source committed · latest phone verdict open",
+      "state": "Historical Dec9 review · superseded by Dec10 receipts",
       "recommendation": "a469c93e/13a5a057 commit the guided loop and whole-body soft-shadow Rex, superseding A–D unpicked and blanket working-source wording.7752cc9c commits the selected one-cycle welcome find within a five-second gallop, words/toast sequencing and Pixel-reported card-overlap correction. Owner headless Leafy26.0→13.8s is not current phone timing; latest Pixel debug20261208d was installed but not yet played at its receipt. The40s safety cap and ordinary economic/server rules stay. Final played words/shadow, remaining toast/tier judgments and exact signed candidate qualification stay open; earlier settled personality/teaching/after-land gift choices remain."
     },
     {
@@ -667,7 +673,7 @@
     {
       "title": "Ranch repair committed; qualify the combined candidate",
       "level": "High",
-      "action": "01b3a2d7 closes Dec3’s Ranch source-load defect/local-only repair task. Rex’s loop and latest word/card/welcome-find fixes are now committed through7752cc9c; retain those source closures. The latest Pixel debug install has no subsequent played verdict or exact combined binary/source/assets/backend manifest. Current phone/store/gift/ticket/feedback-client and recovery gates remain separate; maintenance ran no game/parser.",
+      "action": "01b3a2d7’s Ranch source repair stays closed.59e5f33c now closes the shown Rex-opening phone judgment with Frozair’s Pixel approval; do not repeat the old unplayed/current-verdict gap. Later Islands guidance remains owner-held WIP, while newly committed voices and small-island meetings have their separate scopes. Exact combined binary/source/assets/backend qualification, current audio/native/store/gift/ticket/feedback-client and recovery proof remain open; maintenance ran no game/parser.",
       "owner": "Release/source/native owners",
       "due": "2026-12-04"
     },
@@ -860,6 +866,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-10",
+      "text": "Frozair’s December9 Pixel verdict accepts the shown Rex opening. Three new commits record that approval/release-wipe direction, scoped small-island play dates and full-launch voice mapping. Voice source coverage, limited desktop playback and limited Pixel behavior proof do not supply a new signed/public manifest, full audio/current-candidate acceptance or a complete species contract. Jan14/forty/five,30 pending and the complete Dec7–13 plan remain."
+    },
     {
       "date": "2026-12-09",
       "text": "Six new source commits land Rex’s guided opening/whole-body figure, shorter welcome find and phone-feedback layout fixes, Settings feedback and Tickets presentation. Owner receipts record feedback migrations on alpha and updated App Privacy/privacy copy. One Play early-access player’s observation is scoped feedback, not exact delivery/public-start or seven-day proof. Creature contracts/caps/model/ticket-rollout/recovery acceptance remain unchanged; Jan14/forty/five and the complete Dec7–13 plan stay."
@@ -1098,6 +1108,18 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Rex Pixel acceptance and separate Islands WIP · reviewedDec10",
+      "detail": "59e5f33c commits the owner’s December9 Pixel “i like it” for the shown opening: words, whole-body shadow,40px three-line bubble, hatchery corner, shorter first dig, message sequencing and next-step-card avoidance. This supersedes the prior installed-but-unplayed/final-shown-verdict gap; do not reopen accepted duration or shadow choices. The26.0→13.8s result stays a headless measurement, with40s a safety maximum and ordinary economic rules unchanged. Owner direction wipes alpha players with the Rex tutorial release, without a new execution receipt or maintenance authority. The guide is still built, not in a store build. Current Islands-button/once-account return-hint source is uncommitted, shows the button after a second island is owned, and awaits its own phone-wording verdict; it is outside the accepted opening."
+    },
+    {
+      "label": "All40 launch voice mappings committed · reviewedDec10",
+      "detail": "6a0529b7 commits20 new mappings, four new shared croak/hiss/snort/trumpet families and12 shared-library calls with per-file provenance. All40 locked launch IDs have play/happy/excited coverage; the43-ID config also retains three inactive Water species, without cast expansion. Owner’s explicit commit go-ahead and local-only result are recorded; both audio suites passed, without a newly pinned final numerical total. The owner agent reported desktop playback of three mammoth calls before focus loss; playback of nine other new calls was not confirmed, and phone-speaker/mix/hatch/full-island acceptance remains unverified. Source/import/base-app audio design is not inspected signed-package or store delivery proof. Creature banks/Look/caps and source cohorts are unchanged. Local Forest nap recipes/Rex-Brachio shop/cache work stays owner-held, with no maintenance promotion or general polish resumption."
+    },
+    {
+      "label": "Sparse-island play dates and unchanged wider gates · reviewedDec10",
+      "detail": "a7f8b9a4 commits a new meetup fallback on islands with eight or fewer residents, including eligible neighbors currently digging/carrying, with a20s invitation wait and existing15s/1.5× route limits. Frozair’s “It works great” on a fresh Pixel debug account is a valid scoped phone verdict. Existing play weights and ordinary prices/production intervals/rewards/odds stay; fuller islands retain their prior path. Recorded offline frequency probes are bounded diagnostics, not measured phone rates, economic forecasts or accepted production capacity. No newer exact signed-track/public-start/seven-day, gift actual-store, compatible feedback-client, ticket-rollout reconciliation or isolated restore/load/full-endurance receipt was found. Prior972/genericv0.3/alpha evidence keeps its scope;30 complete contracts remain."
+    },
     {
       "label": "Committed Rex opening, Pixel feedback and welcome-find choice · reviewedDec9",
       "detail": "a469c93e commits the guided new-player loop, reveal-only warmer and stray TapCue triangle fix;13a5a057 commits whole standing Rex on a soft shadow after Frozair rejected the cut-off peek on Moto.7752cc9c commits forty-pixel phrased words, hatchery placement, toast sequencing and next-step-card avoidance after Frozair played December8 changes on Pixel and reported overlap. Latest debug20261208d was installed December8 23:16 over progress, explicitly not yet opened/played in that receipt. The selected welcome find is one cycle with a five-second gallop reach; owner headless Leafy26.0→13.8s has no new phone timing.40s remains the guide safety maximum; no ordinary price/timer/roll/reward/server rule changed. Owner3204/0 game,741/0 flow,713/0 placement and2505/0 capture checks are dated snapshot receipts, not fresh maintenance or complete native acceptance. Final played wording/shadow, remaining toast/tier judgments and exact binary/source/assets/backend identity remain open. Old blanket WIP/A–D-unpicked/not-retuned current wording is superseded; historical receipts remain exact."
@@ -1652,14 +1674,14 @@
     }
   ],
   "firstWork": {
-    "title": "Qualify the committed Rex opening.",
+    "title": "Pin the combined candidate.",
     "note": "Jan14 replaces Dec1 by Frozair’s late-Nov23 date-only decision; forty/five homes stay. Six complete prior weeks are archived, including Nov30–Dec6 with its actual partial outcome and recorded review-only checkpoint. Dec7–13 is current. The exact prior milestone/week version is retained in release-plan history; original missed checkpoints remain visible.",
     "items": [
       {
         "id": "native-first",
         "step": 1,
         "kind": "engine",
-        "title": "Qualify the committed Rex opening",
+        "title": "Pin the combined candidate",
         "when": "Before coordinated store opening",
         "owner": "Native/store owners · Frozair opening decision",
         "refs": [
@@ -1668,10 +1690,10 @@
           58,
           86
         ],
-        "outcome": "Rex’s guided loop and whole-body soft-shadow presentation are committed.7752cc9c adds the selected shorter welcome find and source-fixes Pixel-reported card overlap; the latest debug install has no subsequent played verdict. Owner headless welcome timing is26.0→13.8s, not phone timing. Exact candidate/backend identity, final wording/shadow/toast judgments and wider qualification remain open; valid972 and genericv0.3 receipts keep their scopes.",
+        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. New Islands guidance is separate uncommitted work; it is not covered by the opening verdict. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay.",
         "species": [
-          "Rex: committed",
-          "Latest phone retest: open",
+          "Rex: Pixel accepted",
+          "Combined candidate: open",
           "Exact candidate: unpinned"
         ]
       },
@@ -1679,7 +1701,7 @@
         "id": "fern-art-first",
         "step": 2,
         "kind": "art",
-        "title": "Qualify committed art",
+        "title": "Qualify motion, voice + worlds",
         "when": "30 complete source contracts pending",
         "owner": "Frozair review · art owner production",
         "refs": [
@@ -1689,9 +1711,9 @@
           75,
           87
         ],
-        "outcome": "Inventory40/40 and cohorts10/11/19 stay. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. All five launch building sets are committed: Snow840d5f, Swamp/Fern4811f2 and Fern shop/path placement644e4e join Forest/Giants. Their stage/service/current-native qualification remains open. Giants’ selected gameplay cap is80MiB, while reveal/ordinary caps stay32. Four ordinary-bank estimates exceed32 without a waiver; remaining eye/teeth/front-gait and current-device judgments stay open. Selected Shiny A/rose/Glow C, BrachioR8/public stills and homes remain exact. No whole-contract, all40 or output-rate gain follows.",
+        "outcome": "All40 launch voice mappings are committed, with owner suites passed and a limited desktop playback; phone-speaker/mix acceptance remains open. Small-island play dates have a scoped Pixel verdict, not all-species/full-five/endurance acceptance. Inventory40/40 and cohorts10/11/19 stay, with30 complete contracts pending. All-five buildings/35plays/Giants80MiB remain committed; four ordinary-cap estimates and existing owner finish/current-consumer judgments stay. Exact selected art, homes and habitat dates remain.",
         "species": [
-          "35 plays: committed",
+          "40 voice mappings committed",
           "4 cap estimates open",
           "30 contracts pending"
         ]
@@ -1720,13 +1742,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−31/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; named inventory40/40. 01b3a2d7 commits35 plays, selected directional retakes and Giant512px clips. Giants’ approved gameplay cap is80MiB; ordinary/reveal32 stay. Four ordinary-cap estimates and remaining owner eye/teeth/front-gait/current-device judgments stay open, without a whole-contract or output-rate gain. Brachio remains stopped; stills/homes stay exact. OriginalNov8 freeze remains unmet, days−32/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -31,
+    "daysToFreeze": -32,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2163,8 +2185,8 @@
         "date": "2026-12-10",
         "label": "THU 10",
         "title": "Review recovery and full-device evidence",
-        "focus": "Reconcile isolated restore/load, exact-candidate account/persistence recovery and broader Android/physical-iOS/endurance evidence with accountable authorized owners. Preserve valid prior signed-smoke, Sentry and private-backup scopes without promoting them to omitted cases.",
-        "proof": "Scoped completed versus omitted recovery/load/native cases, or explicit holds. No new staging spend, hosted reset, build/device activity or credential access is inferred. Older debug/scenery/eight-minute observations do not close the current full workload."
+        "focus": "Reconcile isolated restore/load, exact-candidate account/persistence recovery and broader Android/physical-iOS/endurance evidence with accountable authorized owners. Preserve valid prior signed-smoke, Sentry and private-backup scopes without promoting them to omitted cases. Actual December10 review: owner Pixel acceptance of the shown Rex opening and small-island play dates, plus committed full-roster voice mappings, are reconciled; exact combined candidate and broader recovery/native evidence remain separate.",
+        "proof": "Scoped completed versus omitted recovery/load/native cases, or explicit holds. No new staging spend, hosted reset, build/device activity or credential access is inferred. Older debug/scenery/eight-minute observations do not close the current full workload. Recorded December10: no newer exact signed/public manifest, complete recovery/load/endurance or seven-day public span was found. Inventory40/40, cohorts10/11/19=30 pending and unchanged model/ticket-rollout limits remain; no early weekly outcome or new execution authority follows."
       },
       {
         "id": "fri-11",
