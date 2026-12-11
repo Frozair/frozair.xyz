@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "targetDate": "2027-01-14",
   "totalTarget": 40,
   "selectionVersion": "2026-10-18-r3-cold-roster",
@@ -1172,7 +1172,7 @@
           "role": "Friendly tall-neck",
           "status": "Approved look · asset redo needed",
           "rationale": "Your requested Fernlands long-neck. Proposed to take Iguanodon’s place, keeping the classic Stegosaurus.",
-          "note": "The Nov26 video-r2 front-view attempt stopped at checkpoint1 after rejected front alternatives; nothing was filmed, installed or committed from it. Selected R8 and legacy ranch/reveal banks stay unchanged. The approved-look redo and complete qualification remain open; no automatic production restart.",
+          "note": "The Nov26 front attempt stopped as recorded. Later owner-directed video-r2 now records Frozair’s Dec11 “Yes, install it” after checkpoint2 and local runtime/reveal installation. This uncommitted R8 package retains finish/pop/front and complete current-consumer/phone qualification; selected R8 still/home, asset-redo status and all approved public artwork stay. This owner workflow grants maintenance no production or promotion authority.",
           "moveNote": "Launch home confirmed",
           "habitat": {
             "rating": "conditional",
@@ -1453,5 +1453,5 @@
   "rosterStatus": "locked",
   "lockedAt": "2026-10-18",
   "lockNote": "Species and homes locked October 18; selected still references approved October 19. Motion, runtime and native acceptance remain separate.",
-  "nextReview": "2026-12-11"
+  "nextReview": "2026-12-12"
 }

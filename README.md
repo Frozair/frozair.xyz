@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 10**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December11. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 11**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December12. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -126,7 +126,7 @@ Frozair’s December9 direction places the alpha wipe with the Rex tutorial rele
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
-**30 whole-source packages pending qualification**; `daysToFreeze` is−32 as of Dec10
+**30 whole-source packages pending qualification**; `daysToFreeze` is−33 as of Dec11
 and both rate fields remain null. No replacement content-freeze date or exact earlyDecember
 beta week is invented. December1 is superseded by owner decision, not marked missed early.
 The exact old target, six milestones and prior November23–29 version are retained in
@@ -206,7 +206,10 @@ to Giants; cddda900 now commits Frozair’s Dec3 gameplay cap80MiB for that isla
 01b3a2d7 includes512px run/front-back rest/dig rebuilds. Current eight owner-report
 compressed estimates44.19–77.72MiB fit80, including Theri71.7031. These are atlas estimates,
 not measured phone allocations; current-device/full-load qualification remains open.
-Ordinary gameplay/reveal retain32MiB and Shiny extras4MiB. Prior 121/121
+Ordinary gameplay/reveal retain32MiB. Committed Shiny tooling still uses4MiB;
+owner-attributed December10 recipe/config/skill records now select8MiB in working
+source, with an ordinary-island budget estimate352MiB instead of320. This does not
+accept measured device allocation or every signature clip. Prior 121/121
 Giants ranch and reveal content matches describe the October 31 snapshot. Amarga's
 small happy head drop was accepted, not a blanket waiver; Anky colour is kept and
 Theri's old mismatch is closed. Anky/Iguanodon complete-source checks remain open.
@@ -230,8 +233,10 @@ and the immutable October19 public still pack stay unchanged.
 retaining the Nov26 install request/Nov27 desktop approval beside Rex. Existing12-take report,
 provisional sizing/findings, dedicated-reveal/current-consumer and phone limits remain; source
 commit is no complete contract. e79d9110 also commits the four-Giant stride/facing and card work;
-old reports do not qualify the changed settings or prove native results. Brachio video-r2
-remains stopped with no new filmed/installed package; R8/legacy bank and public still stay.
+old reports do not qualify the changed settings or prove native results. Brachio’s
+Nov26 front attempt remains stopped as history; a later owner-directed R8 video-r2
+package now has a December11 checkpoint2 install go-ahead and local runtime/reveal
+installation. It remains uncommitted and not fully qualified; the public R8 still stays.
 These commits add no accepted-package count, all40 native approval or measured output rate.
 
 d3e6b4cb’s Shiny A/rose/Glow C owner selection remains committed and settled;
@@ -247,9 +252,10 @@ back replacements, with scoped Pixel debug refreshes. The latter three unhelpful
 fronts were restored; their remaining front shares remain limitations, not a new
 retake mandate. Latest art dispositions remain Amarga/Diplocaulus critic passes,
 Iguanodon eye flickers, Suchomimus teeth for Frozair and weak Sarcosuchus. No full-set
-or current combined native acceptance follows. BrachioR8/front-stop/stills/homes stay.
+or current combined native acceptance follows. Brachio’s later owner workflow is
+separate from the dated front stop; exact public stills/homes stay.
 
-Four ordinary-bank compressed estimates now exceed32MiB: Pachyrhino34.6328(+2.6328),
+Four retained ordinary-bank compressed estimates exceed32MiB: Pachyrhino34.6328(+2.6328),
 Stego34.2109(+2.2109), Carbonemys32.4219(+0.4219) and Suchomimus32.5859(+0.5859).
 No waiver/full-set acceptance was found. This supersedes the Dec3 five-overage list:
 Theri71.7031 now fits the selected80MiB Giants cap. No device allocation or production
@@ -311,6 +317,40 @@ contracts: inventory40/40 and10/11/19 cohorts remain. Local Forest nap recipes a
 Rex/Brachio shop/cache changes stay owner-held; preserve them without promoting or
 repacking anything or resuming general Forest polish.
 
+
+The December11 review finds no new game commit: HEAD remains6a0529b7. Owner-held
+records attribute Shuno’s B rear-up show/A prance tap selection and Shiny extras4→8MiB
+to Frozair December10; the original choice chat was not independently reviewed.
+Twenty untracked extras banks (Forest7/Giants8/Snow5) each contain show/tap clips,
+with stored3.31–7.69MiB estimates against8. These are owner-built outputs, not20
+accepted species packages or device allocations. Committed tooling remains4 until
+integration. Preserve regular Shuno’s disposed dig-grain/seam findings; the new show
+colour flag and other signature findings retain their own scope and owner verdict.
+
+The later Brachio R8 video-r2 recipe records filming/build go-ahead and Frozair’s
+December11 “Yes, install it” after checkpoint2/both-facings preview. Owner logs record
+local runtime and478px/24fps reveal installation (102 idle+119 happy frames).
+Stored reports retain47 ranch/66 reveal flagged frames and specific pop/front-eye
+findings. This supersedes blanket stopped/no-filming/legacy-only-current wording for
+that later workflow; the Nov26 attempt remains dated history. No post-install phone,
+whole-contract or signed delivery receipt follows. Keep the selected public R8 still,
+Fernlands home and redo cohort exact; maintenance does not resume/promote production.
+
+Uncommitted Look.gd also records Frozair’s December10 display-size sign-off:
+Iguanodon/Stegosaurus×1.15, Sarcosuchus×1.4, all eight Snow residents×1.2, seven Giants×1.25
+with Dread kept and other listed sizes unchanged. The retained size sheet is a
+pre-change fixture, not a new phone/performance comparison. Local Aquilops/Gallimimus/
+Parasaurolophus nap banks have progressed from recipes to rebuild/install using existing
+footage, still uncommitted with their own pop findings. These scoped owner workflows do
+not resume general Forest polish or supply complete contracts/native acceptance.
+
+Working Shiny consumer/measurement/export routes and boat veil/settlement changes stay
+owner-held. Boat source comments attribute bounded December10 Pixel observations,
+without a separate post-fix executed/result receipt found; no current full-native
+acceptance or newly diagnosed live failure is inferred. Accepted shown Rex opening,
+separate Islands wording WIP, committed full40 voice mappings/limited playback, exact
+signed/store/gift/ticket/recovery limits remain. Main inventory40/40 and10/11/19 cohorts,
+Jan14/fixed40/five and the complete Dec7–13 plan stay; no capacity or freeze is invented.
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
 chain, Fernlands starter/shop/Iguanodon hatch/work and kill/relaunch. Sell/expansion/
@@ -514,11 +554,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December10 owner snapshot records shared website HEAD
+Publication coordination: the December11 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December9 roadmap commit`a12a86fe0cab95880e5fefeaab99fb567a85e773`, which retains
+verified December10 roadmap commit`79b766d09504893d30b9a9936c18e3ebaace1fe1`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
