@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-11",
-  "nextReview": "2026-12-12",
+  "asOf": "2026-12-12",
+  "nextReview": "2026-12-13",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Owner records now select the Shuno signature pilot/8MiB extras cap, display sizes and a later local Brachio R8 installation. These are uncommitted art/source choices, not complete packages or phone/store acceptance. Exact candidate, voice/mix, retained ordinary-cap, rollout and recovery gates stay open; Jan14 and forty/five remain.",
+  "healthNote": "Brachio R8’s runtime/reveal/shop and owner-approved feet fix are committed. Shiny extras and other art remain owner-held work; complete species, current phone/store/rollout and recovery qualification stay open. Jan14 and forty/five remain.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -180,7 +180,7 @@
       "liveSpecies": 8,
       "targetLabel": "8 / 8 source homes verified · final acceptance open",
       "status": "Coming soon in beta · launch checks open",
-      "summary": "Anky, Iguanodon, Stegosaurus, Microraptor and Anzu retain committed sets. Owner records now approve a later Brachio R8 video-r2 installation after checkpoint2; runtime/reveal work is local and uncommitted, with whole-contract/phone qualification open. Fernlands remains coming soon in beta. Its committed buildings/shop placement do not lift those gates.",
+      "summary": "Anky, Iguanodon, Stegosaurus, Microraptor and Anzu retain committed sets. e2ca80c8 now commits Brachio R8 runtime/reveal/shop, consumer routes and the approved feet fix. Whole-contract/current-phone qualification remains open; Fernlands stays coming soon in beta. Its committed buildings/shop placement do not lift those gates.",
       "ref": 29,
       "gateDate": "2026-10-25",
       "checks": [
@@ -358,7 +358,7 @@
         29
       ],
       "status": "Scope fixed · capacity unproven",
-      "why": "Inventory40/40 and complete-source cohorts10/11/19 remain. Committed35-play/directional/Giant512px source and Giants80MiB retain their scope. Owner-held Shiny extras now comprise20 banks; a Shuno recipe/config/skill record attributes the selected pilot and4→8MiB cap to Frozair, while committed tooling still uses4. Later Brachio R8 has a scoped owner install go-ahead and local installation, superseding the old blanket stopped-current description. Retained ordinary-cap estimates, consumer/phone checks and accepted-output capacity remain open; stills/homes stay.",
+      "why": "Selected-ID gameplay/reveal coverage stays40/40, with source cohorts10/11/19 and30 complete contracts pending. e2ca80c8 commits approved Brachio R8 build/routes and the scoped toe/sole repair; it does not establish complete-package throughput. Thirty untracked Shiny extras remain owner-held:29 have show/tap, Titanoboa has show only. Working Shiny8MiB remains distinct from committed4, retained ordinary-cap estimates and device allocation. Current-consumer/phone and accepted-output capacity stay open; exact stills/homes remain.",
       "doneWhen": "Record accepted first packages, redos and rework after the unmet Nov8 freeze. Thirty source contracts remain under the Jan14 target. Assign credible capacity from accepted output; no replacement freeze, staff, budget or production rate is inferred."
     },
     {
@@ -404,7 +404,7 @@
         69
       ],
       "status": "Parked by Frozair",
-      "why": "Optional Forest polish stays parked except separately approved owner workflows. Aquilops/Gallimimus/Parasaurolophus nap banks have now been rebuilt/installed locally from existing footage, beyond recipe-only work; they remain uncommitted with their report dispositions separate. Shuno signature takes and20 local extras banks likewise do not resume general polish or establish a full-set verdict. Full40 voice mappings stay committed, with limited desktop playback and phone-speaker/mix qualification open. Selected Shiny A/rose/Glow C and prior bounded judgments stay.",
+      "why": "Optional Forest polish stays parked except separately approved owner workflows. Aquilops/Gallimimus/Parasaurolophus nap banks remain locally rebuilt/installed and uncommitted, with their recorded findings separate. Thirty dedicated Shiny extras are working outputs, not a full-set verdict; ordinary/special fallback behavior is not absence of Shiny forms. Full40 voice mappings stay committed with limited desktop playback and phone-speaker/mix qualification open. Selected Shiny A/rose/Glow C and prior bounded judgments stay.",
       "doneWhen": "Resume optional polish only when Frozair reprioritizes it. Final launch-blocking combined native regressions still belong to #57."
     },
     {
@@ -451,7 +451,7 @@
         29
       ],
       "status": "40 residents locked · production open",
-      "why": "All forty retain named main banks and cohorts10/11/19. Later owner-directed Brachio R8 video-r2 is installed locally after a checkpoint2 go-ahead; it is uncommitted and retains finish/pop/front/reveal findings and phone qualification. Twenty untracked Shiny extras, owner-attributed display-size choices and local Forest nap banks are separate working inputs. Committed voice coverage, scoped small-island Pixel play dates,35plays and all-five buildings stay valid within scope. None supplies complete species/world/native acceptance; exact public stills/homes/habitat dates remain.",
+      "why": "All forty selected IDs retain gameplay/reveal coverage and source cohorts10/11/19. Brachio R8 video-r2, approved feet repair, Look/measurement/shop support and Fern export references are now committed in e2ca80c8. Current reports keep their dated interpretations and remaining contract/phone limits; the toe deletion is closed. Thirty untracked Shiny extras, remaining display-size/Forest nap work and Shiny/boat/Islands consumers remain separate WIP. Prior voices, scoped Pixel play dates,35plays and all-five buildings retain scope; exact public stills/homes/habitat dates remain.",
       "doneWhen": "All40 pass required source actions/reveal, variants, Book, voice and world stages, followed by final native acceptance. Keep exact homes/stills and accepted look exceptions; measure complete output and rework. The Nov23 decision changes launch to Jan14 only, without a roster cut or implied production permission."
     },
     {
@@ -531,9 +531,15 @@
   ],
   "decisions": [
     {
+      "title": "Brachio R8 committed with the approved feet fix",
+      "due": "2026-12-11",
+      "state": "Owner-recorded approval committed · complete qualification open",
+      "recommendation": "e2ca80c8 commits the selected R8 recipes/takes, runtime/reveal/shop and Brachio-specific consumer/Look/cache/Fern export support. Owner notes record “Looks great, commit” after fixing cleanup that deleted white toe pads; the scoped toe/sole defect is closed, without a retake mandate. Five ranch and11 reveal generated/installed content files match; two shop files match HEAD, a separate identity check. Reports remain the prior47 ranch/66 reveal flags with author blink/front-eye interpretations, not a fresh clean pass or complete native waiver. No new post-fix physical-phone/signed/whole-contract receipt follows; exact public R8/home and redo cohort stay."
+    },
+    {
       "title": "Later Brachio R8 installation",
       "due": "2026-12-11",
-      "state": "Owner-recorded go-ahead · local/uncommitted · full qualification open",
+      "state": "Historical Dec11 review · superseded by Dec12 receipts",
       "recommendation": "The current video-r2 recipe records Frozair’s “Yes, build it” and December11 “Yes, install it” after checkpoint2/both-facings preview. Owner logs record local runtime and478px/24fps reveal installation with102 idle+119 happy frames. This supersedes the old blanket stopped/legacy-current description for this later workflow only; the Nov26 stopped attempt remains history. Stored47 ranch/66 reveal flags and pop/front findings retain their own disposition. No post-install phone, complete source contract, signed delivery or maintenance production authority follows; selected public R8 still/home remain exact."
     },
     {
@@ -691,7 +697,7 @@
     {
       "title": "Ranch repair committed; qualify the combined candidate",
       "level": "High",
-      "action": "The committed Ranch repair and accepted shown Rex opening remain closed within scope. New Brachio/Shiny/size/nap and consumer/export changes are owner-held working inputs, alongside separate Islands/boat work; no new combined committed/signed manifest or full native result is established. Preserve owner selections without promoting source comments or older phone receipts to later snapshots. Current audio/store/gift/ticket/feedback-client/recovery gates remain separate; maintenance ran no game/parser.",
+      "action": "The committed Ranch repair, accepted shown Rex opening and Brachio’s scoped toe/sole cleanup repair stay closed. e2ca80c8 commits Brachio-specific assets/consumer/cache/export support; remaining Shiny/size/nap/Islands/boat changes are owner-held inputs. No new combined signed manifest or full native result is established. Stored report flags and concurrent owner runs do not prove an unresolved toe defect, a fresh full pass or a newly diagnosed shipped failure. Current audio/store/gift/ticket/feedback-client/recovery gates remain separate.",
       "owner": "Release/source/native owners",
       "due": "2026-12-04"
     },
@@ -884,6 +890,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-12",
+      "text": "e2ca80c8 commits Brachio R8 runtime/reveal/shop and Brachio-specific route/cache/export work after owner-recorded build/install/feet-fix approval. The scoped white-toe deletion is closed; full source/native/store qualification is separate. Working dedicated Shiny extras now number30, with29 paired and Titanoboa show-only; no complete-set or capacity gain follows. Jan14/forty/five,30 pending and the complete Dec7–13 plan remain."
+    },
     {
       "date": "2026-12-11",
       "text": "No new game commit: owner-held records now select the Shuno signature pilot/8MiB extras cap, display sizes and later Brachio R8 motion/install work. Twenty extras banks, installed local naps and new consumer/export/boat work remain uncommitted and retain their own findings. These are scoped owner/source developments, not whole-contract/native/store acceptance; Jan14/forty/five,30 pending and the complete Dec7–13 plan stay."
@@ -1130,6 +1140,18 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Brachio R8 and the scoped feet repair committed · reviewedDec12",
+      "detail": "e2ca80c8 (Dec11 17:27CST) commits selected R8 source/takes, runtime/reveal/shop assets and Brachio-specific integration. Owner records say “Looks great, commit” after the feet fix. clear_puddle had removed near-white ground-level toe pads; ranch/reveal recipes now preserve them and repaint cyan-lit green spill to cream. That cleanup defect is closed in committed source, not a new retake request. Recipe scale1.9/window829 and478px/24fps reveal with102 real idle+119 happy frames retain scope. Report hashes remain exactly Dec11:47 ranch/66 reveal flags, with earlier author blink/front-eye false-read interpretations and other limits retained. No fresh full-pass, whole-contract, physical-phone or signed-store acceptance is inferred."
+    },
+    {
+      "label": "Brachio content identity, routes and coverage units · reviewedDec12",
+      "detail": "Read-only identity comparison found5/5 generated ranch and11/11 generated reveal bank/PNG files matching installation. The two shop content files match committed HEAD; this is not a separate generated-shop test. Brachio’s runtime selection, scale/strides, measurements, shop lookup and17 added paths in each Fern Android/iOS export catalog are committed. Export references and test assertions are source, not inspected archives, uploads or an executed native pass. Selected-species gameplay/reveal coverage remains40/40: strict flat runtime/<id>.tres coverage becomes37→38 with Brachio, while Rex/Trike use established special banks and legacy Brachio stays retained. Raw file counts are not a forty-first species or a source-contract gain."
+    },
+    {
+      "label": "Thirty working Shiny extras and unchanged wider gates · reviewedDec12",
+      "detail": "Thirty untracked dedicated extras banks now cover Forest7/Giants8/Snow8/Swamp7/Fernlands0;29 declare both show and tap, while Titanoboa has show only. Dedicated-extra coverage does not imply the other species lack all Shiny forms or existing fallback behavior. Stored estimates1.10–7.69MiB are not newly executed checks or measured allocations. Selected working8MiB/cap/size bytes are unchanged fromDec11; committed Shiny tooling remains4. Remaining Shiny merge/bounds/export, Forest naps, sizes and Islands/boat work stay uncommitted. Owner source-run notes are concurrent snapshots; missing-bank mid-write prose is not current missing-bank or shipped-failure proof. No new signed/public start/seven-day, feedback-client, gift actual-store, ticket alignment or recovery/endurance acceptance was located; economic/model/migration identities and30 pending contracts stay."
+    },
     {
       "label": "Later Brachio R8 owner installation · reviewedDec11",
       "detail": "Current uncommitted video-r2 recipe records filming/build go-ahead and Frozair’s Dec11 “Yes, install it” after checkpoint2/preview-both-facings. Owner build11/reveal logs record local installation: ten filmed core/action/nap takes,478px/24fps reveal cells with102 idle+119 happy frames. Stored reports retain47 ranch/66 reveal flags plus named pop/front-eye findings. No later phone/current-consumer/whole-contract or signed-delivery receipt was found. This later approved owner workflow supersedes blanket stopped/no-filming/legacy-only-current wording; Nov26 remains dated history. Immutable selected R8 still/home and redo cohort stay."
@@ -1739,7 +1761,7 @@
         "id": "fern-art-first",
         "step": 2,
         "kind": "art",
-        "title": "Qualify owner-held art",
+        "title": "Qualify motion + art",
         "when": "30 complete source contracts pending",
         "owner": "Frozair review · art owner production",
         "refs": [
@@ -1749,9 +1771,9 @@
           75,
           87
         ],
-        "outcome": "Owner records select later Brachio R8 installation, Shuno signature takes/8MiB extras and display sizes. Brachio,20 Shiny extras and Forest nap banks remain local/uncommitted; committed Shiny tooling still uses4MiB. Their findings, current consumers and phone/allocation checks remain separate. Main inventory40/40 and cohorts10/11/19 stay, with30 complete contracts pending. Full40 voice mappings and prior scoped Pixel judgments retain their limits; exact selected art, homes and habitat dates remain.",
+        "outcome": "e2ca80c8 commits Brachio R8, its approved feet fix and consumer/export integration. Thirty Shiny extras remain local/uncommitted:29 pair show/tap; Titanoboa has show only. Their findings and working8MiB cap are not phone/full-set acceptance; committed tooling still uses4MiB. Selected-ID main/reveal coverage40/40 and source cohorts10/11/19 stay, with30 complete contracts pending. Exact selected art, homes and habitat dates remain.",
         "species": [
-          "Brachio: local owner install",
+          "Brachio R8: committed",
           "4 cap estimates open",
           "30 contracts pending"
         ]
@@ -1780,13 +1802,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; main inventory40/40. Committed35plays/Giant512px/Giants80MiB remain scoped. New Brachio R8,20 Shiny extras, size choices and Forest naps are owner-held working inputs, not package/throughput gains. Shuno records select8MiB extras while committed tooling retains4; ordinary/reveal32 stay. Retained ordinary-cap and current-device/consumer findings remain. Public stills/homes stay exact. OriginalNov8 freeze remains unmet, days−33/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. e2ca80c8 now commits approved Brachio R8 assets/routes and the toe/sole fix, without a whole-contract or accepted-output-rate gain. Thirty Shiny extras, remaining size/Forest nap and consumer work are owner-held. Shiny8MiB is selected in working records while committed tooling retains4; ordinary/reveal32 and Giants80 stay. Retained ordinary-cap/current-device findings remain separate. Public stills/homes stay exact. OriginalNov8 freeze remains unmet, days−34/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -33,
+    "daysToFreeze": -34,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2123,7 +2145,7 @@
             "name": "Brachio",
             "image": "/stompy-acres/roster/brachio.webp",
             "bank": "available",
-            "detail": "The Nov26 front attempt stopped as recorded. Later owner-directed video-r2 now has Frozair’s Dec11 “Yes, install it” after checkpoint2 and owner logs of local runtime/reveal installation. The reveal uses478px/24fps cells with102 idle+119 happy frames. This uncommitted R8 package retains47 ranch/66 reveal flagged frames and specific pop/front findings; phone/current-consumer/whole-contract qualification remains open. Public R8 still/home and redo cohort stay unchanged.",
+            "detail": "The Nov26 front attempt remains dated history. e2ca80c8 now commits the later R8 video-r2 runtime/reveal/shop and consumer/export/cache integration after owner build/install approval and “Looks great, commit” following the feet fix. The white-toe/sole cleanup defect is closed. Reveal remains478px/24fps with102 real idle+119 happy frames. Stored47 ranch/66 reveal flags are unchanged, with earlier blink/front-eye false-read interpretations retained; this is not a fresh all-pass or current phone/whole-contract verdict. Public R8 still/home and redo cohort stay.",
             "productionStatus": "redo"
           },
           {
@@ -2239,8 +2261,8 @@
         "date": "2026-12-12",
         "label": "SAT 12",
         "title": "Record actual testing and accepted-output capacity",
-        "focus": "Reconcile any qualified December public/external start, actual testing dates, candidate scope, player issues/fixes and measured accepted content output. Keep scoped model diagnostics and ordinary/unlucky/gameplay evidence distinct from player forecasts.",
-        "proof": "Actual qualified days, complete packages/rework and named owner resources, or unchanged pending states. No invented seven-day span, population pacing forecast, budget/staff/rate or new Finder/tuning decision. Pending access alone is not a new failure from age."
+        "focus": "Reconcile any qualified December public/external start, actual testing dates, candidate scope, player issues/fixes and measured accepted content output. Keep scoped model diagnostics and ordinary/unlucky/gameplay evidence distinct from player forecasts. Actual December12 review: Brachio R8 assets/routes and the scoped feet fix are committed; current Shiny-extra coverage is reconciled while complete-package, candidate and public-test evidence retain their own limits.",
+        "proof": "Actual qualified days, complete packages/rework and named owner resources, or unchanged pending states. No invented seven-day span, population pacing forecast, budget/staff/rate or new Finder/tuning decision. Pending access alone is not a new failure from age. Recorded December12: selected-ID gameplay/reveal coverage stays40/40 and source cohorts10/11/19=30 pending. No newer exact signed/public span, clean combined pass or accepted-output capacity was established; no early week outcome or new execution authority follows."
       },
       {
         "id": "sun-13",
