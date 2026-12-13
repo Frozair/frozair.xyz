@@ -65,13 +65,24 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 12**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December13. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 13**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December14. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
 with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. The current verification plan is December7–13. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to pin and qualify exact combined candidate inputs, preserving the accepted shown Rex opening.
+The December13 review reconciles Pigeon’s two new owner-attributed status comments:
+#62 is Done after “it’s done” for the scoped weather, recipe and Nursery fixes;
+#6 is In Progress after “start it”. This records a scoped closure and work starting,
+not a newly performed phone test, platform/build/hash, complete current crafting loop
+or resolved ticket rollout.
+Latest selected recipes supersede #6’s older description. The Dec13 review-only
+checkpoint is due today and its prerequisite review is recorded; keep the COMPLETE
+Dec7–13 plan through the day. At or after Dec14, reconcile late receipts and record
+its ACTUAL outcome before a complete archive and successor. No final weekly result,
+new freeze or maintenance execution authority is inferred.
+
 01b3a2d7 now commits the Ranch scope repair; Dec3’s source defect/local-only
 correction task is closed. Gift/ticket rollout and delivered972 keep their separate scopes.
 
@@ -563,11 +574,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December12 owner snapshot records shared website HEAD
+Publication coordination: the December13 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December11 roadmap commit`5c24804143407f6068e62050d588aa6d8428b282`, which retains
+verified December12 roadmap commit`11f7dd3b9fd023ee25803ce8afe27f579399ecf8`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.

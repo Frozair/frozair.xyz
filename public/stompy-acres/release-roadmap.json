@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-12",
-  "nextReview": "2026-12-13",
+  "asOf": "2026-12-13",
+  "nextReview": "2026-12-14",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Brachio R8’s runtime/reveal/shop and owner-approved feet fix are committed. Shiny extras and other art remain owner-held work; complete species, current phone/store/rollout and recovery qualification stay open. Jan14 and forty/five remain.",
+  "healthNote": "Pigeon records Frozair marking the scoped weather, recipe and Nursery fixes in #62 done. Current combined candidate, complete species, store/rollout and recovery qualification stay open. Jan14 and forty/five remain.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -434,7 +434,7 @@
         47
       ],
       "status": "Finds/nests committed · rollout unresolved",
-      "why": "9352ddaa commits15% Gold/10% Rainbow/10% Meteor ticket odds and the newer selected×3 ticket-item finds;3abdf826 commits coin nest buying. Five-item recipes, matching variant boosts and coin bills/craft times stay. Committed Numbers labels24020000 on alpha while committed MVP retains the last explicit compatible-client hold. Scoped alpha/phone observations exist, but a reconciled apply receipt and compatible build manifest were not located; exact current rollout remains unresolved. Separately,18abb477 commits the approved Mystery Egg Bag catalog across all five existing islands; the owner records migration20261201010000 applied to hosted alpha. One bag contains25 eggs, with one purchase per owned/opened island per New York date; built-capacity gates6/12 and the25×cheapest-core-egg price rule stay. This specific apply does not settle the ticket rollout conflict or expand beta access.",
+      "why": "9352ddaa commits15% Gold/10% Rainbow/10% Meteor ticket odds and the newer selected×3 ticket-item finds;3abdf826 commits coin nest buying. Five-item recipes, matching variant boosts and coin bills/craft times stay. Committed Numbers labels24020000 on alpha while committed MVP retains the last explicit compatible-client hold. Scoped alpha/phone observations exist, but a reconciled apply receipt and compatible build manifest were not located; exact current rollout remains unresolved. Separately,18abb477 commits the approved Mystery Egg Bag catalog across all five existing islands; the owner records migration20261201010000 applied to hosted alpha. One bag contains25 eggs, with one purchase per owned/opened island per New York date; built-capacity gates6/12 and the25×cheapest-core-egg price rule stay. This specific apply does not settle the ticket rollout conflict or expand beta access. Pigeon #6 moved to In Progress after the owner-attributed December12 “start it” direction. That status records work starting, not a completed current crafting loop, resolved rollout or new maintenance authority; the latest selected recipe rules supersede its older description.",
       "doneWhen": "Reconcile the current migration/build inputs and qualify the selected stronger tickets,×3 item finds and coin nest rules together. Ticket recipe coin bills/slots/island-bound identity remain omitted from the partial crafting model; the separate nest-price branch includes nest costs but is not combined ticket+nest acceptance. Preserve intro/scheduled skies/cap scopes and paid legal/prices/checkout gates; no model outputs become player forecasts."
     },
     {
@@ -468,7 +468,7 @@
         31
       ],
       "status": "Original Nov 15 beta gate unmet",
-      "why": "Build972 is recorded live on internal TestFlight and Play Internal. Owner Moto proof downloads all four production packs over Wi-Fi in35s and records ranch30–44fps, Shop46fps and reveal40fps. The run stopped at8of20minutes after USB disconnect; remaining duration and16-dino/full-five load are open. Signed Moto and iPhone15 smoke passed scoped purchase/hatch kill and account cases. Exact artifact identity, backend parity, broader iOS/endurance/recovery and public approval remain separate. The Android deleted-resident issue is now source-fixed in95bd454b, explicitly not in a build; the phone Nursery-count recheck remains open.",
+      "why": "Build972 is recorded live on internal TestFlight and Play Internal. Owner Moto proof downloads all four production packs over Wi-Fi in35s and records ranch30–44fps, Shop46fps and reveal40fps. The run stopped at8of20minutes after USB disconnect; remaining duration and16-dino/full-five load are open. Signed Moto and iPhone15 smoke passed scoped purchase/hatch kill and account cases. Exact artifact identity, backend parity, broader iOS/endurance/recovery and public approval remain separate. The Android deleted-resident issue is now source-fixed in95bd454b, explicitly not in a build; the phone Nursery-count recheck remains open. Pigeon #62 is now Done after the owner-attributed December12 “it’s done” direction for its weather, recipe and Nursery fixes. This closes that scoped card, without identifying a platform, binary/hash or exact combined-candidate regression.",
       "doneWhen": "Finish omitted cases and remaining endurance/load/recovery on accountable authorized candidates, reusing valid Nov22 cases. Original Nov1 recovery and Nov15 beta milestones remain unmet; do not manufacture a replacement beta week."
     },
     {
@@ -530,6 +530,12 @@
     }
   ],
   "decisions": [
+    {
+      "title": "Scoped weather, recipe and Nursery fixes closed",
+      "due": "2026-12-12",
+      "state": "Owner-marked Done · broader native gate open",
+      "recommendation": "Pigeon #62 moved from Review to Done with the December12 owner-attributed “it’s done” direction. Retire that card’s remaining weather-mark/recipe-fit follow-up at its recorded scope; no platform, binary/hash or full current-candidate regression is identified. Separately, #6 moved to In Progress on “start it”; this is work-start direction, not completion of the current crafting loop or resolution of ticket rollout. Latest selected recipes remain authoritative over older card text. No maintenance execution authority follows."
+    },
     {
       "title": "Brachio R8 committed with the approved feet fix",
       "due": "2026-12-11",
@@ -891,6 +897,10 @@
   ],
   "changes": [
     {
+      "date": "2026-12-13",
+      "text": "Pigeon records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes, and #6 starting. These scoped board changes do not identify an exact combined candidate, complete current crafting qualification or settle rollout. Jan14/forty/five and30 pending contracts remain; today’s review is recorded against the complete Dec7–13 plan without an early weekly outcome."
+    },
+    {
       "date": "2026-12-12",
       "text": "e2ca80c8 commits Brachio R8 runtime/reveal/shop and Brachio-specific route/cache/export work after owner-recorded build/install/feet-fix approval. The scoped white-toe deletion is closed; full source/native/store qualification is separate. Working dedicated Shiny extras now number30, with29 paired and Titanoboa show-only; no complete-set or capacity gain follows. Jan14/forty/five,30 pending and the complete Dec7–13 plan remain."
     },
@@ -1140,6 +1150,10 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Scoped #62 completion and #6 start · reviewedDec13",
+      "detail": "Pigeon briefMe reports two new comments and status moves since the previous handoff. The December12 22:27Z comments attribute “it’s done” for #62 and “start it” for #6 to Frozair on his phone; that describes how the status direction was given, not a newly performed in-game phone test. #62 is Done; #6 is In Progress. This is an owner-attributed scoped closure/start receipt, not independently reviewed runtime captures or a platform/build/hash/backend manifest. It does not close #57’s broader native/recovery/public gates, establish a current crafting loop or resolve the existing ticket apply/build conflict. Earlier card recipe text stays historical wherever superseded by later selected rules."
+    },
     {
       "label": "Brachio R8 and the scoped feet repair committed · reviewedDec12",
       "detail": "e2ca80c8 (Dec11 17:27CST) commits selected R8 source/takes, runtime/reveal/shop assets and Brachio-specific integration. Owner records say “Looks great, commit” after the feet fix. clear_puddle had removed near-white ground-level toe pads; ranch/reveal recipes now preserve them and repaint cyan-lit green spill to cream. That cleanup defect is closed in committed source, not a new retake request. Recipe scale1.9/window829 and478px/24fps reveal with102 real idle+119 happy frames retain scope. Report hashes remain exactly Dec11:47 ranch/66 reveal flags, with earlier author blink/front-eye false-read interpretations and other limits retained. No fresh full-pass, whole-contract, physical-phone or signed-store acceptance is inferred."
@@ -1750,7 +1764,7 @@
           58,
           86
         ],
-        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. New Islands guidance is separate uncommitted work; it is not covered by the opening verdict. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay.",
+        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. New Islands guidance is separate uncommitted work; it is not covered by the opening verdict. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate.",
         "species": [
           "Rex: Pixel accepted",
           "Combined candidate: open",
@@ -1802,13 +1816,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. e2ca80c8 now commits approved Brachio R8 assets/routes and the toe/sole fix, without a whole-contract or accepted-output-rate gain. Thirty Shiny extras, remaining size/Forest nap and consumer work are owner-held. Shiny8MiB is selected in working records while committed tooling retains4; ordinary/reveal32 and Giants80 stay. Retained ordinary-cap/current-device findings remain separate. Public stills/homes stay exact. OriginalNov8 freeze remains unmet, days−34/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. e2ca80c8 now commits approved Brachio R8 assets/routes and the toe/sole fix, without a whole-contract or accepted-output-rate gain. Thirty Shiny extras, remaining size/Forest nap and consumer work are owner-held. Shiny8MiB is selected in working records while committed tooling retains4; ordinary/reveal32 and Giants80 stay. Retained ordinary-cap/current-device findings remain separate. Public stills/homes stay exact. OriginalNov8 freeze remains unmet, days−35/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -34,
+    "daysToFreeze": -35,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2269,8 +2283,8 @@
         "date": "2026-12-13",
         "label": "SUN 13",
         "title": "Review prerequisites and accountable next work",
-        "focus": "Review actual candidate/Rex/content/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes.",
-        "proof": "A dated review and actual remaining work. Keep this complete week through the day; reconcile late receipts and record the actual outcome before archiving it or creating another dated plan. No premature pass/failure, fake beta days, replacement freeze or silent date shift."
+        "focus": "Review actual candidate/Rex/content/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes. Actual December13 review: Pigeon records #62’s scoped owner-attributed completion and #6 starting; these receipts are reconciled separately from exact-candidate, crafting rollout and broader release qualification.",
+        "proof": "A dated review and actual remaining work. Keep this complete week through the day; reconcile late receipts and record the actual outcome before archiving it or creating another dated plan. No premature pass/failure, fake beta days, replacement freeze or silent date shift. Recorded December13: this review-only checkpoint is due today and the actual prerequisite review is recorded. Thirty contracts, exact combined candidate, gift/ticket/legal/store, full native/recovery and qualified public testing/capacity evidence retain their existing limits. Keep the complete week through today; reconcile late receipts at or after December14 before recording its final outcome, complete archive or successor."
       }
     ],
     "parking": [
