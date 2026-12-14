@@ -3,11 +3,11 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-13",
-  "nextReview": "2026-12-14",
+  "asOf": "2026-12-14",
+  "nextReview": "2026-12-15",
   "timezone": "America/Chicago",
   "health": "Critical risk",
-  "healthNote": "Pigeon records Frozair marking the scoped weather, recipe and Nursery fixes in #62 done. Current combined candidate, complete species, store/rollout and recovery qualification stay open. Jan14 and forty/five remain.",
+  "healthNote": "Pigeon records Frozair closing the scoped Forest/Nursery follow-up and historical build706 ASTC-console tasks. The completed Dec7–13 week records partial source/scoped progress; current candidate, full contracts, public/store/rollout and recovery prerequisites stay open. Jan14 and forty/five remain.",
   "scopeLabel": "Roster locked · 8 per island · 40 total",
   "resourcesNote": "Jan 14 target · 40 residents retained · original missed gates preserved",
   "releaseIslandCount": 5,
@@ -468,7 +468,7 @@
         31
       ],
       "status": "Original Nov 15 beta gate unmet",
-      "why": "Build972 is recorded live on internal TestFlight and Play Internal. Owner Moto proof downloads all four production packs over Wi-Fi in35s and records ranch30–44fps, Shop46fps and reveal40fps. The run stopped at8of20minutes after USB disconnect; remaining duration and16-dino/full-five load are open. Signed Moto and iPhone15 smoke passed scoped purchase/hatch kill and account cases. Exact artifact identity, backend parity, broader iOS/endurance/recovery and public approval remain separate. The Android deleted-resident issue is now source-fixed in95bd454b, explicitly not in a build; the phone Nursery-count recheck remains open. Pigeon #62 is now Done after the owner-attributed December12 “it’s done” direction for its weather, recipe and Nursery fixes. This closes that scoped card, without identifying a platform, binary/hash or exact combined-candidate regression.",
+      "why": "Build972 is recorded live on internal TestFlight and Play Internal. Owner Moto proof downloads all four production packs over Wi-Fi in35s and records ranch30–44fps, Shop46fps and reveal40fps. The run stopped at8of20minutes after USB disconnect; remaining duration and16-dino/full-five load are open. Signed Moto and iPhone15 smoke passed scoped purchase/hatch kill and account cases. Exact artifact identity, backend parity, broader iOS/endurance/recovery and public approval remain separate. The Android deleted-resident issue is source-fixed in95bd454b and included in the0.3 source cut; the phone Nursery-count recheck remains open without a residual-closure receipt. Pigeon #62 is now Done after the owner-attributed December12 “it’s done” direction for its weather, recipe and Nursery fixes. This closes that scoped card, without identifying a platform, binary/hash or exact combined-candidate regression. December14 Pigeon status direction marks #64’s completed Forest/Nursery follow-up Done. Its source fixes were already closed; the broader current combined regression remains #57, without a new performed phone test or candidate identity.",
       "doneWhen": "Finish omitted cases and remaining endurance/load/recovery on accountable authorized candidates, reusing valid Nov22 cases. Original Nov1 recovery and Nov15 beta milestones remain unmet; do not manufacture a replacement beta week."
     },
     {
@@ -481,7 +481,7 @@
         58
       ],
       "status": "Planned · both approvals required",
-      "why": "Frozair plans Google Play pre-registration and App Store pre-order to open together after both stores approve, targeting early December without an exact opening date. Existing972 internal delivery and completed forms retain their scopes. Owner December8 receipts now record Customer Support App Privacy publication and a nine-type iOS preset; published feedback privacy copy is separate from game delivery, both public approvals and the coordinated campaign opening.",
+      "why": "Frozair plans Google Play pre-registration and App Store pre-order to open together after both stores approve, targeting early December without an exact opening date. Existing972 internal delivery and completed forms retain their scopes. Owner December8 receipts now record Customer Support App Privacy publication and a nine-type iOS preset; published feedback privacy copy is separate from game delivery, both public approvals and the coordinated campaign opening. December14 Pigeon status direction closes #10’s historical build706 ASTC device-exclusion inspection task. No new console findings/counts, settings, terms action, device-floor/fallback decision or legal acceptance is reported; current coordinated approval and candidate gates stay separate.",
       "doneWhen": "Record both actual public/pre-order approvals, exact candidates and the coordinated opening decision. Qualify phone/store gift grants on the deployed backend with a compatible Billing-enabled client and remaining configuration; legal/privacy gates stay separate. Keep originalNov16 history and do not report opening as delivered."
     },
     {
@@ -530,6 +530,12 @@
     }
   ],
   "decisions": [
+    {
+      "title": "Two scoped historical follow-up tasks closed",
+      "due": "2026-12-14",
+      "state": "Owner-marked Done · broader qualification open",
+      "recommendation": "Pigeon records Frozair’s “it’s done” status direction for #64, “Verify completed Forest follow-ups and Nursery board fit”, and #10, “Inspect ASTC device exclusions for shipped build 706”. Retire those scoped task holds; #64’s source fixes were already closed and combined native regression remains #57. #10’s old console-terms block is historical. The comments identify no newly performed game phone test, candidate/platform/hash, ASTC exclusion findings/counts, device-floor/fallback or settings/terms action, and no broader legal/native acceptance. These December14 closures are separate from the completed Dec7–13 week’s gains."
+    },
     {
       "title": "Scoped weather, recipe and Nursery fixes closed",
       "due": "2026-12-12",
@@ -897,6 +903,10 @@
   ],
   "changes": [
     {
+      "date": "2026-12-14",
+      "text": "After late-Dec13 reconciliation, the actual Dec7–13 outcome is PARTIAL source/scoped progress and its review-only checkpoint is RECORDED. The complete plan becomes the seventh archive with only an outcome-note suffix, before a Dec14–20 verification successor. Today’s owner-marked #64/#10 task closures stay narrowly scoped and dated Dec14; no new phone test, full contract, candidate/public span or recovery/rollout acceptance follows. Jan14/forty/five and30 pending remain."
+    },
+    {
       "date": "2026-12-13",
       "text": "Pigeon records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes, and #6 starting. These scoped board changes do not identify an exact combined candidate, complete current crafting qualification or settle rollout. Jan14/forty/five and30 pending contracts remain; today’s review is recorded against the complete Dec7–13 plan without an early weekly outcome."
     },
@@ -1150,6 +1160,14 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Owner closes Forest/Nursery and historical ASTC-console tasks · reviewedDec14",
+      "detail": "Pigeon #64 and #10 move to Done with December14 06:27Z comments attributing “it’s done” to Frozair on his phone. This records how the status direction was given, not newly performed in-game phone tests. #64’s source fixes remain closed and current combined regression belongs to #57. #10 closes its historical build706 ASTC-console task; old uncommitted/console-terms text is historical. No new candidate/platform/hash, exclusion findings/counts, floor/fallback/settings/terms action or wider legal/native acceptance is identified. #62’s December12 scoped closure stays recorded; these new closures are not retrospective Dec7–13 gains."
+    },
+    {
+      "label": "Complete Dec7–13 outcome recorded before seventh archive · reviewedDec14",
+      "detail": "Available late-Dec13 receipts were reconciled first; pinned current inputs remain unchanged and no additional full release qualification was found. The completed week records PARTIAL source/scoped progress and its review-only Dec13 checkpoint RECORDED, not all prerequisites green or a new release failure. Rex/Tickets/feedback/privacy source and owner receipts, shown Rex Pixel acceptance, play dates/voice mappings, committed Brachio R8/feet repair and #62’s scoped closure retain their actual dates and limits. Every original field of that full plan is preserved; only its note receives the actual-outcome suffix, after six exact prior archives. The Dec14–20 successor reviews remaining prerequisites without a new freeze, invented dates/rates/resources or execution authority."
+    },
     {
       "label": "Scoped #62 completion and #6 start · reviewedDec13",
       "detail": "Pigeon briefMe reports two new comments and status moves since the previous handoff. The December12 22:27Z comments attribute “it’s done” for #62 and “start it” for #6 to Frozair on his phone; that describes how the status direction was given, not a newly performed in-game phone test. #62 is Done; #6 is In Progress. This is an owner-attributed scoped closure/start receipt, not independently reviewed runtime captures or a platform/build/hash/backend manifest. It does not close #57’s broader native/recovery/public gates, establish a current crafting loop or resolve the existing ticket apply/build conflict. Earlier card recipe text stays historical wherever superseded by later selected rules."
@@ -1749,7 +1767,7 @@
   ],
   "firstWork": {
     "title": "Pin the combined candidate.",
-    "note": "Jan14 replaces Dec1 by Frozair’s late-Nov23 date-only decision; forty/five homes stay. Six complete prior weeks are archived, including Nov30–Dec6 with its actual partial outcome and recorded review-only checkpoint. Dec7–13 is current. The exact prior milestone/week version is retained in release-plan history; original missed checkpoints remain visible.",
+    "note": "Jan14 replaces Dec1 by Frozair’s late-Nov23 date-only decision; forty/five homes stay. Seven complete prior weeks are archived, including Dec7–13 after late-receipt reconciliation with its actual partial source/scoped outcome and RECORDED review-only checkpoint. Dec14–20 is current. The exact prior milestone/week version remains in release-plan history; original missed checkpoints stay visible.",
     "items": [
       {
         "id": "native-first",
@@ -1764,7 +1782,7 @@
           58,
           86
         ],
-        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. New Islands guidance is separate uncommitted work; it is not covered by the opening verdict. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate.",
+        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. New Islands guidance is separate uncommitted work; it is not covered by the opening verdict. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate. December14 owner status directions also close #64’s Forest/Nursery follow-up and #10’s historical build706 ASTC-console task; neither supplies new phone-test, exclusion measurements, candidate identity or broader #57 acceptance.",
         "species": [
           "Rex: Pixel accepted",
           "Combined candidate: open",
@@ -1816,13 +1834,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. e2ca80c8 now commits approved Brachio R8 assets/routes and the toe/sole fix, without a whole-contract or accepted-output-rate gain. Thirty Shiny extras, remaining size/Forest nap and consumer work are owner-held. Shiny8MiB is selected in working records while committed tooling retains4; ordinary/reveal32 and Giants80 stay. Retained ordinary-cap/current-device findings remain separate. Public stills/homes stay exact. OriginalNov8 freeze remains unmet, days−35/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. e2ca80c8 now commits approved Brachio R8 assets/routes and the toe/sole fix, without a whole-contract or accepted-output-rate gain. Thirty Shiny extras, remaining size/Forest nap and consumer work are owner-held. Shiny8MiB is selected in working records while committed tooling retains4; ordinary/reveal32 and Giants80 stay. Retained ordinary-cap/current-device findings remain separate. Public stills/homes stay exact. OriginalNov8 freeze remains unmet, days−36/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -35,
+    "daysToFreeze": -36,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2187,16 +2205,16 @@
     "minimumTotalPerWeek": null
   },
   "weeklyPlan": {
-    "start": "2026-12-07",
-    "end": "2026-12-13",
-    "title": "Review Rex. Prove the candidate inputs.",
-    "note": "This Dec7–13 verification plan follows the Dec7 late-receipt review and complete Nov30–Dec6 archive with its actual partial source/scoped outcome. It schedules receipt review and accountable next work, not completed acceptance or new execution authority. Both-store opening remains conditional on both approvals; December public beta needs at least7 actual days plus fixes, final Apple1.0 is aboutJan5 and full launch remainsJan14 for the same40/five. No replacement freeze, exact opening/beta date, quota, capacity, spend or staffing is invented.",
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "title": "Pin the candidate. Verify the remaining gates.",
+    "note": "This Dec14–20 verification plan follows late-Dec13 receipt reconciliation, the actual PARTIAL source/scoped Dec7–13 outcome and its RECORDED review-only checkpoint. The complete prior plan is the seventh archive; no underlying release prerequisite is passed by archiving it. Both-store opening remains conditional on both approvals, December public beta needs at least7 actual days plus fixes, final Apple1.0 is aboutJan5 and full launch remainsJan14 for the same40/five. These are receipt-review priorities for accountable existing owners, not a replacement freeze, exact opening/beta date, staffing/budget/output rate or new execution authority.",
     "priorities": [
       {
         "id": "candidate-inputs",
-        "title": "Pin the current candidate and Rex judgments",
+        "title": "Pin compatible candidate and rollout inputs",
         "owner": "Release/native owners · Frozair acceptance",
-        "doneWhen": "Record exact binary/source/assets/backend inputs and remaining latest Rex judgments before separately authorized qualification. Preserve settled Rex personality/teaching/gift timing, earlier scoped phone reviews and valid972/genericv0.3/997 identity limits. Reconcile ticket rollout and gift/iOS15 cases; commits, debug installs and old checks are not current signed acceptance.",
+        "doneWhen": "Record matching binary/source/assets/backend identity and current authorized qualification. Preserve the shown Rex acceptance and valid972/genericv0.3 scopes; reconcile gift/iOS15, feedback delivery and ticket migration/client alignment without inferring a fresh signed candidate from source or older smoke.",
         "refs": [
           55,
           57,
@@ -2206,9 +2224,9 @@
       },
       {
         "id": "content-current",
-        "title": "Qualify complete content and current consumers",
-        "owner": "Art/integration owners · Frozair look judgment",
-        "doneWhen": "Record whole-source/current-consumer outcomes and accepted output for the unchanged forty. Keep30 pending contracts, four ordinary-cap estimates, remaining art/front-gait/reveal/voice/world/device cases and scoped approvals explicit. All-five building source,35 plays and Giants80 are already recorded progress, not new package counts or measured output capacity. Preserve stills, homes and closed named findings.",
+        "title": "Qualify complete content and audio",
+        "owner": "Art/audio/integration owners · Frozair judgments",
+        "doneWhen": "Record whole-contract/current-consumer outcomes for the exact forty and measured accepted output. Keep30 pending contracts, four ordinary-cap estimates, Shiny/size/front/reveal/voice/world findings and scoped approvals separate. Preserve accepted stills/homes and named closed choices; source coverage is not phone or complete-package acceptance.",
         "refs": [
           42,
           29,
@@ -2218,9 +2236,9 @@
       },
       {
         "id": "opening-gates",
-        "title": "Align opening, recovery and accepted capacity",
-        "owner": "Frozair release/store/resources · operations owners",
-        "doneWhen": "Record actual store approvals, gift/ticket/nest qualification, paid legal/prices/checkout, isolated recovery/load and December public testing dates. Open both stores only after both approvals under owner direction. Name accountable owners and capacity from accepted output without inventing staff, budget, rates, test days or automatic release/reset.",
+        "title": "Verify recovery, opening and actual test days",
+        "owner": "Frozair release/store/resources · native/legal/operations owners",
+        "doneWhen": "Record actual both-store approvals, gift/ticket qualification, paid legal/prices/checkout, isolated recovery/load and dated December public testing. Coordinate opening only after both approvals under owner direction. Derive capacity from accepted output without invented staff, budget, rates, dates or test days.",
         "refs": [
           55,
           57,
@@ -2231,60 +2249,60 @@
     ],
     "days": [
       {
-        "id": "mon-07",
-        "date": "2026-12-07",
-        "label": "MON 07",
-        "title": "Record the closed week and current inputs",
-        "focus": "This morning review reconciles available late-Dec6 receipts, records the actual Nov30–Dec6 partial source/scoped outcome and review-only checkpoint, then preserves the complete week before starting this verification plan. Intended owner work remains to pin exact candidate inputs and the latest Rex judgments.",
-        "proof": "A dated receipt review and explicit remaining work; no new candidate/native/store/gift/recovery/public acceptance is inferred from the archive. Keep today and the new week pending rather than already completed or missed. No December5 audit is invented."
+        "id": "mon-14",
+        "date": "2026-12-14",
+        "label": "MON 14",
+        "title": "Record the closed week and scoped task closures",
+        "focus": "Actual December14 review reconciles available late-Dec13 receipts, records the Dec7–13 PARTIAL source/scoped outcome and RECORDED review-only checkpoint, then archives its complete plan before this successor. Today’s separate owner-marked #64/#10 closures are recorded at their own December14 date.",
+        "proof": "The six earlier archives remain exact; only an actual-outcome suffix is added to the seventh plan’s note. #64/#10 status directions do not identify new in-game phone tests, binary/backend inputs, ASTC exclusion measurements, device-floor/settings/terms changes or broader #57 acceptance. Current candidate and remaining prerequisites stay open; no retrospective weekly gain or execution authority follows."
       },
       {
-        "id": "tue-08",
-        "date": "2026-12-08",
-        "label": "TUE 08",
-        "title": "Reconcile gift, tickets and candidate alignment",
-        "focus": "With existing release/native/store owners, review matching binary/source/backend receipts for gift eligibility, selected ticket/find rules, running-window odds and coin-nest buying/persistence. Reuse earlier cases only when inputs match; preserve the separate Bag/gift/band apply scopes.",
-        "proof": "Reconciled scoped rollout and compatible packaged inputs, or named unresolved evidence. No hosted query/apply, build, install, store purchase or account operation is authorized by this plan; no blanket parity or live-failure claim from conflicting prose."
+        "id": "tue-15",
+        "date": "2026-12-15",
+        "label": "TUE 15",
+        "title": "Reconcile the compatible candidate and rollout",
+        "focus": "With existing release/native/store owners, review exact signed binary/source/assets/backend inputs, Rex/Islands changes, compatible feedback delivery, gift store proof/iOS15 coverage and the ticket apply/build conflict. Reuse older receipts only when their inputs and cases match.",
+        "proof": "A matching candidate manifest and scoped owner rollout/qualification receipts, or explicit unresolved evidence. Source, alpha apply, generic shipping and debug observations retain their own scopes. No build/install, hosted query/apply/reset, store purchase or credential operation is authorized by this plan."
       },
       {
-        "id": "wed-09",
-        "date": "2026-12-09",
-        "label": "WED 09",
-        "title": "Review complete content against current consumers",
-        "focus": "Review current creature/Book/reveal/variant/voice/world cases with their existing owners. Keep all-five committed building sets and selected plays/retakes distinct from whole-contract, stage/service/navigation/clearance and current-device acceptance. Actual December9 review: Rex/feedback/Tickets and beta-player-response source commits are reconciled, along with owner feedback-alpha/privacy receipts; creature/source-contract counts remain unchanged.",
-        "proof": "Actual complete-contract/current-consumer dispositions and accepted output, or named pending cases. Thirty contracts and the four ordinary-cap estimates remain until scoped evidence changes them; no automatic retakes, cap waivers, art spending, casting changes or output rate. Recorded December9: inventory40/40 and cohorts10/11/19=30 pending remain; latest exact candidate/phone retest, store-client feedback, gift/ticket alignment and broader native/recovery/public testing proof remain open. No December8 director audit or accepted output is inferred."
+        "id": "wed-16",
+        "date": "2026-12-16",
+        "label": "WED 16",
+        "title": "Review complete creature, variant and audio contracts",
+        "focus": "Review current consumers and complete action/reveal/Book/variant/voice cases with the existing art/audio/integration owners and Frozair. Preserve Brachio/Rex/selected Shiny and size approvals while separating local extras, stored findings, source mappings and limited desktop playback from full-contract/device acceptance.",
+        "proof": "Dated whole-contract/current-consumer dispositions and accepted output, or named pending cases for the exact forty. Thirty contracts and four ordinary-cap estimates remain until evidence changes them; no blanket findings waiver, casting change, retake/spend, output rate or general Forest-polish resumption is inferred."
       },
       {
-        "id": "thu-10",
-        "date": "2026-12-10",
-        "label": "THU 10",
-        "title": "Review recovery and full-device evidence",
-        "focus": "Reconcile isolated restore/load, exact-candidate account/persistence recovery and broader Android/physical-iOS/endurance evidence with accountable authorized owners. Preserve valid prior signed-smoke, Sentry and private-backup scopes without promoting them to omitted cases. Actual December10 review: owner Pixel acceptance of the shown Rex opening and small-island play dates, plus committed full-roster voice mappings, are reconciled; exact combined candidate and broader recovery/native evidence remain separate.",
-        "proof": "Scoped completed versus omitted recovery/load/native cases, or explicit holds. No new staging spend, hosted reset, build/device activity or credential access is inferred. Older debug/scenery/eight-minute observations do not close the current full workload. Recorded December10: no newer exact signed/public manifest, complete recovery/load/endurance or seven-day public span was found. Inventory40/40, cohorts10/11/19=30 pending and unchanged model/ticket-rollout limits remain; no early weekly outcome or new execution authority follows."
+        "id": "thu-17",
+        "date": "2026-12-17",
+        "label": "THU 17",
+        "title": "Review current native, endurance and recovery evidence",
+        "focus": "With accountable authorized native/operations owners, reconcile broader Android/physical-iOS/current-candidate workload, full-island/voice/world interactions, endurance and account/cache/persistence recovery, plus isolated restore/load. Preserve valid prior smoke, Sentry and private-backup scopes.",
+        "proof": "Actual scoped completed and omitted cases with exact inputs, or explicit holds. Owner-closed #62/#64 tasks and #10’s historical console task do not replace the wider #57 regression, measured current-device evidence or recovery/load proof. No new stage/spend, game/device activity or hosted operation follows."
       },
       {
-        "id": "fri-11",
-        "date": "2026-12-11",
-        "label": "FRI 11",
-        "title": "Review coordinated-store and paid-launch gates",
-        "focus": "Review actual Apple/Google approvals, coordinated pre-registration/pre-order readiness, gift setup/iOS15 coverage and paid-ticket prices/legal/privacy/checkout prerequisites with their existing owners. Keep conditional opening and no-IAP beta scopes separate from future paid sales. Actual December11 review: owner-attributed Shuno signature/cap and size selections plus later Brachio R8 local installation are reconciled; new art/consumer/boat inputs remain uncommitted and wider store/legal/recovery qualification is unchanged.",
-        "proof": "Actual owner/store/legal findings or explicit unresolved choices. No accepted terms, policy/form edit, legal clearance, price choice, paid rollout or public opening is inferred from this calendar; Jan14 and conditional dates remain. Recorded December11: no newer exact signed/public, gift real-store, compatible feedback-client or complete recovery/load/endurance receipt was found. Main inventory40/40 and cohorts10/11/19=30 pending stay; no early week outcome, new freeze or execution authority follows."
+        "id": "fri-18",
+        "date": "2026-12-18",
+        "label": "FRI 18",
+        "title": "Review both-store, gift and paid-launch gates",
+        "focus": "Review actual Apple/Google approvals and coordinated pre-registration/pre-order readiness with existing store owners; review real-store gift/configuration/iOS15 coverage, compatible feedback client and paid-ticket legal/privacy/prices/checkout prerequisites with their owners. Keep no-IAP delivered beta scope and future paid sales distinct.",
+        "proof": "Actual scoped owner/store/legal receipts or unresolved choices. Early-December opening remains conditional text, aboutJan5 Apple delivery remains approximate and Jan14 stays fixed. Do not infer accepted terms, policy/form changes, legal clearance, price selection, public approval or opening from this schedule."
       },
       {
-        "id": "sat-12",
-        "date": "2026-12-12",
-        "label": "SAT 12",
-        "title": "Record actual testing and accepted-output capacity",
-        "focus": "Reconcile any qualified December public/external start, actual testing dates, candidate scope, player issues/fixes and measured accepted content output. Keep scoped model diagnostics and ordinary/unlucky/gameplay evidence distinct from player forecasts. Actual December12 review: Brachio R8 assets/routes and the scoped feet fix are committed; current Shiny-extra coverage is reconciled while complete-package, candidate and public-test evidence retain their own limits.",
-        "proof": "Actual qualified days, complete packages/rework and named owner resources, or unchanged pending states. No invented seven-day span, population pacing forecast, budget/staff/rate or new Finder/tuning decision. Pending access alone is not a new failure from age. Recorded December12: selected-ID gameplay/reveal coverage stays40/40 and source cohorts10/11/19=30 pending. No newer exact signed/public span, clean combined pass or accepted-output capacity was established; no early week outcome or new execution authority follows."
+        "id": "sat-19",
+        "date": "2026-12-19",
+        "label": "SAT 19",
+        "title": "Record actual public testing and accepted capacity",
+        "focus": "Reconcile any qualified December public/external access, exact candidate scope, actual testing dates, observations/fixes and accepted complete content output with existing release/test/art owners. Keep model diagnostics and bounded player observations distinct from population forecasts.",
+        "proof": "Actual qualified days, whole packages/rework and accountable owner resources, or unchanged pending states. Do not invent seven testing days, budget/staff/output rates or player pacing from source coverage, simulations, pending access or the new launch date."
       },
       {
-        "id": "sun-13",
-        "date": "2026-12-13",
-        "label": "SUN 13",
+        "id": "sun-20",
+        "date": "2026-12-20",
+        "label": "SUN 20",
         "title": "Review prerequisites and accountable next work",
-        "focus": "Review actual candidate/Rex/content/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes. Actual December13 review: Pigeon records #62’s scoped owner-attributed completion and #6 starting; these receipts are reconciled separately from exact-candidate, crafting rollout and broader release qualification.",
-        "proof": "A dated review and actual remaining work. Keep this complete week through the day; reconcile late receipts and record the actual outcome before archiving it or creating another dated plan. No premature pass/failure, fake beta days, replacement freeze or silent date shift. Recorded December13: this review-only checkpoint is due today and the actual prerequisite review is recorded. Thirty contracts, exact combined candidate, gift/ticket/legal/store, full native/recovery and qualified public testing/capacity evidence retain their existing limits. Keep the complete week through today; reconcile late receipts at or after December14 before recording its final outcome, complete archive or successor."
+        "focus": "Review actual candidate/content/audio/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes.",
+        "proof": "A dated review and actual remaining work, not completion of the underlying release gates. Keep this complete week through December20; reconcile late receipts and record its ACTUAL outcome at or after December21 before a complete archive or successor. No premature weekly pass/failure, fake beta days, replacement freeze or silent date shift."
       }
     ],
     "parking": [
@@ -2294,10 +2312,10 @@
       "Quick Hatch #85 remains design only, not approved to build"
     ],
     "checkpoint": {
-      "date": "2026-12-13",
-      "title": "Dec13: record the actual prerequisite state.",
-      "pass": "The dated review records actual candidate/Rex/content/store/gift/recovery/legal/public-beta evidence and accountable next work, including what remains pending. This review-only checkpoint does not itself pass the underlying release gates or fabricate accepted output or seven testing days.",
-      "ifMiss": "Record specific missing evidence/decisions and broader qualification consequences honestly. Keep January14, exact forty/five and historical outcomes; invent no replacement freeze, exact opening/beta dates, capacity, spend or execution permission. Record the complete week outcome after its final day ends."
+      "date": "2026-12-20",
+      "title": "Dec20: record the actual prerequisite state.",
+      "pass": "The dated review records actual candidate/content/audio/store/gift/ticket/recovery/legal/public-beta evidence and accountable next work, including pending cases. This review-only checkpoint does not itself pass release gates or fabricate accepted output or seven testing days.",
+      "ifMiss": "Record specific missing evidence/decisions and broader qualification consequences honestly. Keep Jan14, exact forty/five and historical outcomes; invent no replacement freeze, exact opening/beta dates, capacity, spend or execution permission. Record the complete week outcome only after its final day ends."
     },
     "dependencies": [
       "Daily targets grant no new production, spend, game build, hosted operation or messaging permission",
@@ -3001,6 +3019,125 @@
         "title": "Dec6: record the actual prerequisite state.",
         "pass": "The dated review records actual candidate/store/gift/content/recovery/legal/public-beta evidence and accountable next work, including what remains pending. This review checkpoint does not itself pass the underlying release gates or fabricate a seven-day span.",
         "ifMiss": "Record the specific missing evidence/decision and broader qualification consequences honestly. Keep January14, exact forty/five and all historical outcomes; invent no replacement freeze, opening/beta dates, capacity, spend or execution permission. Record the complete week outcome after the day ends."
+      },
+      "dependencies": [
+        "Daily targets grant no new production, spend, game build, hosted operation or messaging permission",
+        "Android/physical-iOS access, current candidate scope and operations execution need accountable authorized owners",
+        "Preserve all selected stills, exact 40 homes, accepted look choices and current art-owner files; separate source/local/hosted/native evidence"
+      ]
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "title": "Review Rex. Prove the candidate inputs.",
+      "note": "This Dec7–13 verification plan follows the Dec7 late-receipt review and complete Nov30–Dec6 archive with its actual partial source/scoped outcome. It schedules receipt review and accountable next work, not completed acceptance or new execution authority. Both-store opening remains conditional on both approvals; December public beta needs at least7 actual days plus fixes, final Apple1.0 is aboutJan5 and full launch remainsJan14 for the same40/five. No replacement freeze, exact opening/beta date, quota, capacity, spend or staffing is invented. Actual outcome recorded Dec14 after available late-Dec13 receipt reconciliation: PARTIAL source/scoped progress. The review-only Dec13 checkpoint is RECORDED; this is not an all-prerequisites-green acceptance or a new release failure. Dated gains retain their scopes: Rex teaching/Tickets guidance/feedback source and owner alpha/privacy receipts reconciled Dec9, Dec9 shown Rex Pixel acceptance reviewed Dec10, selected play dates and committed forty-species voice mappings, Brachio R8 integration/approved feet repair committed Dec11 and reviewed Dec12, and #62 owner-marked Done Dec12 reviewed Dec13. No new complete source contract or measured accepted-output rate is established: selected-ID coverage40/40 and cohorts10integrated/11redos/19first pending=30remain. Exact combined signed/backend candidate, gift real-store/compatible feedback client, ticket rollout reconciliation, broader content/native/world/voice/endurance/recovery/load, paid legal/prices/checkout/public approvals and qualified seven-day public testing remain unproved/open in reviewed receipts. New #64/#10 owner closures are dated Dec14 and are not retrospective gains for this week. Jan14/forty/five and conditional phases remain; the complete dated plan is preserved.",
+      "priorities": [
+        {
+          "id": "candidate-inputs",
+          "title": "Pin the current candidate and Rex judgments",
+          "owner": "Release/native owners · Frozair acceptance",
+          "doneWhen": "Record exact binary/source/assets/backend inputs and remaining latest Rex judgments before separately authorized qualification. Preserve settled Rex personality/teaching/gift timing, earlier scoped phone reviews and valid972/genericv0.3/997 identity limits. Reconcile ticket rollout and gift/iOS15 cases; commits, debug installs and old checks are not current signed acceptance.",
+          "refs": [
+            55,
+            57,
+            58,
+            86
+          ]
+        },
+        {
+          "id": "content-current",
+          "title": "Qualify complete content and current consumers",
+          "owner": "Art/integration owners · Frozair look judgment",
+          "doneWhen": "Record whole-source/current-consumer outcomes and accepted output for the unchanged forty. Keep30 pending contracts, four ordinary-cap estimates, remaining art/front-gait/reveal/voice/world/device cases and scoped approvals explicit. All-five building source,35 plays and Giants80 are already recorded progress, not new package counts or measured output capacity. Preserve stills, homes and closed named findings.",
+          "refs": [
+            42,
+            29,
+            75,
+            87
+          ]
+        },
+        {
+          "id": "opening-gates",
+          "title": "Align opening, recovery and accepted capacity",
+          "owner": "Frozair release/store/resources · operations owners",
+          "doneWhen": "Record actual store approvals, gift/ticket/nest qualification, paid legal/prices/checkout, isolated recovery/load and December public testing dates. Open both stores only after both approvals under owner direction. Name accountable owners and capacity from accepted output without inventing staff, budget, rates, test days or automatic release/reset.",
+          "refs": [
+            55,
+            57,
+            58,
+            7
+          ]
+        }
+      ],
+      "days": [
+        {
+          "id": "mon-07",
+          "date": "2026-12-07",
+          "label": "MON 07",
+          "title": "Record the closed week and current inputs",
+          "focus": "This morning review reconciles available late-Dec6 receipts, records the actual Nov30–Dec6 partial source/scoped outcome and review-only checkpoint, then preserves the complete week before starting this verification plan. Intended owner work remains to pin exact candidate inputs and the latest Rex judgments.",
+          "proof": "A dated receipt review and explicit remaining work; no new candidate/native/store/gift/recovery/public acceptance is inferred from the archive. Keep today and the new week pending rather than already completed or missed. No December5 audit is invented."
+        },
+        {
+          "id": "tue-08",
+          "date": "2026-12-08",
+          "label": "TUE 08",
+          "title": "Reconcile gift, tickets and candidate alignment",
+          "focus": "With existing release/native/store owners, review matching binary/source/backend receipts for gift eligibility, selected ticket/find rules, running-window odds and coin-nest buying/persistence. Reuse earlier cases only when inputs match; preserve the separate Bag/gift/band apply scopes.",
+          "proof": "Reconciled scoped rollout and compatible packaged inputs, or named unresolved evidence. No hosted query/apply, build, install, store purchase or account operation is authorized by this plan; no blanket parity or live-failure claim from conflicting prose."
+        },
+        {
+          "id": "wed-09",
+          "date": "2026-12-09",
+          "label": "WED 09",
+          "title": "Review complete content against current consumers",
+          "focus": "Review current creature/Book/reveal/variant/voice/world cases with their existing owners. Keep all-five committed building sets and selected plays/retakes distinct from whole-contract, stage/service/navigation/clearance and current-device acceptance. Actual December9 review: Rex/feedback/Tickets and beta-player-response source commits are reconciled, along with owner feedback-alpha/privacy receipts; creature/source-contract counts remain unchanged.",
+          "proof": "Actual complete-contract/current-consumer dispositions and accepted output, or named pending cases. Thirty contracts and the four ordinary-cap estimates remain until scoped evidence changes them; no automatic retakes, cap waivers, art spending, casting changes or output rate. Recorded December9: inventory40/40 and cohorts10/11/19=30 pending remain; latest exact candidate/phone retest, store-client feedback, gift/ticket alignment and broader native/recovery/public testing proof remain open. No December8 director audit or accepted output is inferred."
+        },
+        {
+          "id": "thu-10",
+          "date": "2026-12-10",
+          "label": "THU 10",
+          "title": "Review recovery and full-device evidence",
+          "focus": "Reconcile isolated restore/load, exact-candidate account/persistence recovery and broader Android/physical-iOS/endurance evidence with accountable authorized owners. Preserve valid prior signed-smoke, Sentry and private-backup scopes without promoting them to omitted cases. Actual December10 review: owner Pixel acceptance of the shown Rex opening and small-island play dates, plus committed full-roster voice mappings, are reconciled; exact combined candidate and broader recovery/native evidence remain separate.",
+          "proof": "Scoped completed versus omitted recovery/load/native cases, or explicit holds. No new staging spend, hosted reset, build/device activity or credential access is inferred. Older debug/scenery/eight-minute observations do not close the current full workload. Recorded December10: no newer exact signed/public manifest, complete recovery/load/endurance or seven-day public span was found. Inventory40/40, cohorts10/11/19=30 pending and unchanged model/ticket-rollout limits remain; no early weekly outcome or new execution authority follows."
+        },
+        {
+          "id": "fri-11",
+          "date": "2026-12-11",
+          "label": "FRI 11",
+          "title": "Review coordinated-store and paid-launch gates",
+          "focus": "Review actual Apple/Google approvals, coordinated pre-registration/pre-order readiness, gift setup/iOS15 coverage and paid-ticket prices/legal/privacy/checkout prerequisites with their existing owners. Keep conditional opening and no-IAP beta scopes separate from future paid sales. Actual December11 review: owner-attributed Shuno signature/cap and size selections plus later Brachio R8 local installation are reconciled; new art/consumer/boat inputs remain uncommitted and wider store/legal/recovery qualification is unchanged.",
+          "proof": "Actual owner/store/legal findings or explicit unresolved choices. No accepted terms, policy/form edit, legal clearance, price choice, paid rollout or public opening is inferred from this calendar; Jan14 and conditional dates remain. Recorded December11: no newer exact signed/public, gift real-store, compatible feedback-client or complete recovery/load/endurance receipt was found. Main inventory40/40 and cohorts10/11/19=30 pending stay; no early week outcome, new freeze or execution authority follows."
+        },
+        {
+          "id": "sat-12",
+          "date": "2026-12-12",
+          "label": "SAT 12",
+          "title": "Record actual testing and accepted-output capacity",
+          "focus": "Reconcile any qualified December public/external start, actual testing dates, candidate scope, player issues/fixes and measured accepted content output. Keep scoped model diagnostics and ordinary/unlucky/gameplay evidence distinct from player forecasts. Actual December12 review: Brachio R8 assets/routes and the scoped feet fix are committed; current Shiny-extra coverage is reconciled while complete-package, candidate and public-test evidence retain their own limits.",
+          "proof": "Actual qualified days, complete packages/rework and named owner resources, or unchanged pending states. No invented seven-day span, population pacing forecast, budget/staff/rate or new Finder/tuning decision. Pending access alone is not a new failure from age. Recorded December12: selected-ID gameplay/reveal coverage stays40/40 and source cohorts10/11/19=30 pending. No newer exact signed/public span, clean combined pass or accepted-output capacity was established; no early week outcome or new execution authority follows."
+        },
+        {
+          "id": "sun-13",
+          "date": "2026-12-13",
+          "label": "SUN 13",
+          "title": "Review prerequisites and accountable next work",
+          "focus": "Review actual candidate/Rex/content/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes. Actual December13 review: Pigeon records #62’s scoped owner-attributed completion and #6 starting; these receipts are reconciled separately from exact-candidate, crafting rollout and broader release qualification.",
+          "proof": "A dated review and actual remaining work. Keep this complete week through the day; reconcile late receipts and record the actual outcome before archiving it or creating another dated plan. No premature pass/failure, fake beta days, replacement freeze or silent date shift. Recorded December13: this review-only checkpoint is due today and the actual prerequisite review is recorded. Thirty contracts, exact combined candidate, gift/ticket/legal/store, full native/recovery and qualified public testing/capacity evidence retain their existing limits. Keep the complete week through today; reconcile late receipts at or after December14 before recording its final outcome, complete archive or successor."
+        }
+      ],
+      "parking": [
+        "Optional Forest polish remains parked; approved owner-specific work is a scoped exception",
+        "Unapproved mechanics and extra islands remain parked; #84 Sky Portal is a separately approved owner workflow on existing islands, and Dino Park #80 remains an idea",
+        "Delivered972 remains a beta without IAP. Future Amber tickets are selected, but legal/prices/checkout/rollout stay gated; season pass remains later.",
+        "Quick Hatch #85 remains design only, not approved to build"
+      ],
+      "checkpoint": {
+        "date": "2026-12-13",
+        "title": "Dec13: record the actual prerequisite state.",
+        "pass": "The dated review records actual candidate/Rex/content/store/gift/recovery/legal/public-beta evidence and accountable next work, including what remains pending. This review-only checkpoint does not itself pass the underlying release gates or fabricate accepted output or seven testing days.",
+        "ifMiss": "Record specific missing evidence/decisions and broader qualification consequences honestly. Keep January14, exact forty/five and historical outcomes; invent no replacement freeze, exact opening/beta dates, capacity, spend or execution permission. Record the complete week outcome after its final day ends."
       },
       "dependencies": [
         "Daily targets grant no new production, spend, game build, hosted operation or messaging permission",
