@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 15**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December16. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 16**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December17. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -273,6 +273,16 @@ Runtime/reveal/shop and Brachio-specific consumers/cache/export routes are integ
 whole-contract/current-phone qualification remains open and the public R8 still stays.
 These commits add no accepted-package count, all40 native approval or measured output rate.
 
+The December16 review reconciles consistent owner-attributed December15 working
+variant-look/Frozair-taste/outline records selecting **ShinyRainbow B**: preserve
+the painting and full shading, cream belly/toes and white glints, while different
+painted parts move to the next rainbow colour. Whole-dino-one-colour A and the old
+look plus new measurements were rejected; this direction is settled without a new
+A/B question. Look/shader implementation remains uncommitted. The original direct
+chat was not independently reviewed and no new phone/all40-combination verdict was
+found. This is separate from standalone Shiny A/rose/Glow C and base RainbowB/
+MeteorB88;15 forms, odds/economy and immutable selected public stills remain.
+
 d3e6b4cb’s Shiny A/rose/Glow C owner selection remains committed and settled;
 Suchomimus’s old iris concern is closed. No newer complete phone/reveal/Book verdict
 was located. #87’s bounded fal pilot→batch/$45 authority and later retake assents
@@ -345,6 +355,10 @@ last Sarcosuchus addition. The owner agent reported desktop playback of three ma
 playback of
 nine other new calls was not confirmed, and phone-speaker/mix/full-island/hatch judgment
 remains unverified.
+The December16 review also reconciles owner-held Numbers/outline audio notes,
+attributed to December10 beta feedback: Earthshaker walking steps remain silent,
+with thuds only for a Treasure stomp or tail quake. The working Ranch strength≥1
+guard is source scope, not a new economic retune, ear verdict or device/audio pass.
 The source/import design puts shared voices in the base app and art in island packs;
 no new signed package/store delivery is proved. Voice mappings are not complete species
 contracts: selected-ID gameplay/reveal coverage40/40 and10/11/19 cohorts remain. Local
@@ -387,6 +401,15 @@ remain. Recipe idle-size normalization/Anzu3px show adjustment is source work, n
 full owner/native verdict. All35 remain untracked and excluded from the committed
 source cut; no whole-contract/cohort or accepted-output-rate gain follows.
 
+The December16 inventory still has35 paired untracked sets at the same distribution.
+Six changed sets—Stego/Titanoboa/Lea/Mammoth/Aquilops/Parasaurolophus—have16/16
+read-only generated/installed bank/PNG identity matches. Their stored1.80–5.54MiB
+estimates apply to those six only; the ten-set figures above remain the dated
+December15 snapshot. Quality/pop flags remain; neither range is all35 acceptance
+or measured allocation. Stego’s previous head-lift was rejected as not cool; its
+new114-frame rear-up/laugh/paddle/landing show remains owner-held without a final
+owner verdict. Committed art inputs, Brachio and budgets remain unchanged.
+
 Working cap8/ordinary-island estimate352, selected Shuno pilot and owner size choices
 retain their Dec11 scope; committed Shiny tooling stays4 until integration. Regular
 Shuno’s disposed dig/seam findings stay closed, while signature findings retain their
@@ -399,13 +422,17 @@ and scoped play dates retain their limits. No newer signed/public span, feedback
 client, gift actual-store, ticket alignment, recovery/load/endurance or accepted-output
 capacity receipt was located. Jan14/fixed40/five, the seventh complete Dec7–13 archive
 and current complete Dec14–20 verification plan stay. Tuesday retains its original
-plan plus the actual December15 review; no early weekly outcome or freeze is invented.
+plan plus the actual December15 review; Wednesday retains its original plan plus the
+actual December16 review. No early weekly outcome or freeze is invented.
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
 chain, Fernlands starter/shop/Iguanodon hatch/work and kill/relaunch. Sell/expansion/
 return/full Book-shop and a complete physical-iOS island loop remain unrecorded. Pixel was dropped from this
 proof; do not add it or a reboot requirement. Later scoped Pixel/variant/world evidence
-is valid within its scope. The 706 alpha record is historical. New owner Sentry evidence records release0.1.7+771 events; this is crash transport, not a verified distribution track.
+is valid within its scope. The 706 alpha record is historical. Pigeon #36’s build706 tester-feedback follow-up
+was owner-marked Done in a December15 status comment, reviewed December16; this
+adds no new build/track/distribution, current feedback findings or public testing
+span. New owner Sentry evidence records release0.1.7+771 events; this is crash transport, not a verified distribution track.
 Historical TestFlight953/displayed-size proof is superseded by owner-recorded internalTestFlight/Play972 delivery and signed smoke Nov22. Public review, exactartifact/backendparity and full-candidate limits remain. Current candidate/device, public-store and isolated restore/load proof remain open. The Nov 7 owner checklist records an empty
 backup list and open staging/monitoring and candidate qualification. The regenerated measurement baseline and all forty named sets are now committed; complete package qualification remains separate.
 0b3c2a98 records a corrected private row snapshot and executed alpha reset Nov 16,
@@ -603,11 +630,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December15 owner snapshot records shared website HEAD
+Publication coordination: the December16 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December14 roadmap commit`e060cbb940a57b163af6dfb20d4b940725bf02d0`, which retains
+verified December15 roadmap commit`b9df7f95e0877a44dce129e1bb57732929a50822`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
