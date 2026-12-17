@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 16**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December17. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 17**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December18. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -239,10 +239,10 @@ to Giants; cddda900 now commits Frozair’s Dec3 gameplay cap80MiB for that isla
 01b3a2d7 includes512px run/front-back rest/dig rebuilds. Current eight owner-report
 compressed estimates44.19–77.72MiB fit80, including Theri71.7031. These are atlas estimates,
 not measured phone allocations; current-device/full-load qualification remains open.
-Ordinary gameplay/reveal retain32MiB. Committed Shiny tooling still uses4MiB;
-owner-attributed December10 recipe/config/skill records now select8MiB in working
-source, with an ordinary-island budget estimate352MiB instead of320. This does not
-accept measured device allocation or every signature clip. Prior 121/121
+Ordinary gameplay/reveal retain32MiB. d467363f now commits the selected Shiny extras
+cap8MiB and ordinary-island estimate352MiB in both budget and canonical skill,
+superseding the old committed4/local8 split. These remain estimates and scope limits,
+not measured device allocation or acceptance of every signature clip. Prior 121/121
 Giants ranch and reveal content matches describe the October 31 snapshot. Amarga's
 small happy head drop was accepted, not a blanket waiver; Anky colour is kept and
 Theri's old mismatch is closed. Anky/Iguanodon complete-source checks remain open.
@@ -273,15 +273,26 @@ Runtime/reveal/shop and Brachio-specific consumers/cache/export routes are integ
 whole-contract/current-phone qualification remains open and the public R8 still stays.
 These commits add no accepted-package count, all40 native approval or measured output rate.
 
-The December16 review reconciles consistent owner-attributed December15 working
+Historically, the December16 review reconciled owner-attributed December15 working
 variant-look/Frozair-taste/outline records selecting **ShinyRainbow B**: preserve
 the painting and full shading, cream belly/toes and white glints, while different
 painted parts move to the next rainbow colour. Whole-dino-one-colour A and the old
 look plus new measurements were rejected; this direction is settled without a new
-A/B question. Look/shader implementation remains uncommitted. The original direct
-chat was not independently reviewed and no new phone/all40-combination verdict was
-found. This is separate from standalone Shiny A/rose/Glow C and base RainbowB/
+A/B question. Implementation was still working at that review; d467363f now commits
+its selected Look/shaders. The original direct chat was not independently reviewed
+and no new phone/all40-combination verdict was found. This is separate from standalone Shiny A/rose/Glow C and base RainbowB/
 MeteorB88;15 forms, odds/economy and immutable selected public stills remain.
+
+The December17 review adds committed December15 verdict records: ShinyRainbow
+“B, two colours” was chosen from old/A/B show clips on Stego/Niger/Mammoth. Stego’s
+114-frame rear-up laughing replacement was shown in-game beside Shuno and marked
+“Keep it”; the platform is unspecified. Retire the no-final-owner-verdict state for
+that named show only, without a retake or all-finish waiver. Newer20-species
+ShinyGold before/after stills beside Rex received “Looks good”, explicitly “Stills
+only, not seen on a phone”. Black/gold matches Rex, with Anzu/Brachio gold-body/
+black-parts exceptions. These are scoped owner verdicts, not every species/form/
+current-device or whole-contract acceptance. Original chats/raw captures were not
+independently reviewed; immutable ordinary public stills and all homes remain.
 
 d3e6b4cb’s Shiny A/rose/Glow C owner selection remains committed and settled;
 Suchomimus’s old iris concern is closed. No newer complete phone/reveal/Book verdict
@@ -355,10 +366,12 @@ last Sarcosuchus addition. The owner agent reported desktop playback of three ma
 playback of
 nine other new calls was not confirmed, and phone-speaker/mix/full-island/hatch judgment
 remains unverified.
-The December16 review also reconciles owner-held Numbers/outline audio notes,
-attributed to December10 beta feedback: Earthshaker walking steps remain silent,
-with thuds only for a Treasure stomp or tail quake. The working Ranch strength≥1
-guard is source scope, not a new economic retune, ear verdict or device/audio pass.
+The December16/17 reviews reconcile owner-held Numbers/outline audio notes,
+attributed to December10 beta feedback: Earthshaker walking steps are intended to
+stay silent, with thuds only for a Treasure stomp or tail quake. The Ranch
+strength≥1 guard and sound note remain working-only and did not land in d467363f;
+HEAD retains the unconditional path. This is no new economic retune, listening
+verdict or device/audio pass.
 The source/import design puts shared voices in the base app and art in island packs;
 no new signed package/store delivery is proved. Voice mappings are not complete species
 contracts: selected-ID gameplay/reveal coverage40/40 and10/11/19 cohorts remain. Local
@@ -390,7 +403,7 @@ established special banks and legacy Brachio remains retained. Raw bank-file cou
 are not a forty-first species or a source-cohort gain. Public R8 still/Fernlands home,
 redo status, all forty selected images/crops/habitats/drafts and10/11/19 cohorts stay.
 
-The December15 read-only inventory records35 dedicated owner-held Shiny extras:
+The historical December15 read-only inventory recorded35 owner-held Shiny extras:
 Forest7/Giants8/Snow8/Swamp8/Fernlands4, all declaring show+tap. New banks add Sarco
 and Fernlands Anky/Stego/Iguanodon/Anzu; Titanoboa now has tap, superseding its prior
 show-only snapshot. Other species may retain existing special/fallback Shiny forms.
@@ -398,32 +411,45 @@ Ten changed/new sets, including Niger/Diplocaulus/Pachyrhino/Lea, have23/23 gene
 installed bank/PNG identity matches. Their stored1.30–7.08MiB estimates refer to those
 ten only, not all35, fresh checker runs or device allocations; quality/pop findings
 remain. Recipe idle-size normalization/Anzu3px show adjustment is source work, not a
-full owner/native verdict. All35 remain untracked and excluded from the committed
-source cut; no whole-contract/cohort or accepted-output-rate gain follows.
+full owner/native verdict. At that review all35 were untracked and outside the
+source cut; those identity/report findings are historical, not a contract/cohort gain.
 
-The December16 inventory still has35 paired untracked sets at the same distribution.
+The historical December16 inventory still had35 paired untracked sets at the same distribution.
 Six changed sets—Stego/Titanoboa/Lea/Mammoth/Aquilops/Parasaurolophus—have16/16
 read-only generated/installed bank/PNG identity matches. Their stored1.80–5.54MiB
 estimates apply to those six only; the ten-set figures above remain the dated
 December15 snapshot. Quality/pop flags remain; neither range is all35 acceptance
 or measured allocation. Stego’s previous head-lift was rejected as not cool; its
-new114-frame rear-up/laugh/paddle/landing show remains owner-held without a final
-owner verdict. Committed art inputs, Brachio and budgets remain unchanged.
+new114-frame rear-up/laugh/paddle/landing show then lacked a final owner verdict.
+The newer committed “Keep it” receipt above supersedes that named-show state only.
 
-Working cap8/ordinary-island estimate352, selected Shuno pilot and owner size choices
-retain their Dec11 scope; committed Shiny tooling stays4 until integration. Regular
-Shuno’s disposed dig/seam findings stay closed, while signature findings retain their
-own disposition. Aquilops/Gallimimus/Parasaurolophus naps, remaining owner sizes,
-Shiny consumer/bounds/export routes and Rex shop work stay uncommitted. Galli/Para
-nap findings and current-device qualification remain separate. Boat/Islands source
-and its bounded observations are now recorded above, without full-native acceptance.
-Accepted shown Rex opening, committed full40 voice mappings/limited desktop playback
-and scoped play dates retain their limits. No newer signed/public span, feedback
-client, gift actual-store, ticket alignment, recovery/load/endurance or accepted-output
-capacity receipt was located. Jan14/fixed40/five, the seventh complete Dec7–13 archive
-and current complete Dec14–20 verification plan stay. Tuesday retains its original
-plan plus the actual December15 review; Wednesday retains its original plan plus the
-actual December16 review. No early weekly outcome or freeze is invented.
+d467363f (December16 11:56CST) now commits all35 paired resident Shiny show/tap banks,
+recipes, merge/cache/combined bounds/ratio/Nest/Trike-Look and platform pack support.
+Distribution stays Forest7/Giants8/Snow8/Swamp8/Fernlands4. Rex/Trike/Brachio/Leafy/
+Microraptor explicitly retain regular-clip fallbacks; these are not missing residents
+or roster cuts. Read-only generated/installed/HEAD matches cover87/87 content files:
+35 banks plus52 current PNGs, not raw folder totals or a fresh pipeline/finish pass. Stored
+estimates1.30–7.46MiB now cover all35; they remain stored estimates, not executed
+checks, device allocations or full-finish waivers. Dedicated extras are resident
+banks, not reveal banks; base/reveal/Book/device/full-contract gates remain separate.
+
+Per-platform non-Forest committed pack references are Giants8banks/12PNGs,
+Snow8/12, Swamp8/10 and Fernlands4/6; Forest7 are base-app references. This commits
+routes/consumer integration, not exported packages or uploads. Owner Look size/cache/
+export changes remain beyond those committed hunks, including two Rex shop Fern paths
+per platform. Aquilops/Gallimimus/Parasaurolophus naps and their recorded findings
+stay local; optional Forest polish remains parked. Selected Shuno pilot/cap and its
+disposed regular dig/seam findings stay settled; committed8MiB is no device waiver.
+
+Tag8384559/0.4.0-beta predates d467363f; do not relabel it as delivery of the later
+Shiny inputs. Boat/Islands Pixel observations and source-order repair keep their
+prior scopes. Accepted shown Rex opening, committed full40 voice mappings/limited
+desktop playback and play dates stay scoped. No new signed/track/backend/public span,
+alpha/gift/ticket/feedback-client, full audio/native/recovery/load or accepted-output
+capacity receipt was found. Coverage40/40 and cohorts10/11/19=30 pending remain.
+Jan14/fixed40/five, seven complete archives and current complete Dec14–20 stay.
+Tuesday/Wednesday retain their actual-review suffixes; Thursday retains its original
+plan plus the actual December17 review. No early weekly outcome or freeze is invented.
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
 chain, Fernlands starter/shop/Iguanodon hatch/work and kill/relaunch. Sell/expansion/
@@ -432,7 +458,10 @@ proof; do not add it or a reboot requirement. Later scoped Pixel/variant/world e
 is valid within its scope. The 706 alpha record is historical. Pigeon #36’s build706 tester-feedback follow-up
 was owner-marked Done in a December15 status comment, reviewed December16; this
 adds no new build/track/distribution, current feedback findings or public testing
-span. New owner Sentry evidence records release0.1.7+771 events; this is crash transport, not a verified distribution track.
+span. Pigeon #2 was owner-marked Done at December16 15:26:51Z, before d467363f’s
+17:56Z commit; this is a card status direction, not newly performed phone tests,
+platform/build identity, all35/all40/all15-forms acceptance or #57 completion.
+New owner Sentry evidence records release0.1.7+771 events; this is crash transport, not a verified distribution track.
 Historical TestFlight953/displayed-size proof is superseded by owner-recorded internalTestFlight/Play972 delivery and signed smoke Nov22. Public review, exactartifact/backendparity and full-candidate limits remain. Current candidate/device, public-store and isolated restore/load proof remain open. The Nov 7 owner checklist records an empty
 backup list and open staging/monitoring and candidate qualification. The regenerated measurement baseline and all forty named sets are now committed; complete package qualification remains separate.
 0b3c2a98 records a corrected private row snapshot and executed alpha reset Nov 16,
@@ -630,11 +659,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December16 owner snapshot records shared website HEAD
+Publication coordination: the December17 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December15 roadmap commit`b9df7f95e0877a44dce129e1bb57732929a50822`, which retains
+verified December16 roadmap commit`2d26a92348f495b30b02b625b3273d091e1476bc`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
