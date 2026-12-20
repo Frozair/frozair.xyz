@@ -3,8 +3,8 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-19",
-  "nextReview": "2026-12-20",
+  "asOf": "2026-12-20",
+  "nextReview": "2026-12-21",
   "timezone": "America/Chicago",
   "health": "Critical risk",
   "healthNote": "Thirty-five paired resident Shiny extras, their integration and8MiB extras cap are now committed, with scoped owner look/show approvals. Complete contracts, exact combined signed delivery, public/store/rollout and recovery qualification stay open. Jan14 and forty/five remain.",
@@ -1197,6 +1197,10 @@
   ],
   "evidence": [
     {
+      "label": "Historical Hatch all presentation card owner-closed · reviewedDec20",
+      "detail": "Pigeon #61, “Verify completed Hatch all presentation fixes on devices”, moves to Done with a Dec20 03:01Z team comment attributing “it's done” to Frozair on his phone on December18. This closes the scoped historical presentation ticket. The status direction does not identify newly performed in-game phone cases, a platform/build/backend, or a current combined #57 regression; earlier source and native receipts retain their own dated scopes."
+    },
+    {
       "label": "Dedicated resident extras and source integration committed · reviewedDec17",
       "detail": "d467363f (Dec16 11:56CST) commits35 paired resident Shiny show/tap banks, source recipes, merge/cache/combined bounds/ratio/Nest/Trike-Look and platform pack routes. Distribution is Forest7/Giants8/Snow8/Swamp8/Fernlands4; Rex/Trike/Brachio/Leafy/Microraptor explicitly use regular-clip fallbacks. Read-only generated/installed/HEAD identity matches87/87 content files:35 banks and52 current PNGs, not raw folder totals or an executed pipeline/finish test. Stored estimates for these35 range1.30–7.46MiB; these are stored atlas estimates, not fresh checks/device allocation or a finish waiver. Budget and canonical skill commit extras8MiB/ordinary-island estimate352MiB; ordinary gameplay/reveal32 and Giants80 remain. Dedicated resident extras are not reveal banks; base/reveal/Book/full-contract/device acceptance stays separate."
     },
@@ -1910,13 +1914,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. d467363f commits35 paired resident Shiny extras, recipes/merge/consumer/bounds/pack support and extras8MiB/ordinary-island estimate352MiB. Five residents retain intentional regular-clip fallbacks.87/87 generated/installed/HEAD content matches and scoped owner look/show verdicts do not add complete packages or measured throughput. Ordinary gameplay/reveal32 and Giants80 remain; atlas estimates are not device allocations. Look size/cache/export/Forest nap and audio guard work retain their pending owner scopes. Public stills/homes remain exact. OriginalNov8 freeze remains unmet, days−41/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. d467363f commits35 paired resident Shiny extras, recipes/merge/consumer/bounds/pack support and extras8MiB/ordinary-island estimate352MiB. Five residents retain intentional regular-clip fallbacks.87/87 generated/installed/HEAD content matches and scoped owner look/show verdicts do not add complete packages or measured throughput. Ordinary gameplay/reveal32 and Giants80 remain; atlas estimates are not device allocations. Look size/cache/export/Forest nap and audio guard work retain their pending owner scopes. Public stills/homes remain exact. OriginalNov8 freeze remains unmet, days−42/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -41,
+    "daysToFreeze": -42,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2377,8 +2381,8 @@
         "date": "2026-12-20",
         "label": "SUN 20",
         "title": "Review prerequisites and accountable next work",
-        "focus": "Review actual candidate/content/audio/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes.",
-        "proof": "A dated review and actual remaining work, not completion of the underlying release gates. Keep this complete week through December20; reconcile late receipts and record its ACTUAL outcome at or after December21 before a complete archive or successor. No premature weekly pass/failure, fake beta days, replacement freeze or silent date shift."
+        "focus": "Review actual candidate/content/audio/gift/store/ticket/legal/recovery/public-beta prerequisites under Jan14 direction. Preserve conditional both-store opening, at least7 actual December days plus fixes and aboutJan5 Apple final delivery at their recorded scopes. Actual December20 review: the scoped historical Hatch all presentation card #61 is owner-closed. Inspected current production and release receipts retain their prior qualification limits; broader prerequisites remain pending.",
+        "proof": "A dated review and actual remaining work, not completion of the underlying release gates. Keep this complete week through December20; reconcile late receipts and record its ACTUAL outcome at or after December21 before a complete archive or successor. No premature weekly pass/failure, fake beta days, replacement freeze or silent date shift. Recorded December20: this review-only checkpoint is RECORDED with release prerequisites pending. The #61 status direction supplies no new current phone-case, platform/build/backend or combined native proof. No newer complete-contract, signed/public-testing, rollout or recovery/load qualification was located. Keep the complete Dec14–20 plan through today; reconcile late receipts at or after December21, record the ACTUAL week outcome, then preserve the COMPLETE archive before any successor. Jan14/forty/five,30 pending and seven archives remain; no early weekly result or new freeze follows."
       }
     ],
     "parking": [
