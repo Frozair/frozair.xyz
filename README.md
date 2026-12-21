@@ -65,13 +65,13 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 20**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December21. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 21**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December22. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
 retroactive proposed targets. Earlier October 26–November 1 and November 2–8 plans are archived intact,
-with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. After December14 late-receipt reconciliation, the COMPLETE December7–13 plan is the seventh archive, with only its ACTUAL outcome appended to the original note; all other fields and the six earlier archives remain exact. Its review-only December13 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader release prerequisites unproved/open. Dated Rex/feedback/Tickets/privacy, shown Rex approval, play dates/voice mappings, Brachio R8/feet repair and #62 gains retain their own scopes; December14’s #64/#10 closures are not retrospective week gains. The current review-only verification plan is December14–20. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to pin and qualify exact combined candidate inputs, preserving the accepted shown Rex opening.
+with their dated outcomes appended. The complete November9–15 and November16–22 plans retain their recorded outcomes. The complete November23–29 plan remains the fifth weekly archive. After December7 late-receipt reconciliation, the COMPLETE November30–December6 plan is appended as the sixth archive, with only its actual outcome added to its original note; every original day/priority/parking/checkpoint/dependency and the five earlier archives remain exact. Its review-only December6 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader qualification unproved/open, not an all-prerequisites-green acceptance or new release failure. After December14 late-receipt reconciliation, the COMPLETE December7–13 plan is the seventh archive, with only its ACTUAL outcome appended to the original note; all other fields and the six earlier archives remain exact. Its review-only December13 checkpoint is **RECORDED**, with **PARTIAL source/scoped progress** and broader release prerequisites unproved/open. Dated Rex/feedback/Tickets/privacy, shown Rex approval, play dates/voice mappings, Brachio R8/feet repair and #62 gains retain their own scopes; December14’s #64/#10 closures are not retrospective week gains. After December21 late-receipt reconciliation, the COMPLETE December14–20 plan is the eighth archive with only an actual-outcome suffix added to its note; the seven earlier archives and every other old-plan field remain exact. Its actual outcome is PARTIAL source/scoped progress and its review-only December20 checkpoint is RECORDED with release prerequisites pending. The late datedDecember16 owner-relayed Moto look/motion receipt is included at its scope; December21 feedback-fix source and #56/#49 status closures are not retroactive week gains. The current review-only plan is December21–27. `releasePlanHistory` still preserves the exact earlier date-plan version and six milestones. Priority is to pin and qualify exact combined candidate inputs, preserving the accepted shown Rex opening.
 The December13 review reconciled #62’s owner-marked Done direction dated December12
 and #6’s “start it” direction. Latest selected recipes supersede #6’s older text.
 These remain a scoped closure and work starting, without a new phone test, current
@@ -86,10 +86,11 @@ owner-attributed “it’s done” status directions. This retires those scoped 
 #10’s old console-terms audit block is historical. No new in-game phone test,
 platform/binary/hash, ASTC exclusion counts/findings, device floor/fallback, console
 settings/terms action or broader native/legal acceptance is reported. These are
-December14 closures, not added gains for December7–13. The new December14–20 plan
-reviews accountable existing-owner prerequisites without production/hosted/device
-execution authority. Keep it complete through December20; at or after December21,
-reconcile late receipts and record its ACTUAL outcome before archive or successor.
+December14 closures, not added gains for December7–13. The complete December14–20
+plan is now archived after its December21 actual-outcome review. The new December21–27
+plan reviews existing-owner prerequisites without production/hosted/device authority.
+Keep it complete through December27; at or after December28 reconcile late receipts
+and record its ACTUAL outcome before a complete archive or successor.
 
 01b3a2d7 now commits the Ranch scope repair; Dec3’s source defect/local-only
 correction task is closed. Gift/ticket rollout and delivered972 keep their separate scopes.
@@ -294,6 +295,16 @@ black-parts exceptions. These are scoped owner verdicts, not every species/form/
 current-device or whole-contract acceptance. Original chats/raw captures were not
 independently reviewed; immutable ordinary public stills and all homes remain.
 
+The December21 late-receipt review also finds a working, uncommitted owner relay
+datedDecember16: “Yes, they look good”, recording35-set Shiny look/motion acceptance
+as relayed by the earlier session. Preserve that approval without re-asking displayed
+sets. The traced Moto watch receipt names in-game show/tap recordings of eight
+resident views each on Fernlands/Swamp/Snow; Forest/Giants were filmed but not named
+as watched. Named views are not demonstrated unique35 coverage, all15 forms, full
+contracts or an exact current candidate manifest. Five regular-clip fallbacks remain
+intentional, not missing Shiny looks or roster cuts. Original chats/raw captures
+were not independently reviewed; finding this onDecember21 invents no earlier audit.
+
 d3e6b4cb’s Shiny A/rose/Glow C owner selection remains committed and settled;
 Suchomimus’s old iris concern is closed. No newer complete phone/reveal/Book verdict
 was located. #87’s bounded fal pilot→batch/$45 authority and later retake assents
@@ -369,9 +380,9 @@ remains unverified.
 The December16/17 reviews reconcile owner-held Numbers/outline audio notes,
 attributed to December10 beta feedback: Earthshaker walking steps are intended to
 stay silent, with thuds only for a Treasure stomp or tail quake. The Ranch
-strength≥1 guard and sound note remain working-only and did not land in d467363f;
-HEAD retains the unconditional path. This is no new economic retune, listening
-verdict or device/audio pass.
+strength≥1 guard and dated Numbers sound note now land in26874a8b, superseding the
+old working-only/unconditional-HEAD state. This is a source correction, without a
+new economic retune, phone/listening verdict or device/audio pass.
 The source/import design puts shared voices in the base app and art in island packs;
 no new signed package/store delivery is proved. Voice mappings are not complete species
 contracts: selected-ID gameplay/reveal coverage40/40 and10/11/19 cohorts remain. Local
@@ -447,9 +458,20 @@ prior scopes. Accepted shown Rex opening, committed full40 voice mappings/limite
 desktop playback and play dates stay scoped. No new signed/track/backend/public span,
 alpha/gift/ticket/feedback-client, full audio/native/recovery/load or accepted-output
 capacity receipt was found. Coverage40/40 and cohorts10/11/19=30 pending remain.
-Jan14/fixed40/five, seven complete archives and current complete Dec14–20 stay.
-Tuesday/Wednesday retain their actual-review suffixes; Thursday retains its original
-plan plus the actual December17 review. No early weekly outcome or freeze is invented.
+The December21 feedback-fix commit26874a8b is separate from those earlier inputs.
+In the recorded2,000-egg desktop case, it virtualizes displayed visible-and-spare UI
+cards from2,000 to40 and records0.66→0.01ms for that desktop work. This is not an
+egg/queue capacity cap or whole-game/phone FPS/endurance proof. Mountain-lean/shore-depth/occlusion and the stomp guard
+also land. Reset-preparation/platform source changes do not establish an executed
+reset, export, install or delivery. #56/#49 are owner-closed onDecember21 at their
+card scopes, without newly performed game phone cases or a current manifest/#57
+acceptance. Honor those closures; remaining combined qualification stays separate.
+
+Jan14/fixed40/five and30 pending stay. The old COMPLETE Dec14–20 plan is archive
+eight after actual late-receipt review; its PARTIAL source/scoped outcome and
+RECORDED review-only checkpoint do not imply all release prerequisites passed.
+Today’s source/status receipts belong to Dec21–27, whose review-only plan preserves
+conditional phases and execution boundaries. No replacement freeze is invented.
 
 Latest full-loop owner receipt remains October 26's assisted Moto fixture: unlock
 chain, Fernlands starter/shop/Iguanodon hatch/work and kill/relaunch. Sell/expansion/
@@ -590,7 +612,7 @@ receipt below supersedes that policy; do not treat this history as current tunin
 The original Nov 9–15 qualified signed/public seven-day beta objective is UNMET
 at Nov 16 review. Its complete plan is archived with the actual outcome before the
 then-new Nov16–22 gate-recovery/fixes plan, now archived atNov23 with its actual outcome. The original Nov 16 PUBLIC submission checkpoint is now UNMET at Nov 17 review:
-no qualifying public submission receipt was found. Original dates and the fixes window remain. The complete Nov16–22 recovery plan retains its actual gains and unmet broader objective. Nov23–29 remains archived with its recorded review/partial progress; Nov30–Dec6 is now archived after the December7 actual-outcome review, with broader prerequisites still open. The complete Dec7–13 plan is now the seventh archive after its December14 actual-outcome review; the active review-only verification plan is Dec14–20.
+no qualifying public submission receipt was found. Original dates and the fixes window remain. The complete Nov16–22 recovery plan retains its actual gains and unmet broader objective. Nov23–29 remains archived with its recorded review/partial progress; Nov30–Dec6 is now archived after the December7 actual-outcome review, with broader prerequisites still open. The complete Dec7–13 plan is now the seventh archive after its December14 actual-outcome review; the complete Dec14–20 plan is now archive eight after its December21 actual-outcome review, and the active review-only verification plan is Dec21–27.
 That dated plan used December1. Frozair’s active November23 decision now sets January14
 for the same forty/five islands; the old missed dates and outcomes remain historical.
 
@@ -659,11 +681,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December20 owner snapshot records shared website HEAD
+Publication coordination: the December21 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December19 roadmap commit`82d1ca15be4f9330d83d80b6d422833bb7025783`, which retains
+verified December20 roadmap commit`23e47a18d8230284a8397957667cdd930cd12a5b`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
