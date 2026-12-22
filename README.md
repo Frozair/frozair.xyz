@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 21**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December22. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 22**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December23. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -513,6 +513,14 @@ and in-app deletion. Committed docs record deletion migration 20261106010000 on
 hosted alpha Nov 6. 9a9aa185f0 commits Apple grant cleanup and records alpha deployment. e588f0b3d4
 records the successful iPhone 15 linked-account deletion test on a release-config
 device build. Wider candidate and physical-iOS gameplay qualification remain open.
+The December22 review records owner-held, uncommitted1.0 source that would remove
+Swamp/Fernlands from coming soon, leaving Water. Owner docs tie player exposure and
+changes to the existing24-species/three-island listing to the next store build; no binary,
+upload or normal-player/native proof is established. The beta/held-alpha statements
+below retain their last recorded scope rather than describing every working input.
+A separate Nest queue scroll-marker redraw is untested working code; shop edits are
+source-hash metadata only. No economy/gate/SQL/pack rollout or release gate is passed.
+
 The beta opens Forest, Giants and Snow for 24 species; Swamp and Fernlands are
 coming soon. The full launch roster remains forty. Corrected listings were pushed
 to both stores. Approved six-tile Rex-narrated screenshots were uploaded Nov 9
@@ -681,11 +689,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December21 owner snapshot records shared website HEAD
+Publication coordination: the December22 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December20 roadmap commit`23e47a18d8230284a8397957667cdd930cd12a5b`, which retains
+verified December21 roadmap commit`8583e6168b004fa4c442cb6a039c617ad94c4f30`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.

@@ -3,8 +3,8 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-21",
-  "nextReview": "2026-12-22",
+  "asOf": "2026-12-22",
+  "nextReview": "2026-12-23",
   "timezone": "America/Chicago",
   "health": "Critical risk",
   "healthNote": "Player-feedback fixes for the Nest card display, occlusion/depth and stomp thuds are committed, with desktop-only checks. Scoped Shiny look/motion approval is recorded; complete contracts, current signed/phone qualification, public/store/rollout and recovery proof remain open. Jan14 and forty/five stay.",
@@ -17,7 +17,7 @@
     "launchWiredIslands": 5,
     "signedOffIslands": 0,
     "liveSpecies": 40,
-    "note": "All forty source homes retain pinned seed-last proof. Current access is Forest/Giants/Snow, with later islands held. Historical internal706, Sentry release771 events and TestFlight953 remain dated evidence. New owner receipts record v0.2.0-beta build972 live on internal TestFlight and Play Internal Nov22, plus scoped signed smoke on Moto and iPhone15. Public/external review, exact binary hashes/source manifest, current backend parity and full-candidate acceptance remain separate; tested store actions and packs are established within their recorded scope.",
+    "note": "All forty source homes retain pinned seed-last proof. Committed HEAD and last recorded beta access remain Forest/Giants/Snow, with later unowned islands held; the working1.0 access change is separate and unshipped. Historical internal706, Sentry release771 events and TestFlight953 remain dated evidence. New owner receipts record v0.2.0-beta build972 live on internal TestFlight and Play Internal Nov22, plus scoped signed smoke on Moto and iPhone15. Public/external review, exact binary hashes/source manifest, current backend parity and full-candidate acceptance remain separate; tested store actions and packs are established within their recorded scope.",
     "launchSpecies": 40,
     "launchHomeSpecies": 40
   },
@@ -327,7 +327,7 @@
         86
       ],
       "status": "Rex Pixel accepted · combined candidate open",
-      "why": "59e5f33c records Frozair’s December9 Pixel “i like it” for the shown Rex words, shadow,40px bubble, hatchery corner, shorter first dig, message sequencing and card avoidance. Do not reopen those accepted choices;13.8s remains the earlier headless measurement, not a new phone stopwatch result. The guide is still built, not in a store build. 941fe16 separately commits the Islands button and once/account first-arrival return hint, explicitly approved by Frozair on Pixel. The worded button appears first in the bottom bar only after a second island is owned; the line says “Tap Islands to sail back to the Forest any time!” Retire the old uncommitted/awaiting-wording state without re-asking the accepted wording or inferring an extra tour/access/economy change.636dde67 commits boat art streaming under the veil/settling before arrival, with scoped owner Pixel9Pro observations. Later881d421 closes its staged-travel statement-order compile defect in committed source; earlier phone observations do not qualify that later combined snapshot.8384559 records a0.4.0-beta source/tag cut that predates d467363f’s Shiny integration; it is not signed/track/backend delivery or acceptance of the later inputs. Exact binary/source/assets/backend identity and broader native qualification remain open. Today26874a8b commits Nest displayed-card/occlusion/depth/stomp feedback fixes. In the recorded2,000-egg desktop case, virtualization reduces displayed UI cards from2,000 to40, with0.66→0.01ms desktop measurements. That display count is not an egg/queue capacity cap or a whole-game FPS result; phone/current signed qualification remains separate. #56/#49 are owner-closed at their card scopes, without a new platform/build/backend or broader #57 case receipt.",
+      "why": "59e5f33c records Frozair’s December9 Pixel “i like it” for the shown Rex words, shadow,40px bubble, hatchery corner, shorter first dig, message sequencing and card avoidance. Do not reopen those accepted choices;13.8s remains the earlier headless measurement, not a new phone stopwatch result. The guide is still built, not in a store build. 941fe16 separately commits the Islands button and once/account first-arrival return hint, explicitly approved by Frozair on Pixel. The worded button appears first in the bottom bar only after a second island is owned; the line says “Tap Islands to sail back to the Forest any time!” Retire the old uncommitted/awaiting-wording state without re-asking the accepted wording or inferring an extra tour/access/economy change.636dde67 commits boat art streaming under the veil/settling before arrival, with scoped owner Pixel9Pro observations. Later881d421 closes its staged-travel statement-order compile defect in committed source; earlier phone observations do not qualify that later combined snapshot.8384559 records a0.4.0-beta source/tag cut that predates d467363f’s Shiny integration; it is not signed/track/backend delivery or acceptance of the later inputs. Exact binary/source/assets/backend identity and broader native qualification remain open. On December21,26874a8b commits Nest displayed-card/occlusion/depth/stomp feedback fixes. In the recorded2,000-egg desktop case, virtualization reduces displayed UI cards from2,000 to40, with0.66→0.01ms desktop measurements. That display count is not an egg/queue capacity cap or a whole-game FPS result; phone/current signed qualification remains separate. #56/#49 are owner-closed at their card scopes, without a new platform/build/backend or broader #57 case receipt.",
       "doneWhen": "Pin and qualify the exact combined candidate and backend with accountable separately authorized owners, preserving the accepted shown Rex opening. Preserve the separately accepted Islands wording and review any later navigation changes against their own integrated inputs. The owner plans an alpha wipe with the Rex tutorial release; no executed reset or maintenance reset authority follows. Reconcile gift/ticket and feedback-client delivery, current audio/content, broader recovery/load/endurance and public approvals. Valid972 smoke, genericv0.3 shipping and the historical997 hold retain their own scopes."
     },
     {
@@ -342,8 +342,8 @@
         29
       ],
       "status": "Full-launch proof open · alpha access held",
-      "why": "Original Oct 25/Nov 1 full-launch proof remains unmet. Frozair currently holds alpha access to Forest, Giants and Snow; do not open Swamp/Fernlands from maintenance. New assisted Moto Giants/Snow hatch/place observations do not close full persistent loops or physical iOS.",
-      "doneWhen": "Recover full-five evidence for the retained launch scope under later task-specific direction. Immediate qualification stays within the three accessible alpha islands; preserve the original missed dates and held-island access rule."
+      "why": "Original Oct 25/Nov 1 full-launch proof remains unmet. Last recorded beta access is Forest, Giants and Snow, with later islands held. The owner’s uncommitted1.0 source would remove Swamp/Fernlands from coming soon for the next store build; that does not establish new committed/delivered or normal-player access. Maintenance does not open islands. New assisted Moto Giants/Snow hatch/place observations do not close full persistent loops or physical iOS.",
+      "doneWhen": "Recover full-five evidence for the retained launch scope under later task-specific direction. Immediate proof remains scoped to the three accessible islands in the last recorded beta; preserve the original missed dates and held-island access rule."
     },
     {
       "id": "production-pace",
@@ -1201,6 +1201,10 @@
   ],
   "evidence": [
     {
+      "label": "Working1.0 access scope and queue UI remain pending · reviewedDec22",
+      "detail": "Owner-held uncommitted source removes Swamp/Fernlands from the coming-soon list, leaving only Water. The December22 owner MVP note scopes this to1.0 and the next store build, with the existing24-species/three-island listing text changing with that build. This is distinct from last committed/reported beta access; no new binary, listing upload, normal-player/native proof, economy/gate/SQL or pack rollout follows. A separate uncommitted Nest queue scroll-marker redraw has no recorded executed result. Shop resource edits are source-hash metadata only, without new animation/resource bodies or selected-art/contract acceptance."
+    },
+    {
       "label": "Feedback fixes committed with desktop-only checks · reviewedDec21",
       "detail": "26874a8b commits player-feedback fixes, including Nest displayed-card virtualization, mountain-lean occlusion on three islands/shore depth and the Ranch strength≥1 stomp guard. In the recorded2,000-egg desktop case, displayed visible-and-spare UI cards are virtualized from2,000 to40, with a recorded0.66→0.01ms desktop result. The40 displayed cards are not an egg/queue capacity cap or a whole-game FPS claim; no phone/endurance or new native/signed candidate proof follows. Retire the guard’s prior working-only/unconditional-HEAD claim. Reset-preparation and platform source changes are not evidence of executed reset, export, install or release. These Dec21 source changes belong to the new week, not the completed Dec14–20 outcome."
     },
@@ -1878,7 +1882,7 @@
           58,
           86
         ],
-        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. 941fe16 separately commits Frozair’s Pixel-approved Islands button and once/account return hint; that wording is settled. Boat source636dde67 has scoped Pixel9Pro improvement observations, followed by source compile repair881d421. The0.4.0-beta source cut8384559 predates d467363f’s Shiny integration; it does not identify a new signed candidate or qualify those later combined inputs. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate. December14 owner status directions also close #64’s Forest/Nursery follow-up and #10’s historical build706 ASTC-console task; neither supplies new phone-test, exclusion measurements, candidate identity or broader #57 acceptance. New26874a8b commits feedback fixes with desktop-only checks; the older tag and phone snapshots do not qualify these later inputs. Today’s #56/#49 owner card closures stay closed without supplying a current phone-case set or signed/backend manifest.",
+        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. 941fe16 separately commits Frozair’s Pixel-approved Islands button and once/account return hint; that wording is settled. Boat source636dde67 has scoped Pixel9Pro improvement observations, followed by source compile repair881d421. The0.4.0-beta source cut8384559 predates d467363f’s Shiny integration; it does not identify a new signed candidate or qualify those later combined inputs. The planned wipe accompanies Rex’s tutorial release, with no execution receipt or maintenance reset authority. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate. December14 owner status directions also close #64’s Forest/Nursery follow-up and #10’s historical build706 ASTC-console task; neither supplies new phone-test, exclusion measurements, candidate identity or broader #57 acceptance. New26874a8b commits feedback fixes with desktop-only checks; the older tag and phone snapshots do not qualify these later inputs. December21’s #56/#49 owner card closures stay closed without supplying a current phone-case set or signed/backend manifest. Owner-held, uncommitted1.0 source would remove Swamp/Fernlands from the coming-soon list, leaving Water; owner docs tie player exposure and matching listing text to the next store build. This is separate from last recorded three-island/24-species beta access, with no new binary, listing upload or normal-player proof.",
         "species": [
           "Rex: Pixel accepted",
           "Combined candidate: open",
@@ -1930,13 +1934,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. d467363f commits35 paired resident Shiny extras, recipes/merge/consumer/bounds/pack support and extras8MiB/ordinary-island estimate352MiB. Five residents retain intentional regular-clip fallbacks.87/87 generated/installed/HEAD content matches and scoped owner look/show verdicts do not add complete packages or measured throughput. Ordinary gameplay/reveal32 and Giants80 remain; atlas estimates are not device allocations. Look size/cache/export/Forest nap work retain pending owner scopes.26874a8b now commits the stomp guard and other feedback fixes with desktop-only checks; no phone or complete-contract gain follows. Public stills/homes remain exact. OriginalNov8 freeze remains unmet, days−43/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. d467363f commits35 paired resident Shiny extras, recipes/merge/consumer/bounds/pack support and extras8MiB/ordinary-island estimate352MiB. Five residents retain intentional regular-clip fallbacks.87/87 generated/installed/HEAD content matches and scoped owner look/show verdicts do not add complete packages or measured throughput. Ordinary gameplay/reveal32 and Giants80 remain; atlas estimates are not device allocations. Look size/cache/export/Forest nap work retain pending owner scopes.26874a8b now commits the stomp guard and other feedback fixes with desktop-only checks; no phone or complete-contract gain follows. Public stills/homes remain exact. OriginalNov8 freeze remains unmet, days−44/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -43,
+    "daysToFreeze": -44,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2357,8 +2361,8 @@
         "date": "2026-12-22",
         "label": "TUE 22",
         "title": "Reconcile the current candidate and rollout inputs",
-        "focus": "With existing release/native/store owners, review exact signed binary/source/assets/backend inputs after the feedback fixes, compatible feedback delivery, gift real-store/iOS15 coverage and ticket migration/client alignment. Reuse prior receipts only when inputs and cases match.",
-        "proof": "A matching current candidate manifest and scoped authorized qualification/rollout receipts, or explicit unresolved evidence. Version tags, desktop measurements, older phone observations and owner-closed cards retain their own scopes. This plan authorizes no build/install, hosted query/apply/reset, purchase or credential operation."
+        "focus": "With existing release/native/store owners, review exact signed binary/source/assets/backend inputs after the feedback fixes, compatible feedback delivery, gift real-store/iOS15 coverage and ticket migration/client alignment. Reuse prior receipts only when inputs and cases match. Actual December22 review: owner-held1.0 coming-soon configuration and a separate Nest queue scroll-marker redraw remain uncommitted work. The last recorded beta access and delivery retain their own scopes; new normal-player access or matching listing delivery is not established.",
+        "proof": "A matching current candidate manifest and scoped authorized qualification/rollout receipts, or explicit unresolved evidence. Version tags, desktop measurements, older phone observations and owner-closed cards retain their own scopes. This plan authorizes no build/install, hosted query/apply/reset, purchase or credential operation. Recorded December22: no new complete-contract/cohort, current native/signed/public-testing, rollout or recovery/load qualification was located. Working1.0 access flags, untested UI redraw and metadata-only shop edits do not supply those receipts. Jan14/forty/five,30 pending, eight archives and this complete week remain; no early weekly outcome, new freeze or execution authority follows."
       },
       {
         "id": "wed-23",
