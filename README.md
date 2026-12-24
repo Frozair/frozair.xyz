@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 23**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December24. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 24**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December25. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -513,6 +513,27 @@ and in-app deletion. Committed docs record deletion migration 20261106010000 on
 hosted alpha Nov 6. 9a9aa185f0 commits Apple grant cleanup and records alpha deployment. e588f0b3d4
 records the successful iPhone 15 linked-account deletion test on a release-config
 device build. Wider candidate and physical-iOS gameplay qualification remain open.
+The December24 review reconciles new owner release receipts: Play Public0.5.0(1027)
+and0.5.1(1030) deliveredDec23;1027 has Apple beta approval and1030 awaits Beta Review.
+Scoped Moto fresh-loop/relaunch, displayed-card/mountain, five-island account and
+four-pack update/relaunch observations are recorded. Overall resized-world LOOK,
+exact combined source/assets/backend identity, broad physical-iOS/endurance/recovery
+and seven actual public-testing days remain open. The newly reviewed Dec15 owner
+alpha wipe is historical, without private counts/backup details or further maintenance
+reset authority. #84 stays owner-closed at its card scope. These receipts supersede
+older current source-only/no-delivery wording, not original missed milestone outcomes.
+
+Access/world/size/clearance, three Forest nap banks, Look/cache/export/Rex shop and
+the late relayed Shiny verdict are now committed. Five-island/forty-species listing
+text is source only without a separate push/readback receipt. The owner-delegated
+Swamp500M/Fern1.5B/Snow270M ladder and gentler third plots have a specific owner-recorded
+alpha apply; no blanket ticket-bundle parity or player forecast follows. Two short
+log-based tutorial-to-first-land observations stay a scoped watch item, without raw
+identities/cash/traces, a population diagnosis or retune authority. Selected public
+art/homes/habitats, source cohorts10/11/19 and Jan14 stay unchanged. The dated
+December22/23 and older beta/feedback statements below remain historical where
+superseded here.
+
 The December22 review records owner-held, uncommitted1.0 source that would remove
 Swamp/Fernlands from coming soon, leaving Water. Owner docs tie player exposure and
 changes to the existing24-species/three-island listing to the next store build; no binary,
@@ -699,11 +720,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December23 owner snapshot records shared website HEAD
+Publication coordination: the December24 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December22 roadmap commit`9ccaf9b8e6a2a646427c759b102b6f20ea16d24c`, which retains
+verified December23 roadmap commit`5047e90e9a13c193e69f9e50a71734893e8db9fb`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
