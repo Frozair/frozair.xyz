@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **December 24**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is December25. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **December 25**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is December26. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -513,6 +513,21 @@ and in-app deletion. Committed docs record deletion migration 20261106010000 on
 hosted alpha Nov 6. 9a9aa185f0 commits Apple grant cleanup and records alpha deployment. e588f0b3d4
 records the successful iPhone 15 linked-account deletion test on a release-config
 device build. Wider candidate and physical-iOS gameplay qualification remain open.
+The December25 review records owner-held Amber checkout source and a specifically
+deployed but disabled alpha purchase backend. Sales remain OFF/tester-gated; absent
+public SDK keys keep the shop hidden. Six packs/prices are provisional, with no real
+or sandbox phone purchase, matching signed/plugin client or legal/forms/product
+approval. The latest owner correction retains default account transfer, once-only
+credit and refunds from the actual Amber recipient; earlier keep-with-original-account
+advice is superseded, without a store-tested transfer/refund claim. The public beta
+and1030 Apple-review receipts remain unchanged. Owner status closes #86 at its card
+scope only. New sparse logs correct raw Rex finish-marker counting and identify both
+older stuck-at-Buy visits as1027; screens/intent/population conclusions and retuning
+are unproved. Accepted Rex presentation and all prior cast/look choices stay closed.
+No private IDs, balances, server counts, endpoints or keys are published; no paid
+beta, final price, new freeze or maintenance execution authority follows. The dated
+December24 and earlier receipt text below stays historical where narrowed here.
+
 The December24 review reconciles new owner release receipts: Play Public0.5.0(1027)
 and0.5.1(1030) deliveredDec23;1027 has Apple beta approval and1030 awaits Beta Review.
 Scoped Moto fresh-loop/relaunch, displayed-card/mountain, five-island account and
@@ -720,11 +735,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the December24 owner snapshot records shared website HEAD
+Publication coordination: the December25 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December23 roadmap commit`5047e90e9a13c193e69f9e50a71734893e8db9fb`, which retains
+verified December24 roadmap commit`1c50de791083a3f008d9c9e21687240c7faa1874`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
