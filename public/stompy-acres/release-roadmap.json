@@ -3,8 +3,8 @@
   "title": "The road to five islands.",
   "subtitle": "Stompy Acres · Release director’s board",
   "targetDate": "2027-01-14",
-  "asOf": "2026-12-31",
-  "nextReview": "2027-01-01",
+  "asOf": "2027-01-01",
+  "nextReview": "2027-01-02",
   "timezone": "America/Chicago",
   "health": "Critical risk",
   "healthNote": "Public Android beta delivery and scoped Moto progress are recorded. Current combined qualification, complete contracts, iOS/endurance, rollout and recovery proof remain open. Jan14 and forty/five stay.",
@@ -495,8 +495,8 @@
         57,
         58
       ],
-      "status": "Play Public delivered · seven-day span open",
-      "why": "The plan calls for at least seven public-beta days in December, then fixes before1.0. The earlier owner-attributed first Play early-access player observation identifies no track/build/public opening or testing span. Nov22 internal972 smoke and the original unmet Nov9–15 week do not create that public span. Those earlier receipts established no exact December public-start date or completed testing span. The owner ledger now records Play Public delivery onDec23 for1027 and1030. This is an actual recorded public-delivery date, without a verified seven-day testing span, public TestFlight link or complete combined candidate acceptance. Apple beta approval for1027 and1030’s pending Beta Review retain their own scopes; no beta/final-submission/launch date is silently shifted.",
+      "status": "December condition unmet in inspected evidence",
+      "why": "The plan calls for at least seven public-beta days in December, then fixes before1.0. The earlier owner-attributed first Play early-access player observation identifies no track/build/public opening or testing span. Nov22 internal972 smoke and the original unmet Nov9–15 week do not create that public span. Those earlier receipts established no exact December public-start date or completed testing span. The owner ledger now records Play Public delivery onDec23 for1027 and1030. This is an actual recorded public-delivery date, without a verified seven-day testing span, public TestFlight link or complete combined candidate acceptance. Apple beta approval for1027 and1030’s pending Beta Review retain their own scopes; no beta/final-submission/launch date is silently shifted. Actual outcome recorded January1 after reconciling late December31 receipts: the selected December condition is UNMET IN INSPECTED EVIDENCE. Valid Android public delivery and scoped cases remain, but a qualifying seven-actual-December-day span plus fixes is not established. Reconcile any late qualifying December receipts or record Frozair’s recovery decision; January activity must not silently replace December. This does not create a new testing period, one-build/all-seven reset rule, content freeze or launch target.",
       "doneWhen": "Record actual public access, exact candidate, seven or more dated testing days, observations and fixes. Preserve the no-IAP scope of delivered972; future paid-ticket direction does not retroactively change that build or prove legal/price/checkout readiness."
     },
     {
@@ -743,6 +743,13 @@
   ],
   "risks": [
     {
+      "title": "December beta condition unmet in inspected evidence",
+      "level": "Critical",
+      "action": "The selected December seven-actual-days-plus-fixes condition is unmet at the January1 evidence review. Preserve valid Public Play delivery and scoped cases, then reconcile any qualifying late December receipts or obtain Frozair’s recovery decision. Unresolved qualification can prevent final1.0/aboutJan5 readiness and Jan14 gates from passing; it does not authorize a silent January extension, new freeze, target shift, invented capacity or maintenance execution. Keep current Jan3 review-only and record its week outcome only after that week ends.",
+      "owner": "Frozair + release/native/store owners",
+      "due": "Recorded January 1 review"
+    },
+    {
       "title": "Ranch repair committed; qualify the combined candidate",
       "level": "High",
       "action": "The Ranch repair, shown Rex/Islands approvals and Brachio toe repair remain closed. d467363f commits dedicated resident Shiny extras and selected merge/consumer/bounds/pack support, without making every owner working input committed. cd86936d now commits the prior Look size/cache/export/Rex shop/Forest nap and exact relayed-verdict source; stored findings, overall phone LOOK and complete contracts remain pending. The staged-travel compile defect is closed; earlier phone observations and tag8384559 do not qualify d467363f or supply a new combined signed manifest. Scoped look/show verdicts and87/87 source-content matches are not full finish/native acceptance. Current audio/store/gift/ticket/feedback-client/recovery gates remain separate. New owner Play Public1027/1030 and scoped Moto loop/update receipts are material progress, not a complete source/assets/backend manifest, every-later-hunk regression, all-iOS/endurance, seven testing days or recovery/load proof. Reuse their actual scopes and qualify omitted cases without reopening accepted choices or inventing a new failure.",
@@ -938,6 +945,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2027-01-01",
+      "text": "Actual January1 review records the selected December public-beta seven-actual-days-plus-fixes condition UNMET IN INSPECTED EVIDENCE after late-receipt reconciliation. Valid public Android/scoped cases remain, and the new maintained owner report adds late-December31 play, first bounded common-sky digs outside Debug (build unspecified) and an Android guide11–19 completion followed by a land stop. Those partial observations do not establish the qualified December span or a new defect. The priority is a qualifying December receipt or Frozair recovery decision; no silent January substitution, new period/freeze or changed Jan14/forty/five follows. Dec28–Jan3 remains active with its future review-only checkpoint; no early weekly outcome or archive is recorded."
+    },
     {
       "date": "2026-12-29",
       "text": "Pigeon records the owner-attributed phone “it’s done” direction closing crafting card #6. Keep that scoped card closed while current candidate, ticket rollout and broader qualification remain separate. Newly observed capture-harness-only source does not add complete contracts or accepted capacity. Jan14/forty/five,30 pending, the complete Dec28–Jan3 plan and all nine archives remain."
@@ -1220,6 +1231,10 @@
     }
   ],
   "evidence": [
+    {
+      "label": "Selected December beta condition · actualJanuary1 review",
+      "detail": "After late December31 receipt reconciliation, the selected requirement of at least seven ACTUAL public-beta days in December plus fixes is UNMET IN INSPECTED EVIDENCE. Preserve owner-recorded Play Public1027/1030 delivery datedDec23 and valid scoped Moto/signed-smoke observations. The maintained January1 owner report newly records real late-December31 play, first bounded common-sky digs outside Debug with the build unspecified, and a separate Android guide11–19 completion followed by a land stop. These are partial observed sequences, not a confirmed defect, current-build common-sky qualification, combined manifest or the required December span and fixes. Report day buckets/timestamps must not be counted as qualified testing days. No newer1030 Apple approval/public TestFlight link was located. Reconcile qualifying late December receipts or an explicit owner recovery decision without silently substituting January days. Jan14/forty/five and aboutJan5 approximate planning remain, as do all nine archived weeks and six historical milestones. This month-phase outcome is separate from the still-active Dec28–Jan3 week and adds no milestone, replacement freeze or execution authority."
+    },
     {
       "label": "Owner crafting-card completion · reviewedDec29",
       "detail": "Pigeon #6 moves from In Progress to Done. The December29 14:27Z team comment attributes “it’s done” to Frozair on his phone. This records the owner’s status direction, without identifying a newly performed in-game phone case list, platform/build/backend or five-home/current-candidate crafting regression. Keep the card closed and preserve latest selected recipe rules; no ticket-rollout parity, paid checkout approval, complete-contract gain or broader native acceptance is inferred. The separate new mainb60a4724 delta consists only of capture test tooling with historical December24 author dates, first observed in this December29 review; it is not retroactively added to an archived week or treated as game delivery."
@@ -1925,16 +1940,16 @@
         "id": "native-first",
         "step": 1,
         "kind": "engine",
-        "title": "Pin the combined candidate",
-        "when": "Before coordinated store opening",
-        "owner": "Native/store owners · Frozair opening decision",
+        "title": "Resolve beta qualification",
+        "when": "Owner receipt or recovery decision",
+        "owner": "Frozair + release/native/store owners",
         "refs": [
           55,
           57,
           58,
           86
         ],
-        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. 941fe16 separately commits Frozair’s Pixel-approved Islands button and once/account return hint; that wording is settled. Boat source636dde67 has scoped Pixel9Pro improvement observations, followed by source compile repair881d421. The0.4.0-beta source cut8384559 predates d467363f’s Shiny integration; it does not identify a new signed candidate or qualify those later combined inputs. The newly reviewed owner ledger records a historical Dec15 alpha wipe in the tutorial-release workflow; this authorizes no further maintenance reset and is not isolated-restore proof. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate. December14 owner status directions also close #64’s Forest/Nursery follow-up and #10’s historical build706 ASTC-console task; neither supplies new phone-test, exclusion measurements, candidate identity or broader #57 acceptance. 26874a8b commits the feedback fixes. A newly reviewed Dec22 owner Moto case records the2,000-egg displayed-card test at0.2s versus7.7s and the held mountain view; flicker and stomp listening were not checked by eye/ear in that case. This is not queue-capacity, whole-game FPS or every-fix acceptance. December21’s #56/#49 owner card closures stay closed without supplying a current phone-case set or signed/backend manifest. e321862c now commits the five-island access, chart/Land and Hatchery-scroll repairs. The owner ledger records Dec23 Play Public0.5.0(1027), then0.5.1(1030);1027 has Apple beta approval and1030 awaits Beta Review. Scoped Moto fresh-loop/relaunch, five-island account observations and1030 art-pack update/relaunch receipts are recorded, with overall art LOOK still pending. Five/forty listing text is committed source without a separate push/readback receipt. Exact combined source/assets/backend identity, broad physical-iOS/endurance/recovery and actual seven-day public testing remain open. Owner-closed #84 stays closed at its card scope, without a new all-gates acceptance. December25 Pigeon owner status marks #86 Done. Keep the card closed at its recorded scope; that status adds no new performed case list, current binary/source/backend manifest or broader native gate acceptance.",
+        "outcome": "Frozair accepted the shown Rex opening on Pixel: words, shadow, shorter welcome find, sequencing and card avoidance. Preserve that approval while pinning exact combined source/assets/backend and signed delivery. 941fe16 separately commits Frozair’s Pixel-approved Islands button and once/account return hint; that wording is settled. Boat source636dde67 has scoped Pixel9Pro improvement observations, followed by source compile repair881d421. The0.4.0-beta source cut8384559 predates d467363f’s Shiny integration; it does not identify a new signed candidate or qualify those later combined inputs. The newly reviewed owner ledger records a historical Dec15 alpha wipe in the tutorial-release workflow; this authorizes no further maintenance reset and is not isolated-restore proof. Valid972/genericv0.3 scopes and broader native/store/recovery gates stay. Pigeon now records the owner-attributed December12 direction closing #62’s weather, recipe and Nursery fixes; this does not identify a current binary or complete the wider native gate. December14 owner status directions also close #64’s Forest/Nursery follow-up and #10’s historical build706 ASTC-console task; neither supplies new phone-test, exclusion measurements, candidate identity or broader #57 acceptance. 26874a8b commits the feedback fixes. A newly reviewed Dec22 owner Moto case records the2,000-egg displayed-card test at0.2s versus7.7s and the held mountain view; flicker and stomp listening were not checked by eye/ear in that case. This is not queue-capacity, whole-game FPS or every-fix acceptance. December21’s #56/#49 owner card closures stay closed without supplying a current phone-case set or signed/backend manifest. e321862c now commits the five-island access, chart/Land and Hatchery-scroll repairs. The owner ledger records Dec23 Play Public0.5.0(1027), then0.5.1(1030);1027 has Apple beta approval and1030 awaits Beta Review. Scoped Moto fresh-loop/relaunch, five-island account observations and1030 art-pack update/relaunch receipts are recorded, with overall art LOOK still pending. Five/forty listing text is committed source without a separate push/readback receipt. Exact combined source/assets/backend identity, broad physical-iOS/endurance/recovery and actual seven-day public testing remain open. Owner-closed #84 stays closed at its card scope, without a new all-gates acceptance. December25 Pigeon owner status marks #86 Done. Keep the card closed at its recorded scope; that status adds no new performed case list, current binary/source/backend manifest or broader native gate acceptance. January1 actual review records the selected December public-beta condition UNMET IN INSPECTED EVIDENCE after late December31 reconciliation. Play Public1027/1030 delivery and valid scoped phone/smoke receipts remain. A newly maintained January1 owner report records real late-December31 play, the first bounded common-sky digs recorded outside Debug (build unspecified), and a separate Android guide11–19 completion followed by a land stop. Those are partial observations, not a confirmed guide/land defect, current combined manifest or qualifying seven-actual-December-day span plus fixes; report day labels/timestamps do not establish that span. Frozair and release owners must reconcile qualifying December receipts or record a recovery decision. January testing does not retroactively fulfil December, and no replacement period, new freeze or changed Jan14 target is inferred. Final Apple1.0 remains aboutJan5 with all required gates; current-week Jan3 is review-only, not a replacement deadline.",
         "species": [
           "Rex: Pixel accepted",
           "Combined candidate: open",
@@ -1986,13 +2001,13 @@
   },
   "production": {
     "title": "10 looks integrated. 30 packages to finish.",
-    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. d467363f commits35 paired resident Shiny extras, recipes/merge/consumer/bounds/pack support and extras8MiB/ordinary-island estimate352MiB. Five residents retain intentional regular-clip fallbacks.87/87 generated/installed/HEAD content matches and scoped owner look/show verdicts do not add complete packages or measured throughput. Ordinary gameplay/reveal32 and Giants80 remain; atlas estimates are not device allocations. cd86936d now commits the prior Look size/cache/export/Rex shop, Forest naps and relayed verdict source; stored findings and whole-contract limits remain.26874a8b’s feedback fixes now have a bounded owner Dec22 Moto card-display/mountain observation, without every-fix, listening or complete-contract acceptance. Public stills/homes remain exact. OriginalNov8 freeze remains unmet, days−53/null rates.",
+    "note": "Cohorts stay10 integrated/11 redos/19 first packages pending complete source qualification; selected-ID gameplay/reveal coverage40/40. d467363f commits35 paired resident Shiny extras, recipes/merge/consumer/bounds/pack support and extras8MiB/ordinary-island estimate352MiB. Five residents retain intentional regular-clip fallbacks.87/87 generated/installed/HEAD content matches and scoped owner look/show verdicts do not add complete packages or measured throughput. Ordinary gameplay/reveal32 and Giants80 remain; atlas estimates are not device allocations. cd86936d now commits the prior Look size/cache/export/Rex shop, Forest naps and relayed verdict source; stored findings and whole-contract limits remain.26874a8b’s feedback fixes now have a bounded owner Dec22 Moto card-display/mountain observation, without every-fix, listening or complete-contract acceptance. Public stills/homes remain exact. OriginalNov8 freeze remains unmet, days−54/null rates.",
     "total": 40,
     "existingBanks": 21,
     "missingBanks": 19,
     "accepted": null,
     "freezeDate": "2026-11-08",
-    "daysToFreeze": -53,
+    "daysToFreeze": -54,
     "minimumNewPerWeek": null,
     "islands": [
       {
@@ -2438,8 +2453,8 @@
         "date": "2027-01-01",
         "label": "FRI 1",
         "title": "Review endurance, persistence and isolated recovery",
-        "focus": "With separately authorized native/operations owners, review current Android/physical-iOS full-load/voice/endurance, update/cache/account persistence and isolated restore/load receipts. Preserve valid smoke, Sentry and historical private-backup/reset cases at their recorded inputs.",
-        "proof": "Exact completed and omitted cases, or explicit holds. A retained backup/reset, monitoring setup, source check or bounded update loop is not isolated restore/PITR/staging load or full-candidate recovery. No hosted reset, new server cost, credential operation, build or device activity is authorized by this plan."
+        "focus": "With separately authorized native/operations owners, review current Android/physical-iOS full-load/voice/endurance, update/cache/account persistence and isolated restore/load receipts. Preserve valid smoke, Sentry and historical private-backup/reset cases at their recorded inputs. Actual January1 review first reconciles late December31 receipts and records the selected December public-beta condition UNMET IN INSPECTED EVIDENCE: at least seven actual December testing days plus fixes are not established. Valid Public Play delivery and scoped Android/signed-smoke cases retain their recorded scopes. This is the completed month-phase outcome, not the outcome of this still-active week.",
+        "proof": "Exact completed and omitted cases, or explicit holds. A retained backup/reset, monitoring setup, source check or bounded update loop is not isolated restore/PITR/staging load or full-candidate recovery. No hosted reset, new server cost, credential operation, build or device activity is authorized by this plan. Recorded January1: preserve the actual December window and require qualifying late receipts or a Frozair recovery decision; do not silently count January days toward December, impose a new one-build/all-seven reset rule or invent a replacement period. Jan3 remains a future review-only checkpoint and the complete Dec28–Jan3 plan stays through its final day. All nine archives/six milestones/release-plan history, Jan14/forty/five and aboutJan5 approximate planning remain; originalNov8−54/null does not create a new freeze, capacity or maintenance execution authority."
       },
       {
         "id": "sat-02",
