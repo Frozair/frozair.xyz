@@ -65,8 +65,8 @@ missed-checkpoint dates derive from blocked milestones. Do not restore a long de
 
 Update from Pigeon/source/recorded native/operations/store evidence. Review dates
 advance only after actual review; source/local/hosted/native/director acceptance
-remain distinct. Latest director audit is **January 1**; no December5/8 director audit occurred, and no
-November2/3/12 audit is invented. Next review is January2. The original **November 1 all-five persistent native/data and isolated
+remain distinct. Latest director audit is **January 2**; no December5/8 director audit occurred, and no
+November2/3/12 audit is invented. Next review is January3. The original **November 1 all-five persistent native/data and isolated
 restore/load gate is unmet** in the inspected receipt scope; October 25 also remains
 unmet. Keep both original dates. The archived November 2–8 recovery/freeze plan followed
 actual outcomes; its Monday/Tuesday cards describe dated source work and are not
@@ -176,6 +176,21 @@ silently count January activity as December or invent a new period/freeze.
 Jan14/forty/five and aboutJan5 approximate planning remain. This is a month-phase
 outcome, not an early result for the active Dec28–Jan3 week or its future review-only
 checkpoint; nine archives/six milestones/history stay.
+
+January2 review read the entire first-production addendum and crosschecked the
+maintained report. The first-land row remains **UNCLASSIFIED / INSUFFICIENT
+EVIDENCE**: a land event withoutbuy_land does not establish affordability,
+actual prompt visibility, tap/offer, failure or later return. Only existing evidence or the next already-
+scoped unaided pass may distinguish expected wait, unattempted/unclear action or
+attempted failure; no new job/device/query/coaching/retune/owner alert follows.
+The required owner note separately **relays provider-confirmed1030 external-beta
+approval**; the original provider readback was not located in this review. Older
+ledger WAITING is historical, not a fresh current status. No public TestFlight
+link, actual external iOS delivery/use, combined manifest or December span follows.
+Public listing/intake copy is separate from delivery; self-serve intent remains
+unresolved and controlled intake stays. First-production, ranch-continuity,
+ordinary-earning and recovery rows retain their distinct proofs and no percentage/
+rollback promise. This clarification authorizes no new operation or alert.
 
 October25, November1, November8, November9–15 and November16 missed checkpoints keep
 their original dates/outcomes. The original November8 freeze remains **unmet**, with
@@ -756,11 +771,11 @@ Nov16. Optional milestone.checkpointDate drives the compact missed-date list bef
 falling back to end, and validation requires it inside the original milestone range.
 This prevents Nov30 being labeled missed while preserving all original dates.
 
-Publication coordination: the January1 owner snapshot records shared website HEAD
+Publication coordination: the January2 owner snapshot records shared website HEAD
 `3e572182cba2ae6b9dfa840c3c545e1af3db52d8`, owner Beby privacy edits and untracked build info.
 Do not push, reset or rebase that checkout. The isolated production checkout at
 `/Users/frozair/.codex/worktrees/roadmap-publish-nov9/frozair.xyz` starts from
-verified December31 roadmap commit`0d9d6cbaab6048bdc856eaf100fd29d646e29ada`, which retains
+verified January1 roadmap commit`ccb4c18490898e0cd29246442fa03c1b27a65e90`, which retains
 owner privacy commit e3947a0f and its feedback/180-day policy. Preserve that policy,
 app/blockrush/page.tsx, Beby/EXIT/Wobblings policies and all unrelated owner files;
 reconcile ancestry/owner-before evidence before publication.
